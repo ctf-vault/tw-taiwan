@@ -1,0 +1,23 @@
+schema_version: '1.0'
+id: main
+competition_id: ais3-myfirstctf
+edition_year: 2026
+division_id: null
+name: Main
+original_name: null
+type: other
+delivery: onsite
+description: Single-day onsite jeopardy CTF at NYCU.
+dates:
+  start: '2026-05-16'
+  end: '2026-05-16'
+statistics:
+  challenge_count: null
+  participant_count: null
+references:
+- title: AIS3 MyFirstCTF 2026 official page (2026-05-16, NYCU venue)
+  url: https://ais3.org/mfctf/
+  type: official_website
+  accessed: '2026-12-13'
+verification: verified
+notes: null

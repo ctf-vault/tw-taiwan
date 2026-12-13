@@ -1,0 +1,28 @@
+schema_version: '1.0'
+id: final
+competition_id: golden-shield
+edition_year: 2026
+division_id: high-school
+name: Final
+original_name: null
+sequence: 2
+type: final
+delivery: onsite
+description: 5-hour onsite jeopardy-mode final (Reverse/Web/Pwn/Crypto/Misc/Forensics and scenario tasks).
+dates:
+  start: '2026-11-27'
+  end: '2026-11-27'
+statistics:
+  challenge_count: null
+  participant_count: null
+references:
+- title: '115年度第21屆資安技能金盾獎競賽要點 (official rules: organizer, schedule, jeopardy final)'
+  url: https://coinformation.nutc.edu.tw/var/file/62/1062/img/A09000000E_1150090188_senddoc1_Attach1.pdf
+  type: organizer_announcement
+  accessed: '2026-12-13'
+- title: 'MODA ACS press release: 21st Golden Shield final (2026-11-27, jeopardy CTF mode)'
+  url: https://moda.gov.tw/ACS/press/news/press/21646
+  type: organizer_announcement
+  accessed: '2026-12-13'
+verification: verified
+notes: null

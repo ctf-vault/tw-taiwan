@@ -1,5 +1,512 @@
 # Registry of upstream repositories and archives.
 # Copy items from templates/archive.yaml into repositories.
 # A registry entry is not permission to redistribute its contents.
-schema_version: "1.0"
-repositories: []
+schema_version: '1.0'
+repositories:
+- schema_version: '1.0'
+  id: balsn-ctf-2019
+  name: Balsn CTF 2019 organizer archive (balsn/balsn-ctf-2019)
+  source:
+    type: github
+    url: https://github.com/balsn/balsn-ctf-2019
+    owner: balsn
+    repository: balsn-ctf-2019
+    branch: master
+    commit: 79e0327324524173e058de0f075691778804803e
+    path: null
+  competition_id: balsn
+  edition_year: 2019
+  round_id: main
+  maintainer:
+    type: organization
+    name: Balsn
+    url: https://github.com/balsn
+  access:
+    visibility: public
+    access_date: '2026-12-13'
+  content_types:
+  - challenge_materials
+  - writeups
+  challenge_count: null
+  categories: []
+  verification:
+    status: verified
+    last_checked: '2026-12-13'
+  licensing:
+    declared_license: null
+    redistribution: unknown
+  references:
+  - title: balsn/balsn-ctf-2019 repository
+    url: https://github.com/balsn/balsn-ctf-2019
+    type: official_repository
+    accessed: '2026-12-13'
+  notes: 'Organizer-published archive for Balsn CTF 2019. The tracked tree is README-only: it lists the challenges, authors and writeup links rather than hosting challenge files, so per-challenge files must still be traced to the linked author repositories. No LICENSE file at HEAD; redistribution unknown.'
+- schema_version: '1.0'
+  id: balsn-ctf-2020
+  name: Balsn CTF 2020 organizer archive (balsn/balsn-ctf-2020)
+  source:
+    type: github
+    url: https://github.com/balsn/balsn-ctf-2020
+    owner: balsn
+    repository: balsn-ctf-2020
+    branch: main
+    commit: 1dea2e4fb1f0e14491e452d26f68e2481c9eebc0
+    path: null
+  competition_id: balsn
+  edition_year: 2020
+  round_id: main
+  maintainer:
+    type: organization
+    name: Balsn
+    url: https://github.com/balsn
+  access:
+    visibility: public
+    access_date: '2026-12-13'
+  content_types:
+  - challenge_materials
+  - writeups
+  challenge_count: null
+  categories: []
+  verification:
+    status: verified
+    last_checked: '2026-12-13'
+  licensing:
+    declared_license: null
+    redistribution: unknown
+  references:
+  - title: balsn/balsn-ctf-2020 repository
+    url: https://github.com/balsn/balsn-ctf-2020
+    type: official_repository
+    accessed: '2026-12-13'
+  notes: Organizer-published archive for Balsn CTF 2020 (README-only index of challenges/authors/writeup links). No LICENSE file at HEAD; redistribution unknown.
+- schema_version: '1.0'
+  id: balsn-ctf-2021
+  name: Balsn CTF 2021 organizer archive (balsn/balsn-ctf-2021)
+  source:
+    type: github
+    url: https://github.com/balsn/balsn-ctf-2021
+    owner: balsn
+    repository: balsn-ctf-2021
+    branch: main
+    commit: 59bf062ebde88ab0ceac3fc908d3c321babb18cd
+    path: null
+  competition_id: balsn
+  edition_year: 2021
+  round_id: main
+  maintainer:
+    type: organization
+    name: Balsn
+    url: https://github.com/balsn
+  access:
+    visibility: public
+    access_date: '2026-12-13'
+  content_types:
+  - challenge_materials
+  - writeups
+  challenge_count: null
+  categories: []
+  verification:
+    status: verified
+    last_checked: '2026-12-13'
+  licensing:
+    declared_license: null
+    redistribution: unknown
+  references:
+  - title: balsn/balsn-ctf-2021 repository
+    url: https://github.com/balsn/balsn-ctf-2021
+    type: official_repository
+    accessed: '2026-12-13'
+  notes: Organizer-published archive for Balsn CTF 2021 (README-only index of challenges/authors/writeup links; includes a 'homework' category of unsolved 2020 challenges). No LICENSE file at HEAD; redistribution unknown.
+- schema_version: '1.0'
+  id: balsn-ctf-2022
+  name: Balsn CTF 2022 organizer archive (balsn/balsn-ctf-2022)
+  source:
+    type: github
+    url: https://github.com/balsn/balsn-ctf-2022
+    owner: balsn
+    repository: balsn-ctf-2022
+    branch: main
+    commit: 23381b416809b52554807d813220d0b487d8dd4f
+    path: null
+  competition_id: balsn
+  edition_year: 2022
+  round_id: main
+  maintainer:
+    type: organization
+    name: Balsn
+    url: https://github.com/balsn
+  access:
+    visibility: public
+    access_date: '2026-12-13'
+  content_types:
+  - challenge_materials
+  - writeups
+  challenge_count: null
+  categories: []
+  verification:
+    status: verified
+    last_checked: '2026-12-13'
+  licensing:
+    declared_license: null
+    redistribution: unknown
+  references:
+  - title: balsn/balsn-ctf-2022 repository
+    url: https://github.com/balsn/balsn-ctf-2022
+    type: official_repository
+    accessed: '2026-12-13'
+  notes: Organizer-published archive for Balsn CTF 2022 (README-only index of challenges/authors/writeup links). No LICENSE file at HEAD; redistribution unknown. No equivalent 2023 repository exists under the balsn org.
+- schema_version: '1.0'
+  id: bamboofox-ctf-2019
+  name: BambooFox CTF 2019 challenges (bamboofox/BambooFox2019-Challenge)
+  source:
+    type: github
+    url: https://github.com/bamboofox/BambooFox2019-Challenge
+    owner: bamboofox
+    repository: BambooFox2019-Challenge
+    branch: master
+    commit: bc3df970bc02702a783d12211820eca1fe383fd4
+    path: null
+  competition_id: bamboofox
+  edition_year: 2019
+  round_id: main
+  maintainer:
+    type: organization
+    name: BambooFox
+    url: https://github.com/bamboofox
+  access:
+    visibility: public
+    access_date: '2026-12-13'
+  content_types:
+  - challenge_materials
+  challenge_count: null
+  categories: []
+  verification:
+    status: verified
+    last_checked: '2026-12-13'
+  licensing:
+    declared_license: null
+    redistribution: unknown
+  references:
+  - title: bamboofox/BambooFox2019-Challenge repository
+    url: https://github.com/bamboofox/BambooFox2019-Challenge
+    type: official_repository
+    accessed: '2026-12-13'
+  - title: 2019 BambooFox CTF official writeup
+    url: https://bamboofox.org/blog/2019-bamboofox-ctf-official-write-up
+    type: official_website
+    accessed: '2026-12-13'
+  notes: Organizer-published challenge source tree for the 2019 edition (per-challenge directories). No LICENSE file detected; redistribution unknown. No organizer repository for the 2021 edition was located.
+- schema_version: '1.0'
+  id: hitcon-ctf-2024-quals-release
+  name: HITCON CTF 2024 Quals attachments (hitconctf/ctf2024.hitcon.org release v1.0.0)
+  source:
+    type: github
+    url: https://github.com/hitconctf/ctf2024.hitcon.org
+    owner: hitconctf
+    repository: ctf2024.hitcon.org
+    branch: main
+    commit: f695a0f22c9cf9c0addf85628b2a4287c53b744f
+    path: null
+  competition_id: hitcon
+  edition_year: 2024
+  round_id: qualification
+  maintainer:
+    type: organization
+    name: hitconctf (HITCON CTF Team)
+    url: https://github.com/hitconctf
+  access:
+    visibility: public
+    access_date: '2026-12-13'
+  content_types:
+  - challenge_materials
+  challenge_count: null
+  categories: []
+  verification:
+    status: verified
+    last_checked: '2026-12-13'
+  licensing:
+    declared_license: null
+    redistribution: unknown
+  references:
+  - title: hitconctf/ctf2024.hitcon.org releases (v1.0.0 'Quals attachments', 28 assets)
+    url: https://github.com/hitconctf/ctf2024.hitcon.org/releases
+    type: official_repository
+    accessed: '2026-12-13'
+  notes: The repository holds the official 2024 site source; challenge attachments live in GitHub Release v1.0.0 (commit f695a0f, 'Move attachment to github release', 2024-11-19), not in the git tree. No LICENSE detected; redistribution unknown. Equivalent release attachments were not verified for other HITCON years in this pass.
+- schema_version: '1.0'
+  id: maple3142-my-ctf-challenges
+  name: maple3142 challenge-author repository (HITCON / AIS3 EOF / TSJ CTF subsets)
+  source:
+    type: github
+    url: https://github.com/maple3142/My-CTF-Challenges
+    owner: maple3142
+    repository: My-CTF-Challenges
+    branch: master
+    commit: 066f828794fc1643faedeaeb7dce08a10dc0fe0d
+    path: null
+  competition_id: null
+  edition_year: null
+  round_id: null
+  maintainer:
+    type: person
+    name: maple3142
+    url: https://github.com/maple3142
+  access:
+    visibility: public
+    access_date: '2026-12-13'
+  content_types:
+  - challenge_materials
+  - writeups
+  challenge_count: null
+  categories: []
+  verification:
+    status: partially_verified
+    last_checked: '2026-12-13'
+  licensing:
+    declared_license: null
+    redistribution: unknown
+  references:
+  - title: 'maple3142/My-CTF-Challenges repository (README: ''challenges I created'')'
+    url: https://github.com/maple3142/My-CTF-Challenges
+    type: official_repository
+    accessed: '2026-12-13'
+  notes: Challenge-author repository (self-described) containing that author's subsets for multiple Taiwan competitions, including HITCON CTF 2022-2025, AIS3 EOF (incl. 2026), AIS3 pre-exams and TSJ CTF 2022. Registered once with competition_id null because it spans competitions; recorded here as an author (primary-for-its-subset) source, preferred over third-party collectors for those challenges. No LICENSE file at HEAD (raw LICENSE 404 checked); redistribution unknown.
+- schema_version: '1.0'
+  id: naupjjin-thjcc-2026
+  name: THJCC CTF 2026 challenges by Naupjjin (author subset)
+  source:
+    type: github
+    url: https://github.com/Naupjjin/2026-THJCC-CTF-challenge
+    owner: Naupjjin
+    repository: 2026-THJCC-CTF-challenge
+    branch: main
+    commit: 3ddd8ce43516d0c825b8b8f798b9aaea2cdb136b
+    path: null
+  competition_id: thjcc
+  edition_year: 2026
+  round_id: main
+  maintainer:
+    type: person
+    name: Naupjjin
+    url: https://github.com/Naupjjin
+  access:
+    visibility: public
+    access_date: '2026-12-13'
+  content_types:
+  - challenge_materials
+  - writeups
+  challenge_count: null
+  categories: []
+  verification:
+    status: verified
+    last_checked: '2026-12-13'
+  licensing:
+    declared_license: null
+    redistribution: unknown
+  references:
+  - title: Naupjjin/2026-THJCC-CTF-challenge repository (README author line and challenge table)
+    url: https://github.com/Naupjjin/2026-THJCC-CTF-challenge
+    type: official_repository
+    accessed: '2026-12-13'
+  notes: Challenge-author subset only (README lists 2 pwn challenges he authored for THJCC CTF 2026, e.g. Excalipipe). No LICENSE at HEAD; redistribution unknown. Author also published THJCC 2024/2024-winter/2025-summer subsets under his account.
+- schema_version: '1.0'
+  id: naupjjin-nhnc-2025
+  name: No Hack No CTF 2025 challenge by Naupjjin (author subset)
+  source:
+    type: github
+    url: https://github.com/Naupjjin/2025-NHNC-CTF-challenge
+    owner: Naupjjin
+    repository: 2025-NHNC-CTF-challenge
+    branch: main
+    commit: 2c419d188419bbc0c4d70a5e0d7d36e5227bde09
+    path: null
+  competition_id: nohacknoctf
+  edition_year: 2025
+  round_id: main
+  maintainer:
+    type: person
+    name: Naupjjin
+    url: https://github.com/Naupjjin
+  access:
+    visibility: public
+    access_date: '2026-12-13'
+  content_types:
+  - challenge_materials
+  - writeups
+  challenge_count: null
+  categories: []
+  verification:
+    status: verified
+    last_checked: '2026-12-13'
+  licensing:
+    declared_license: null
+    redistribution: unknown
+  references:
+  - title: Naupjjin/2025-NHNC-CTF-challenge repository (README author line; challenge 'No.549')
+    url: https://github.com/Naupjjin/2025-NHNC-CTF-challenge
+    type: official_repository
+    accessed: '2026-12-13'
+  notes: Single-challenge author subset (README checked). No LICENSE at HEAD; redistribution unknown. No organizer (ICEDTEA) challenge repository was located.
+- schema_version: '1.0'
+  id: naupjjin-ais3-preexam-2025
+  name: AIS3 pre-exam & MyFirstCTF 2025 challenges by Naupjjin (author subset)
+  source:
+    type: github
+    url: https://github.com/Naupjjin/2025-AIS3-pre-exam-challenge
+    owner: Naupjjin
+    repository: 2025-AIS3-pre-exam-challenge
+    branch: main
+    commit: 5731f7da83c74d1e3c77396e99d7ff4516de9d3b
+    path: null
+  competition_id: ais3-myfirstctf
+  edition_year: 2025
+  round_id: main
+  maintainer:
+    type: person
+    name: Naupjjin
+    url: https://github.com/Naupjjin
+  access:
+    visibility: public
+    access_date: '2026-12-13'
+  content_types:
+  - challenge_materials
+  - writeups
+  challenge_count: null
+  categories: []
+  verification:
+    status: verified
+    last_checked: '2026-12-13'
+  licensing:
+    declared_license: null
+    redistribution: unknown
+  references:
+  - title: Naupjjin/2025-AIS3-pre-exam-challenge repository (README author line and challenge table)
+    url: https://github.com/Naupjjin/2025-AIS3-pre-exam-challenge
+    type: official_repository
+    accessed: '2026-12-13'
+  notes: Author subset for the jointly-run AIS3 2025 pre-exam/MyFirstCTF challenges (README lists 4 challenges). Registered under ais3-myfirstctf; the same event also served as the AIS3 summer-school pre-exam. No LICENSE at HEAD; redistribution unknown.
+- schema_version: '1.0'
+  id: pwn2ooown-eof-2026-livectf
+  name: AIS3 EOF 2026 Final LiveCTF challenges (pwn2ooown/LiveCTF-EOF2026)
+  source:
+    type: github
+    url: https://github.com/pwn2ooown/LiveCTF-EOF2026
+    owner: pwn2ooown
+    repository: LiveCTF-EOF2026
+    branch: main
+    commit: 5c05c30a0b15cf7c946bdd6be5f32662ecf056ff
+    path: null
+  competition_id: ais3-eof
+  edition_year: 2026
+  round_id: final
+  maintainer:
+    type: person
+    name: pwn2ooown
+    url: https://github.com/pwn2ooown
+  access:
+    visibility: public
+    access_date: '2026-12-13'
+  content_types:
+  - challenge_materials
+  - writeups
+  challenge_count: null
+  categories: []
+  verification:
+    status: verified
+    last_checked: '2026-12-13'
+  licensing:
+    declared_license: CC-BY-4.0
+    redistribution: permitted
+  references:
+  - title: pwn2ooown/LiveCTF-EOF2026 repository (README lists challenges and their authors)
+    url: https://github.com/pwn2ooown/LiveCTF-EOF2026
+    type: official_repository
+    accessed: '2026-12-13'
+  - title: LICENSE file at HEAD (Creative Commons Attribution 4.0)
+    url: https://raw.githubusercontent.com/pwn2ooown/LiveCTF-EOF2026/main/LICENSE
+    type: official_repository
+    accessed: '2026-12-13'
+  notes: Collective challenge-author repository for the 2026 AIS3 EOF Final LiveCTF (README names per-challenge authors). LICENSE at HEAD is CC BY 4.0, checked directly; redistribution permitted with attribution. Coverage is the LiveCTF portion of the final only.
+- schema_version: '1.0'
+  id: pwn2ooown-my-ctf-challenges-public
+  name: pwn2ooown public challenge repository (TSCCTF subsets, among others)
+  source:
+    type: github
+    url: https://github.com/pwn2ooown/My-CTF-Challenges-Public
+    owner: pwn2ooown
+    repository: My-CTF-Challenges-Public
+    branch: main
+    commit: 69ecc7941290d913c1449a1902b80da997772cd4
+    path: null
+  competition_id: tscctf
+  edition_year: null
+  round_id: null
+  maintainer:
+    type: person
+    name: pwn2ooown
+    url: https://github.com/pwn2ooown
+  access:
+    visibility: public
+    access_date: '2026-12-13'
+  content_types:
+  - challenge_materials
+  - writeups
+  challenge_count: null
+  categories: []
+  verification:
+    status: verified
+    last_checked: '2026-12-13'
+  licensing:
+    declared_license: CC-BY-SA-4.0
+    redistribution: permitted
+  references:
+  - title: pwn2ooown/My-CTF-Challenges-Public repository (README lists TSCCTF 2024/2025 challenges he created)
+    url: https://github.com/pwn2ooown/My-CTF-Challenges-Public
+    type: official_repository
+    accessed: '2026-12-13'
+  - title: LICENSE file at HEAD (Creative Commons Attribution-ShareAlike 4.0)
+    url: https://raw.githubusercontent.com/pwn2ooown/My-CTF-Challenges-Public/main/LICENSE
+    type: official_repository
+    accessed: '2026-12-13'
+  notes: Author repository; README-checked subsets include TSCCTF 2024 and 2025 pwn challenges he authored, plus AIS3 pre-exam/MyFirstCTF and NCKU Freshmen Cup subsets (registered here under tscctf with edition null). LICENSE at HEAD is CC BY-SA 4.0, checked directly; redistribution permitted with attribution and share-alike. Tests of individual directories for exact challenge counts were not performed.
+- schema_version: '1.0'
+  id: sajjadium-ctf-archives
+  name: sajjadium/ctf-archives (third-party collection, fallback only)
+  source:
+    type: github
+    url: https://github.com/sajjadium/ctf-archives
+    owner: sajjadium
+    repository: ctf-archives
+    branch: main
+    commit: 6267f61925fb631caf2d51ed7b3d614a39ec1561
+    path: null
+  competition_id: null
+  edition_year: null
+  round_id: null
+  maintainer:
+    type: person
+    name: Sajjad Arshad (sajjadium)
+    url: https://github.com/sajjadium
+  access:
+    visibility: public
+    access_date: '2026-12-13'
+  content_types:
+  - challenge_materials
+  challenge_count: null
+  categories: []
+  verification:
+    status: partially_verified
+    last_checked: '2026-12-13'
+  licensing:
+    declared_license: MIT
+    redistribution: unknown
+  references:
+  - title: sajjadium/ctf-archives repository
+    url: https://github.com/sajjadium/ctf-archives
+    type: third_party_archive
+    accessed: '2026-12-13'
+  - title: ctfs/CRHC/2025 directory (example Taiwan path)
+    url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/CRHC/2025
+    type: third_party_archive
+    accessed: '2026-12-13'
+  notes: 'Third-party collector, deprioritized: use only where no organizer/author source above exists (e.g. CRHC 2025, TSCCTF, THJCC and HITCON years other than 2024 quals). The repository''s own MIT LICENSE (checked at HEAD) is the collector''s license for the repo as software and does not clear rights in the underlying third-party challenge files, so redistribution stays unknown and per-challenge provenance/rights must be established before any import. Taiwan directories previously indexed: Balsn, BambooFox, CRHC, HITCON, NoHackNoCTF, THJCC, TSCCTF.'

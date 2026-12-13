@@ -1,0 +1,24 @@
+schema_version: '1.0'
+id: tscctf-2026
+competition_id: tscctf
+year: 2026
+name: TSCCTF 2026
+status: completed
+verification: corroborated
+dates:
+  start: null
+  end: null
+statistics:
+  participant_count: 176
+  challenge_count: null
+references:
+- title: TSCCTF 2026 report (iThome; 48-hour online individual format, 176 participants)
+  url: https://www.ithome.com.tw/pr/175171
+  type: other
+  accessed: '2026-12-13'
+- title: TSCCTF official CTFd site (2026 edition)
+  url: https://ctfd.tscctf.com/
+  type: official_website
+  accessed: '2026-12-13'
+challenge_materials_imported: false
+notes: Third edition. Exact contest dates not stated in the sources checked and remain null.

@@ -1,0 +1,20 @@
+schema_version: '1.0'
+id: ais3-eof-2026
+competition_id: ais3-eof
+year: 2026
+name: AIS3 EOF CTF 2026
+status: completed
+verification: verified
+dates:
+  start: '2025-12-20'
+  end: '2026-02-01'
+statistics:
+  participant_count: null
+  challenge_count: null
+references:
+- title: AIS3 EOF CTF 2026 official schedule (qualification Dec 2025; final Jan-Feb 2026)
+  url: https://ais3.org/eof/
+  type: official_website
+  accessed: '2026-12-13'
+challenge_materials_imported: false
+notes: 'Cross-year edition: qualification in Dec 2025, onsite final 2026-01-31 to 2026-02-01.'

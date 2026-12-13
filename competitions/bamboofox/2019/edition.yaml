@@ -1,0 +1,28 @@
+schema_version: '1.0'
+id: bamboofox-2019
+competition_id: bamboofox
+year: 2019
+name: BambooFox CTF 2019
+status: completed
+verification: corroborated
+dates:
+  start: '2019-12-31'
+  end: '2020-01-01'
+statistics:
+  participant_count: null
+  challenge_count: null
+references:
+- title: BambooFox2019-Challenge repository (organizer GitHub org)
+  url: https://github.com/bamboofox/BambooFox2019-Challenge
+  type: official_repository
+  accessed: '2026-12-13'
+- title: 2019 BambooFox CTF official writeup (BambooFox site)
+  url: https://bamboofox.org/blog/2019-bamboofox-ctf-official-write-up
+  type: official_website
+  accessed: '2026-12-13'
+- title: CTFtime BambooFox CTF event 953
+  url: https://ctftime.org/event/953/
+  type: third_party_archive
+  accessed: '2026-12-13'
+challenge_materials_imported: false
+notes: 'Edition held over the 2019/2020 new year (CTFtime event 953: 2019-12-31 to 2020-01-01 UTC); organizer''s official writeup names it the 2019 edition.'

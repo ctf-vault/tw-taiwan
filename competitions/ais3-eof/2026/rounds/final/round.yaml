@@ -1,0 +1,24 @@
+schema_version: '1.0'
+id: final
+competition_id: ais3-eof
+edition_year: 2026
+division_id: null
+name: Final
+original_name: null
+sequence: 2
+type: final
+delivery: onsite
+description: Onsite final (Taichung venue per official schedule).
+dates:
+  start: '2026-01-31'
+  end: '2026-02-01'
+statistics:
+  challenge_count: null
+  participant_count: null
+references:
+- title: AIS3 EOF CTF 2026 official schedule (qualification Dec 2025; final Jan-Feb 2026)
+  url: https://ais3.org/eof/
+  type: official_website
+  accessed: '2026-12-13'
+verification: verified
+notes: null

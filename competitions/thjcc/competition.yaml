@@ -1,0 +1,26 @@
+schema_version: '1.0'
+id: thjcc
+name: THJCC CTF
+country: TW
+organizer:
+  name: SCINT 北臺灣學生資訊社群, SCIST 南臺灣學生資訊社群, SCAICT 中部高中電資社團聯合會議
+  website: https://scint.org/
+website: https://thjcc.org/
+description: Beginner-friendly online jeopardy CTF for Taiwan high-school/vocational students, co-organized by Taiwanese student information communities SCINT, SCIST and SCAICT.
+metadata:
+  established_year: 2024
+  recurring: true
+  formats:
+  - jeopardy
+status: active
+verification: verified
+references:
+- title: THJCC official site (organizers SCINT/SCIST/SCAICT; Taiwan high-school competition)
+  url: https://thjcc.org/
+  type: official_website
+  accessed: '2026-12-13'
+- title: SCINT GitHub organization (organizer; thjcc.org site source)
+  url: https://github.com/official-scint/thjcc.org
+  type: official_repository
+  accessed: '2026-12-13'
+notes: Additional 2024-winter and 2025 editions are evidenced by challenge-author repositories but are not recorded here pending per-edition date verification. The student/open prize-eligibility distinction shares one challenge platform and is noted here rather than modeled as divisions.

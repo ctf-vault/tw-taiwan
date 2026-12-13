@@ -1,0 +1,24 @@
+schema_version: '1.0'
+id: tscctf-2024
+competition_id: tscctf
+year: 2024
+name: TSCCTF 2024
+status: completed
+verification: corroborated
+dates:
+  start: null
+  end: null
+statistics:
+  participant_count: null
+  challenge_count: null
+references:
+- title: NCKU CTF club site (co-founding club; TSCCTF held annually in winter)
+  url: https://nckuctf.org/
+  type: other
+  accessed: '2026-12-13'
+- title: Challenge author CV (2024 TSCCTF challenges created; Jan 2024)
+  url: https://pwn2ooown.tech/about
+  type: other
+  accessed: '2026-12-13'
+challenge_materials_imported: false
+notes: Inaugural edition per the 2025 organizer description (co-hosted by 13 universities). Exact dates not recorded.

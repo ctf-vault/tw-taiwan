@@ -1,0 +1,22 @@
+schema_version: '1.0'
+id: golden-shield
+name: 資安技能金盾獎
+country: TW
+organizer:
+  name: 數位發展部資通安全署 (Administration for Cyber Security, moda)
+  website: https://csc.nics.nat.gov.tw/
+website: https://csc.nics.nat.gov.tw/
+description: 'Taiwan government student cybersecurity skills competition (organized by moda''s Administration for Cyber Security and run by the National Institute of Cyber Security): a multiple-choice preliminary round, then an onsite jeopardy-mode final.'
+metadata:
+  established_year: null
+  recurring: true
+  formats:
+  - jeopardy
+status: active
+verification: verified
+references:
+- title: Golden Shield official competition site (csc.nics.nat.gov.tw)
+  url: https://csc.nics.nat.gov.tw/
+  type: official_website
+  accessed: '2026-12-13'
+notes: The 2026 edition is the 21st (organizer statement); established_year is left null rather than inferred from the edition count. The preliminary round is a multiple-choice knowledge exam, not a challenge CTF; only the final uses a jeopardy CTF format.

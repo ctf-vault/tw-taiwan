@@ -1,0 +1,26 @@
+schema_version: '1.0'
+id: ais3-myfirstctf
+name: AIS3 MyFirstCTF
+country: TW
+organizer:
+  name: 教育部跨領域資通訊安全人才培育計畫推動辦公室 (MOE cross-disciplinary information security talent program office)
+  website: https://ais3.org/
+website: https://ais3.org/mfctf/
+description: Beginner onsite jeopardy CTF for students in Taiwan, run under the Ministry of Education AIS3 program since at least 2018 (official site archive links 2018-2026). Held on the same day as the AIS3 summer-school pre-exam, as a distinct event.
+metadata:
+  established_year: 2018
+  recurring: true
+  formats:
+  - jeopardy
+status: active
+verification: verified
+references:
+- title: AIS3 MyFirstCTF official site (organizer and 2018-2026 edition archive)
+  url: https://ais3.org/mfctf/
+  type: official_website
+  accessed: '2026-12-13'
+- title: AIS3 official site
+  url: https://ais3.org/
+  type: official_website
+  accessed: '2026-12-13'
+notes: Only the 2025 and 2026 editions are recorded canonically (exact dates verified); 2018-2024 editions are linked from the official archive but not dated here.

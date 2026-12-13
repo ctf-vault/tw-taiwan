@@ -1,0 +1,30 @@
+schema_version: '1.0'
+id: tscctf
+name: TSCCTF
+country: TW
+organizer:
+  name: Taiwan Security Club (臺灣資安社群聯盟)
+  website: null
+website: https://ctfd.tscctf.com/
+description: Student-run jeopardy CTF organized by the Taiwan Security Club, formed by cybersecurity clubs of universities/colleges across Taiwan; aimed at beginners.
+metadata:
+  established_year: 2024
+  recurring: true
+  formats:
+  - jeopardy
+status: active
+verification: corroborated
+references:
+- title: TSCCTF official CTFd site
+  url: https://ctfd.tscctf.com/
+  type: official_website
+  accessed: '2026-12-13'
+- title: CTFtime TSCCTF 2025 event 2598 (Taiwan Security Club organizer description)
+  url: https://ctftime.org/event/2598/
+  type: third_party_archive
+  accessed: '2026-12-13'
+- title: TSCCTF 2026 report (Taiwan Security Club organizer; 176 participants)
+  url: https://www.ithome.com.tw/pr/175171
+  type: other
+  accessed: '2026-12-13'
+notes: Exact contest dates for the 2024 and 2026 editions were not stated in the sources checked and remain null.

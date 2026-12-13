@@ -1,0 +1,20 @@
+schema_version: '1.0'
+id: nohacknoctf-2024
+competition_id: nohacknoctf
+year: 2024
+name: No Hack No CTF 2024
+status: completed
+verification: corroborated
+dates:
+  start: '2024-11-16'
+  end: '2024-11-17'
+statistics:
+  participant_count: null
+  challenge_count: null
+references:
+- title: CTFtime NoHackNoCTF event 2574
+  url: https://ctftime.org/event/2574/
+  type: third_party_archive
+  accessed: '2026-12-13'
+challenge_materials_imported: false
+notes: null

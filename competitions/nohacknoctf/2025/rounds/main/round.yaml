@@ -1,0 +1,23 @@
+schema_version: '1.0'
+id: main
+competition_id: nohacknoctf
+edition_year: 2025
+division_id: null
+name: Main
+original_name: null
+type: other
+delivery: online
+description: null
+dates:
+  start: '2025-07-05'
+  end: '2025-07-07'
+statistics:
+  challenge_count: null
+  participant_count: null
+references:
+- title: CTFtime NoHackNoCTF event 2818
+  url: https://ctftime.org/event/2818/
+  type: third_party_archive
+  accessed: '2026-12-13'
+verification: corroborated
+notes: null

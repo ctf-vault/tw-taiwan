@@ -1,0 +1,20 @@
+schema_version: '1.0'
+id: nohacknoctf-2025
+competition_id: nohacknoctf
+year: 2025
+name: No Hack No CTF 2025
+status: completed
+verification: corroborated
+dates:
+  start: '2025-07-05'
+  end: '2025-07-07'
+statistics:
+  participant_count: null
+  challenge_count: null
+references:
+- title: CTFtime NoHackNoCTF event 2818
+  url: https://ctftime.org/event/2818/
+  type: third_party_archive
+  accessed: '2026-12-13'
+challenge_materials_imported: false
+notes: null

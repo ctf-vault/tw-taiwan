@@ -1,0 +1,26 @@
+schema_version: '1.0'
+id: ais3-eof
+name: AIS3 EOF CTF
+country: TW
+organizer:
+  name: 教育部資訊安全人才培育計畫推動辦公室 (Ministry of Education Information Security Talent Cultivation Program Office)
+  website: https://ais3.org/
+website: https://ais3.org/eof/
+description: 'Advanced offensive/defense contest run under Taiwan''s Ministry of Education AIS3 program: an online jeopardy qualification round followed by an onsite mixed-format final (jeopardy/attack-defense/king-of-the-hill elements), teams of four students.'
+metadata:
+  established_year: null
+  recurring: true
+  formats:
+  - mixed
+status: active
+verification: verified
+references:
+- title: AIS3 EOF official site (MOE program office organizer)
+  url: https://ais3.org/eof/
+  type: official_website
+  accessed: '2026-12-13'
+- title: AIS3 official site (MOE-supervised program)
+  url: https://ais3.org/
+  type: official_website
+  accessed: '2026-12-13'
+notes: 'Edition year follows the final''s year: qualification runs in Dec/Jan before a Jan/Feb final (cross-year editions). Only editions with fully dated official schedules are recorded.'

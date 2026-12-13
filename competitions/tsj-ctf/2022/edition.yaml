@@ -1,0 +1,20 @@
+schema_version: '1.0'
+id: tsj-ctf-2022
+competition_id: tsj-ctf
+year: 2022
+name: TSJ CTF 2022
+status: completed
+verification: corroborated
+dates:
+  start: '2022-02-26'
+  end: '2022-02-28'
+statistics:
+  participant_count: null
+  challenge_count: null
+references:
+- title: CTFtime TSJ CTF 2022 event 1547 (organizer XxTSJxX)
+  url: https://ctftime.org/event/1547/
+  type: third_party_archive
+  accessed: '2026-12-13'
+challenge_materials_imported: false
+notes: First edition (per participant report).

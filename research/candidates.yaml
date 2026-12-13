@@ -1,2 +1,96 @@
-schema_version: "1.0"
-candidates: []
+schema_version: '1.0'
+candidates:
+- name: AEGIS CTF (神盾盃資安競賽)
+  possible_id: aegis-ctf
+  status: needs_scope_review
+  reason: A Taiwan CTF-format competition under this name is evidenced for 2025 (online jeopardy qualifier 2025-09-27 plus onsite red-team/boss attack-defense final 2025-11-22 to 2025-11-23 in Tainan) and as an NCSIST-led AI-security CTF invitational track in 2026 (online qualifier 2026-09-17 to 2026-09-19, final 2026-11-07 to 2026-11-08 at NCKU). Organizer and format appear to have changed between editions, so series continuity and edition identity are not yet high-confidence.
+  next_steps:
+  - Confirm from the organizer (NCSIST / aegis.ctf@gmail.com) whether the 2026 invitational track is the same competition series as the 2023-2025 神盾盃 editions.
+  - Find the official 2025 rules/announcement (the survey-linked announcement was not retrievable) to fix the 2025 organizer of record.
+  - Only then promote with per-edition organizers, rounds and dates.
+  references:
+  - title: 2026 神盾盃國際邀請賽暨國防AI競賽 official site (NCSIST organizer; AI攻防CTF track, qualifier and final dates)
+    url: https://defense-ai.tw/
+    type: official_website
+    accessed: '2026-12-13'
+  - title: 2025 神盾盃 listing (jeopardy qualifier and onsite final dates; organizer 大臺南會展中心)
+    url: https://bhuntr.com/tw/competitions/qiodzmuyrj985ojye9
+    type: other
+    accessed: '2026-12-13'
+- name: HITCON Cyber Range
+  possible_id: hitcon-cyber-range
+  status: needs_scope_review
+  reason: A distinct blue-team competition run by HIT/ITRI in Taiwan (2026 edition alongside HITCON CTF, organized by the same bodies). Organizer scope is clear, but its format is an incident-response/defense exercise against simulated attacks rather than a jeopardy-style CTF; whether this archive includes defense-range exercises needs a scope decision before promotion.
+  next_steps:
+  - Decide archive scope for blue-team/defense exercises versus jeopardy/attack-defense CTF formats.
+  - If in scope, record HITCON Cyber Range as its own competition (do not merge into HITCON CTF) with per-edition dates from hitcon.org.
+  references:
+  - title: HITCON Cyber Range x CTF 2026 official page (separate blue-team competition, same organizers)
+    url: https://hitcon.org/2026/CyberRangexCTF/index.html
+    type: official_website
+    accessed: '2026-12-13'
+  - title: Association of Hackers in Taiwan projects page (HITCON Cyber Range listed separately from HITCON CTF)
+    url: https://hacker.org.tw/en/projects
+    type: official_website
+    accessed: '2026-12-13'
+- name: NCKU Freshmen Cup (成大新生盃 CTF)
+  possible_id: ncku-freshmen-cup
+  status: needs_scope_review
+  reason: An internal beginner CTF for NCKU freshmen run by the NCKU cybersecurity club (challenge-author CV evidences 2023 and 2024 editions led/coordinated by a club co-founder; challenges are in the author's public repository). Taiwanese organizer and CTF format are clear, but whether closed internal club cups are in archive scope (versus public/national competitions like TSCCTF) needs a scope decision.
+  next_steps:
+  - Decide whether internal university-club competitions are in scope.
+  - If in scope, obtain exact edition dates and organizer confirmation from NCKUCTF (nckuctf.org) before promoting.
+  references:
+  - title: Challenge author CV (led 2023 and coordinated 2024 NCKU Freshmen Cup CTF competition)
+    url: https://pwn2ooown.tech/about
+    type: other
+    accessed: '2026-12-13'
+  - title: Author's public challenge repository (2023_NCKUCTF_Freshmen_Cup tree)
+    url: https://github.com/pwn2ooown/My-CTF-Challenges-Public/tree/main/2023_NCKUCTF_Freshmen_Cup
+    type: other
+    accessed: '2026-12-13'
+- name: NTUTCTF
+  possible_id: ntutctf
+  status: needs_scope_review
+  reason: 'Only a single secondary mention was located: a challenge author''s CV lists a ''Challenge Author, NTUTCTF 2026'' role. No official National Taipei University of Technology announcement, competition site, or edition dates were found in this research, so event identity and organizer are not yet established.'
+  next_steps:
+  - Search NTUT (國立臺北科技大學) official announcements and CTFtime for a 2026 NTUTCTF listing.
+  - Confirm organizer, format, and exact edition dates from a primary NTUT source before promotion.
+  references:
+  - title: Challenge author profile listing NTUTCTF 2026 challenge-author role
+    url: https://suzu.tw/about
+    type: other
+    accessed: '2026-12-13'
+- name: DEF CON Taiwan
+  possible_id: defcon-taiwan
+  status: excluded_pending_evidence
+  reason: No evidence was found of a distinct CTF competition organized by a Taiwanese DEF CON Taiwan entity. Search results are the US DEF CON CTF (organizer is not Taiwanese) and Taiwanese teams' participation in it, which AGENTS.md section 10A explicitly puts out of scope (held in Taiwan / Taiwanese participation alone is not inclusion).
+  next_steps:
+  - Only reconsider if a primary source shows a Taiwan-organized DEF CON-branded CTF competition (not merely a local DEF CON Group meetup or participation in US DEF CON CTF).
+  references:
+  - title: DEF CON official site (DEF CON CTF organizer lineage is US-based)
+    url: https://defcon.org/
+    type: other
+    accessed: '2026-12-13'
+- name: 全國技能競賽 網路安全職類 (National Skills Competition - Cybersecurity)
+  possible_id: national-skills-cybersecurity
+  status: excluded_pending_evidence
+  reason: By all indications this is a WorldSkills-style occupational skills contest (practical workstation tasks judged against occupational standards, with regional/national rounds), not a jeopardy/attack-defense CTF series with an archivable challenge set. Taiwanese organizer scope is not in doubt, but CTF identity is.
+  next_steps:
+  - Reconsider only if the organizer (Workforce Development Agency) publishes a flag/challenge-based CTF format with per-edition challenge materials.
+  references:
+  - title: Participant CV listing 全國技能競賽（網路安全） placements (lead only, not organizer evidence)
+    url: https://solarfish.me/about
+    type: other
+    accessed: '2026-12-13'
+- name: TCat T貓盃全國資安基礎實務能力競賽
+  possible_id: tcat
+  status: excluded_pending_evidence
+  reason: 'Organizer (NCKU 資通安全研究與教學中心, Taiwan) and editions (2022, 2023) are evidenced by official rules pages, but the format is a knowledge/skills examination: preliminary is multiple-choice (2023 rules describe a 2-hour jeopardy-style knowledge test; 2022 was single/multiple-choice questions) and the final is timed practical tasks with uploaded answers. No flag-based challenge archive was evidenced, so CTF identity for this archive is not established.'
+  next_steps:
+  - Confirm the final-round task format from a recent edition's rules; only reconsider if it became a flag-based jeopardy CTF with published challenges.
+  references:
+  - title: 2023 TCat rules (NCKU TWISC; preliminary/final formats)
+    url: https://tcat2023.twisc.ncku.edu.tw/rule
+    type: official_website
+    accessed: '2026-12-13'

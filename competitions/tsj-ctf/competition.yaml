@@ -1,0 +1,26 @@
+schema_version: '1.0'
+id: tsj-ctf
+name: TSJ CTF
+country: TW
+organizer:
+  name: TSJ (Taiwanese Security Jerks)
+  website: null
+website: https://ctf.tsj.tw/
+description: 'Online jeopardy CTF organized by TSJ (Taiwanese Security Jerks: 10sec x BambooFox x Goburin'' x NCtfU x Ret2NOP per its CTFtime team page).'
+metadata:
+  established_year: 2022
+  recurring: null
+  formats:
+  - jeopardy
+status: unknown
+verification: corroborated
+references:
+- title: CTFtime TSJ team page (Taiwanese Security Jerks; organizer of TSJ CTF 2022)
+  url: https://ctftime.org/team/150366/
+  type: third_party_archive
+  accessed: '2026-12-13'
+- title: CTFtime TSJ CTF 2022 event 1547
+  url: https://ctftime.org/event/1547/
+  type: third_party_archive
+  accessed: '2026-12-13'
+notes: Only the first (2022) edition was located; recurrence/lifecycle left unknown.

@@ -1,0 +1,26 @@
+schema_version: '1.0'
+id: nohacknoctf
+name: No Hack No CTF
+country: TW
+organizer:
+  name: ICEDTEA
+  website: https://ic3dt3a.org/
+website: https://nhnc.ic3dt3a.org/
+description: Online jeopardy CTF organized by ICEDTEA, whose official event pages describe it as a cybersecurity team from Taiwan.
+metadata:
+  established_year: 2024
+  recurring: true
+  formats:
+  - jeopardy
+status: active
+verification: verified
+references:
+- title: No Hack No CTF official site (organized by ICEDTEA, a team from Taiwan)
+  url: https://nhnc.ic3dt3a.org/
+  type: official_website
+  accessed: '2026-12-13'
+- title: ICEDTEA official site
+  url: https://ic3dt3a.org/
+  type: official_website
+  accessed: '2026-12-13'
+notes: No organizer challenge repository was located; a challenge-author subset is registered in archives/repositories.yaml.

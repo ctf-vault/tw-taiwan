@@ -1,0 +1,20 @@
+schema_version: '1.0'
+id: ais3-eof-2023
+competition_id: ais3-eof
+year: 2023
+name: AIS3 EOF CTF 2023
+status: completed
+verification: verified
+dates:
+  start: '2023-01-06'
+  end: '2023-02-12'
+statistics:
+  participant_count: null
+  challenge_count: null
+references:
+- title: AIS3 EOF CTF 2023 official page (qualification and final schedule)
+  url: https://ais3.org/eof2022
+  type: official_website
+  accessed: '2026-12-13'
+challenge_materials_imported: false
+notes: null

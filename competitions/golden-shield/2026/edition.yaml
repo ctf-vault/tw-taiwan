@@ -1,0 +1,24 @@
+schema_version: '1.0'
+id: golden-shield-2026
+competition_id: golden-shield
+year: 2026
+name: 第21屆資安技能金盾獎
+status: completed
+verification: verified
+dates:
+  start: '2026-10-17'
+  end: '2026-11-27'
+statistics:
+  participant_count: null
+  challenge_count: null
+references:
+- title: '115年度第21屆資安技能金盾獎競賽要點 (official rules: organizer, schedule, jeopardy final)'
+  url: https://coinformation.nutc.edu.tw/var/file/62/1062/img/A09000000E_1150090188_senddoc1_Attach1.pdf
+  type: organizer_announcement
+  accessed: '2026-12-13'
+- title: 'MODA ACS press release: 21st Golden Shield final (2026-11-27, jeopardy CTF mode)'
+  url: https://moda.gov.tw/ACS/press/news/press/21646
+  type: organizer_announcement
+  accessed: '2026-12-13'
+challenge_materials_imported: false
+notes: 224 teams registered for the 2026 edition (organizer press release); divisions are the university and high-school groups with separate quotas/rankings.
