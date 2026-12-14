@@ -1,0 +1,74 @@
+schema_version: '1.0'
+id: bamboofox-ctf-2018-main-crypto-001
+name: baby-lea
+slug: 001-baby-lea
+original_name: baby-lea
+competition_id: bamboofox-ctf
+edition_year: 2018
+division_id: null
+round_id: main
+category: crypto
+original_category: CRYPTO
+description: null
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors:
+- name: OAlienO
+  team: BambooFox
+organization: BambooFox
+provenance:
+  archive_id: bamboofox-ctf-playstation
+  source_type: git
+  repository: https://github.com/bamboofox/CTF-PlayStation
+  commit: 8e2a2100d9c0109732bb3eb32533e9f2a01c1bc6
+  original_path: BAMBOOFOX-CTF-2018/baby-lea
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: true
+  checksums:
+  - path: docker-compose.yml
+    algorithm: sha256
+    value: a7a274743317a09d453e2f45b4090927156b2b0447d5fcb072ad21cb18106b07
+  - path: share/ctf
+    algorithm: sha256
+    value: ec143056561fc262ef6124de0e6f8897dff6f57856aa99f3c19e6562f5575714
+  - path: share/flag
+    algorithm: sha256
+    value: 27a007dd0a7fa6178d0e85f5c55dd49c2663bc4e0de23d55aa122eb564adeee5
+  - path: share/salt
+    algorithm: sha256
+    value: adfb5d9583bc85363de508a457fb49ee692652f4c6c955aad4d0dba85dae582f
+  - path: share/server.py
+    algorithm: sha256
+    value: 3fea22d5ab9be15d99b9b128ce050f9d20949d8e2b20eb4591d8d7495543faf0
+  - path: xinetd
+    algorithm: sha256
+    value: d7c2ec5297d015973cda8ea864dbf3ca03ad5f156d0860b3a091b1ff12957017
+licensing:
+  declared_license: null
+  copyright_holder: null
+  redistribution: permitted
+  attribution_required: true
+  attribution: null
+  permission_reference: MIT default per docs/licensing-policy.md (no upstream LICENSE in CTF-PlayStation; live flags ship inside the challenge files and stay archived under the MIT default)
+environment:
+  type: nc
+  services:
+  - tcp/5566
+  requirements:
+  - image bamboofox/crypto:base
+  - python3
+  - hash length-extension tooling
+references:
+- title: https://github.com/bamboofox/CTF-PlayStation/tree/8e2a2100d9c0109732bb3eb32533e9f2a01c1bc6/BAMBOOFOX-CTF-2018/baby-lea
+  url: https://github.com/bamboofox/CTF-PlayStation/tree/8e2a2100d9c0109732bb3eb32533e9f2a01c1bc6/BAMBOOFOX-CTF-2018/baby-lea
+  type: official_repository
+  accessed: '2026-12-14'
+verification: unverified
+notes: Classic SHA-256 length extension attack; intro tier of the baby-lea series.

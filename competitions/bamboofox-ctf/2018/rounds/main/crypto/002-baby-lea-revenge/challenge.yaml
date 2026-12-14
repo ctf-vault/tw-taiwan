@@ -1,0 +1,76 @@
+schema_version: '1.0'
+id: bamboofox-ctf-2018-main-crypto-002
+name: baby-lea-revenge
+slug: 002-baby-lea-revenge
+original_name: baby-lea-revenge
+competition_id: bamboofox-ctf
+edition_year: 2018
+division_id: null
+round_id: main
+category: crypto
+original_category: CRYPTO
+description: null
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors:
+- name: OAlienO
+  team: BambooFox
+organization: BambooFox
+provenance:
+  archive_id: bamboofox-ctf-playstation
+  source_type: git
+  repository: https://github.com/bamboofox/CTF-PlayStation
+  commit: 8e2a2100d9c0109732bb3eb32533e9f2a01c1bc6
+  original_path: BAMBOOFOX-CTF-2018/baby-lea-revenge
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: true
+  checksums:
+  - path: docker-compose.yml
+    algorithm: sha256
+    value: b9af41fe9c7f6035b1bfea1e5c9ba2d1ffe3d4467cbb8f17851cb7ae4e66b9dc
+  - path: share/ctf
+    algorithm: sha256
+    value: ec143056561fc262ef6124de0e6f8897dff6f57856aa99f3c19e6562f5575714
+  - path: share/flag
+    algorithm: sha256
+    value: 29d3ac48e365c9db6da8a32ce85e8513f0311ae08c75f967ac89a031cb9ef52e
+  - path: share/key
+    algorithm: sha256
+    value: 1f0acfe9590dde5557803df668e3934ff8e23124d17fd43cee4356cea1585d46
+  - path: share/salt
+    algorithm: sha256
+    value: adfb5d9583bc85363de508a457fb49ee692652f4c6c955aad4d0dba85dae582f
+  - path: share/server.py
+    algorithm: sha256
+    value: 4f45401bdf9e05c683c486523744342a14dccf2350ce8d1dc6293270be943224
+  - path: xinetd
+    algorithm: sha256
+    value: d7c2ec5297d015973cda8ea864dbf3ca03ad5f156d0860b3a091b1ff12957017
+licensing:
+  declared_license: null
+  copyright_holder: null
+  redistribution: permitted
+  attribution_required: true
+  attribution: null
+  permission_reference: MIT default per docs/licensing-policy.md (no upstream LICENSE in CTF-PlayStation; live flags ship inside the challenge files and stay archived under the MIT default)
+environment:
+  type: nc
+  services:
+  - tcp/5566
+  requirements:
+  - image bamboofox/crypto:base
+  - python3
+references:
+- title: https://github.com/bamboofox/CTF-PlayStation/tree/8e2a2100d9c0109732bb3eb32533e9f2a01c1bc6/BAMBOOFOX-CTF-2018/baby-lea-revenge
+  url: https://github.com/bamboofox/CTF-PlayStation/tree/8e2a2100d9c0109732bb3eb32533e9f2a01c1bc6/BAMBOOFOX-CTF-2018/baby-lea-revenge
+  type: official_repository
+  accessed: '2026-12-14'
+verification: unverified
+notes: AES-CBC token; pad-strip plus IV tampering to move "user=admin" into the token.

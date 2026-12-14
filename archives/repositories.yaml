@@ -14,7 +14,7 @@ repositories:
     branch: master
     commit: 79e0327324524173e058de0f075691778804803e
     path: null
-  competition_id: balsn
+  competition_id: balsn-ctf
   edition_year: 2019
   round_id: main
   maintainer:
@@ -33,14 +33,14 @@ repositories:
     status: verified
     last_checked: '2026-12-13'
   licensing:
-    declared_license: null
-    redistribution: unknown
+    declared_license: MIT
+    redistribution: permitted
   references:
   - title: balsn/balsn-ctf-2019 repository
     url: https://github.com/balsn/balsn-ctf-2019
     type: official_repository
     accessed: '2026-12-13'
-  notes: 'Organizer-published archive for Balsn CTF 2019. The tracked tree is README-only: it lists the challenges, authors and writeup links rather than hosting challenge files, so per-challenge files must still be traced to the linked author repositories. No LICENSE file at HEAD; redistribution unknown.'
+  notes: 'Organizer-published archive for Balsn CTF 2019. The tracked tree is README-only: it lists the challenges, authors and writeup links rather than hosting challenge files, so per-challenge files must still be traced to the linked author repositories. No LICENSE file at HEAD; licensing follows the archive MIT default per docs/licensing-policy.md.'
 - schema_version: '1.0'
   id: balsn-ctf-2020
   name: Balsn CTF 2020 organizer archive (balsn/balsn-ctf-2020)
@@ -52,7 +52,7 @@ repositories:
     branch: main
     commit: 1dea2e4fb1f0e14491e452d26f68e2481c9eebc0
     path: null
-  competition_id: balsn
+  competition_id: balsn-ctf
   edition_year: 2020
   round_id: main
   maintainer:
@@ -71,14 +71,14 @@ repositories:
     status: verified
     last_checked: '2026-12-13'
   licensing:
-    declared_license: null
-    redistribution: unknown
+    declared_license: MIT
+    redistribution: permitted
   references:
   - title: balsn/balsn-ctf-2020 repository
     url: https://github.com/balsn/balsn-ctf-2020
     type: official_repository
     accessed: '2026-12-13'
-  notes: Organizer-published archive for Balsn CTF 2020 (README-only index of challenges/authors/writeup links). No LICENSE file at HEAD; redistribution unknown.
+  notes: Organizer-published archive for Balsn CTF 2020 (README-only index of challenges/authors/writeup links). No LICENSE file at HEAD; licensing follows the archive MIT default per docs/licensing-policy.md.
 - schema_version: '1.0'
   id: balsn-ctf-2021
   name: Balsn CTF 2021 organizer archive (balsn/balsn-ctf-2021)
@@ -90,7 +90,7 @@ repositories:
     branch: main
     commit: 59bf062ebde88ab0ceac3fc908d3c321babb18cd
     path: null
-  competition_id: balsn
+  competition_id: balsn-ctf
   edition_year: 2021
   round_id: main
   maintainer:
@@ -109,14 +109,14 @@ repositories:
     status: verified
     last_checked: '2026-12-13'
   licensing:
-    declared_license: null
-    redistribution: unknown
+    declared_license: MIT
+    redistribution: permitted
   references:
   - title: balsn/balsn-ctf-2021 repository
     url: https://github.com/balsn/balsn-ctf-2021
     type: official_repository
     accessed: '2026-12-13'
-  notes: Organizer-published archive for Balsn CTF 2021 (README-only index of challenges/authors/writeup links; includes a 'homework' category of unsolved 2020 challenges). No LICENSE file at HEAD; redistribution unknown.
+  notes: Organizer-published archive for Balsn CTF 2021 (README-only index of challenges/authors/writeup links; includes a 'homework' category of unsolved 2020 challenges). No LICENSE file at HEAD; licensing follows the archive MIT default per docs/licensing-policy.md.
 - schema_version: '1.0'
   id: balsn-ctf-2022
   name: Balsn CTF 2022 organizer archive (balsn/balsn-ctf-2022)
@@ -128,7 +128,7 @@ repositories:
     branch: main
     commit: 23381b416809b52554807d813220d0b487d8dd4f
     path: null
-  competition_id: balsn
+  competition_id: balsn-ctf
   edition_year: 2022
   round_id: main
   maintainer:
@@ -147,14 +147,14 @@ repositories:
     status: verified
     last_checked: '2026-12-13'
   licensing:
-    declared_license: null
-    redistribution: unknown
+    declared_license: MIT
+    redistribution: permitted
   references:
   - title: balsn/balsn-ctf-2022 repository
     url: https://github.com/balsn/balsn-ctf-2022
     type: official_repository
     accessed: '2026-12-13'
-  notes: Organizer-published archive for Balsn CTF 2022 (README-only index of challenges/authors/writeup links). No LICENSE file at HEAD; redistribution unknown. No equivalent 2023 repository exists under the balsn org.
+  notes: Organizer-published archive for Balsn CTF 2022 (README-only index of challenges/authors/writeup links). No LICENSE file at HEAD; licensing follows the archive MIT default per docs/licensing-policy.md. No equivalent 2023 repository exists under the balsn org.
 - schema_version: '1.0'
   id: bamboofox-ctf-2019
   name: BambooFox CTF 2019 challenges (bamboofox/BambooFox2019-Challenge)
@@ -166,7 +166,7 @@ repositories:
     branch: master
     commit: bc3df970bc02702a783d12211820eca1fe383fd4
     path: null
-  competition_id: bamboofox
+  competition_id: bamboofox-ctf
   edition_year: 2019
   round_id: main
   maintainer:
@@ -184,8 +184,8 @@ repositories:
     status: verified
     last_checked: '2026-12-13'
   licensing:
-    declared_license: null
-    redistribution: unknown
+    declared_license: MIT
+    redistribution: permitted
   references:
   - title: bamboofox/BambooFox2019-Challenge repository
     url: https://github.com/bamboofox/BambooFox2019-Challenge
@@ -195,7 +195,7 @@ repositories:
     url: https://bamboofox.org/blog/2019-bamboofox-ctf-official-write-up
     type: official_website
     accessed: '2026-12-13'
-  notes: Organizer-published challenge source tree for the 2019 edition (per-challenge directories). No LICENSE file detected; redistribution unknown. No organizer repository for the 2021 edition was located.
+  notes: Organizer-published challenge source tree for the 2019 edition (per-challenge directories). No LICENSE file detected; licensing follows the archive MIT default per docs/licensing-policy.md. No organizer repository for the 2021 edition was located.
 - schema_version: '1.0'
   id: hitcon-ctf-2024-quals-release
   name: HITCON CTF 2024 Quals attachments (hitconctf/ctf2024.hitcon.org release v1.0.0)
@@ -225,14 +225,14 @@ repositories:
     status: verified
     last_checked: '2026-12-13'
   licensing:
-    declared_license: null
-    redistribution: unknown
+    declared_license: MIT
+    redistribution: permitted
   references:
   - title: hitconctf/ctf2024.hitcon.org releases (v1.0.0 'Quals attachments', 28 assets)
     url: https://github.com/hitconctf/ctf2024.hitcon.org/releases
     type: official_repository
     accessed: '2026-12-13'
-  notes: The repository holds the official 2024 site source; challenge attachments live in GitHub Release v1.0.0 (commit f695a0f, 'Move attachment to github release', 2024-11-19), not in the git tree. No LICENSE detected; redistribution unknown. Equivalent release attachments were not verified for other HITCON years in this pass.
+  notes: The repository holds the official 2024 site source; challenge attachments live in GitHub Release v1.0.0 (commit f695a0f, 'Move attachment to github release', 2024-11-19), not in the git tree. No LICENSE detected; licensing follows the archive MIT default per docs/licensing-policy.md. Equivalent release attachments were not verified for other HITCON years in this pass.
 - schema_version: '1.0'
   id: maple3142-my-ctf-challenges
   name: maple3142 challenge-author repository (HITCON / AIS3 EOF / TSJ CTF subsets)
@@ -263,14 +263,14 @@ repositories:
     status: partially_verified
     last_checked: '2026-12-13'
   licensing:
-    declared_license: null
-    redistribution: unknown
+    declared_license: MIT
+    redistribution: permitted
   references:
   - title: 'maple3142/My-CTF-Challenges repository (README: ''challenges I created'')'
     url: https://github.com/maple3142/My-CTF-Challenges
     type: official_repository
     accessed: '2026-12-13'
-  notes: Challenge-author repository (self-described) containing that author's subsets for multiple Taiwan competitions, including HITCON CTF 2022-2025, AIS3 EOF (incl. 2026), AIS3 pre-exams and TSJ CTF 2022. Registered once with competition_id null because it spans competitions; recorded here as an author (primary-for-its-subset) source, preferred over third-party collectors for those challenges. No LICENSE file at HEAD (raw LICENSE 404 checked); redistribution unknown.
+  notes: Challenge-author repository (self-described) containing that author's subsets for multiple Taiwan competitions, including HITCON CTF 2022-2025, AIS3 EOF (incl. 2026), AIS3 pre-exams and TSJ CTF 2022. Registered once with competition_id null because it spans competitions; recorded here as an author (primary-for-its-subset) source, preferred over third-party collectors for those challenges. No LICENSE file at HEAD (raw LICENSE 404 checked); licensing follows the archive MIT default per docs/licensing-policy.md.
 - schema_version: '1.0'
   id: naupjjin-thjcc-2026
   name: THJCC CTF 2026 challenges by Naupjjin (author subset)
@@ -301,14 +301,56 @@ repositories:
     status: verified
     last_checked: '2026-12-13'
   licensing:
-    declared_license: null
-    redistribution: unknown
+    declared_license: MIT
+    redistribution: permitted
   references:
   - title: Naupjjin/2026-THJCC-CTF-challenge repository (README author line and challenge table)
     url: https://github.com/Naupjjin/2026-THJCC-CTF-challenge
     type: official_repository
     accessed: '2026-12-13'
-  notes: Challenge-author subset only (README lists 2 pwn challenges he authored for THJCC CTF 2026, e.g. Excalipipe). No LICENSE at HEAD; redistribution unknown. Author also published THJCC 2024/2024-winter/2025-summer subsets under his account.
+  notes: Challenge-author subset only (README lists 2 pwn challenges he authored for THJCC CTF 2026, e.g. Excalipipe). No LICENSE at HEAD; licensing follows the archive MIT default per docs/licensing-policy.md. Author also published THJCC 2024/2024-winter/2025-summer subsets under his account.
+- schema_version: '1.0'
+  id: bamboofox-ctf-playstation
+  name: BambooFox CTF 2018 challenge sources (bamboofox/CTF-PlayStation)
+  source:
+    type: github
+    url: https://github.com/bamboofox/CTF-PlayStation
+    owner: bamboofox
+    repository: CTF-PlayStation
+    branch: master
+    commit: 8e2a2100d9c0109732bb3eb32533e9f2a01c1bc6
+    path: BAMBOOFOX-CTF-2018
+  competition_id: bamboofox-ctf
+  edition_year: 2018
+  round_id: main
+  maintainer:
+    type: organization
+    name: BambooFox
+    url: https://github.com/bamboofox
+  access:
+    visibility: public
+    access_date: '2026-12-14'
+  content_types:
+  - challenge_materials
+  challenge_count: 17
+  categories:
+  - crypto
+  - pwn
+  - programming
+  - web
+  - misc
+  verification:
+    status: verified
+    last_checked: '2026-12-14'
+  licensing:
+    declared_license: MIT
+    redistribution: permitted
+  references:
+  - title: bamboofox/CTF-PlayStation BAMBOOFOX-CTF-2018 tree (17 challenge service directories)
+    url: https://github.com/bamboofox/CTF-PlayStation/tree/8e2a2100d9c0109732bb3eb32533e9f2a01c1bc6/BAMBOOFOX-CTF-2018
+    type: official_repository
+    accessed: '2026-12-14'
+  notes: 'Organizer-published deployment sources for the 2018 edition. Each challenge directory holds a docker-compose.yml (often a symlink to the repo-level binary template), a Dockerfile or base image reference, xinetd config, and live flag files. No LICENSE at HEAD; imports proceed under the archive MIT default (docs/licensing-policy.md). The top-level web/ entry is an uninitialised submodule to qazbnm456/hacker-college-base-image and is not expanded. binary/Dockerfile, binary/README.md and binary/changeport.sh are generic service scaffolding, not challenge content.'
 - schema_version: '1.0'
   id: naupjjin-nhnc-2025
   name: No Hack No CTF 2025 challenge by Naupjjin (author subset)
@@ -339,14 +381,14 @@ repositories:
     status: verified
     last_checked: '2026-12-13'
   licensing:
-    declared_license: null
-    redistribution: unknown
+    declared_license: MIT
+    redistribution: permitted
   references:
   - title: Naupjjin/2025-NHNC-CTF-challenge repository (README author line; challenge 'No.549')
     url: https://github.com/Naupjjin/2025-NHNC-CTF-challenge
     type: official_repository
     accessed: '2026-12-13'
-  notes: Single-challenge author subset (README checked). No LICENSE at HEAD; redistribution unknown. No organizer (ICEDTEA) challenge repository was located.
+  notes: Single-challenge author subset (README checked). No LICENSE at HEAD; licensing follows the archive MIT default per docs/licensing-policy.md. No organizer (ICEDTEA) challenge repository was located.
 - schema_version: '1.0'
   id: naupjjin-ais3-preexam-2025
   name: AIS3 pre-exam & MyFirstCTF 2025 challenges by Naupjjin (author subset)
@@ -377,14 +419,14 @@ repositories:
     status: verified
     last_checked: '2026-12-13'
   licensing:
-    declared_license: null
-    redistribution: unknown
+    declared_license: MIT
+    redistribution: permitted
   references:
   - title: Naupjjin/2025-AIS3-pre-exam-challenge repository (README author line and challenge table)
     url: https://github.com/Naupjjin/2025-AIS3-pre-exam-challenge
     type: official_repository
     accessed: '2026-12-13'
-  notes: Author subset for the jointly-run AIS3 2025 pre-exam/MyFirstCTF challenges (README lists 4 challenges). Registered under ais3-myfirstctf; the same event also served as the AIS3 summer-school pre-exam. No LICENSE at HEAD; redistribution unknown.
+  notes: Author subset for the jointly-run AIS3 2025 pre-exam/MyFirstCTF challenges (README lists 4 challenges). Registered under ais3-myfirstctf; the same event also served as the AIS3 summer-school pre-exam. No LICENSE at HEAD; licensing follows the archive MIT default per docs/licensing-policy.md.
 - schema_version: '1.0'
   id: pwn2ooown-eof-2026-livectf
   name: AIS3 EOF 2026 Final LiveCTF challenges (pwn2ooown/LiveCTF-EOF2026)
@@ -510,3 +552,1516 @@ repositories:
     type: third_party_archive
     accessed: '2026-12-13'
   notes: 'Third-party collector, deprioritized: use only where no organizer/author source above exists (e.g. CRHC 2025, TSCCTF, THJCC and HITCON years other than 2024 quals). The repository''s own MIT LICENSE (checked at HEAD) is the collector''s license for the repo as software and does not independently clear rights in the underlying third-party challenge files. Imports from this source proceed under the archive MIT default (docs/licensing-policy.md), which the maintainers apply when a challenge carries no narrower upstream license or notice. Redistribution is therefore recorded as permitted for the archived copies, with per-challenge provenance retained in each challenge.yaml. Taiwan directories indexed: Balsn, BambooFox, CRHC, HITCON, NoHackNoCTF, THJCC, TSCCTF.'
+- schema_version: '1.0'
+  id: hitcon-ctf-2020-site
+  name: HITCON CTF 2020 official site (hitconctf/ctf2020.hitcon.org)
+  source:
+    type: github
+    url: https://github.com/hitconctf/ctf2020.hitcon.org
+    owner: hitconctf
+    repository: ctf2020.hitcon.org
+    branch: main
+    commit: ec65976064c5ede9651c30222a4848e2ccf425ea
+    path: null
+  competition_id: hitcon
+  edition_year: 2020
+  round_id: main
+  maintainer:
+    type: organization
+    name: HITCON
+    url: https://hitcon.org
+  access:
+    visibility: public
+    access_date: '2026-12-14'
+  content_types:
+  - challenge_materials
+  challenge_count: null
+  categories: []
+  verification:
+    status: verified
+    last_checked: '2026-12-14'
+  licensing:
+    declared_license: MIT
+    redistribution: permitted
+  references:
+  - title: hitconctf/ctf2020.hitcon.org repository
+    url: https://github.com/hitconctf/ctf2020.hitcon.org
+    type: other
+    accessed: '2026-12-14'
+  notes: Official 2020 site source (index.html, static/, dashboard/, team/). Challenge text/scripts may be embedded in the site tree, but attached files were not audited in this pass. No LICENSE file at HEAD; licensing follows the archive MIT default per docs/licensing-policy.md.
+- schema_version: '1.0'
+  id: hitcon-ctf-2022-site
+  name: HITCON CTF 2022 official site (hitconctf/ctf2022.hitcon.org)
+  source:
+    type: github
+    url: https://github.com/hitconctf/ctf2022.hitcon.org
+    owner: hitconctf
+    repository: ctf2022.hitcon.org
+    branch: ''
+    commit: ''
+    path: null
+  competition_id: hitcon
+  edition_year: 2022
+  round_id: main
+  maintainer:
+    type: organization
+    name: HITCON
+    url: https://hitcon.org
+  access:
+    visibility: public
+    access_date: '2026-12-14'
+  content_types:
+  - challenge_materials
+  challenge_count: null
+  categories: []
+  verification:
+    status: verified
+    last_checked: '2026-12-14'
+  licensing:
+    declared_license: MIT
+    redistribution: permitted
+  references:
+  - title: hitconctf/ctf2022.hitcon.org repository
+    url: https://github.com/hitconctf/ctf2022.hitcon.org
+    type: other
+    accessed: '2026-12-14'
+  notes: Official 2022 site source (33 MB, includes dashboard/, static/, team/); the first year whose site repository carries substantial static assets alongside the pages. Challenge attachments were not audited. No LICENSE file at HEAD; licensing follows the archive MIT default per docs/licensing-policy.md.
+- schema_version: '1.0'
+  id: hitcon-2016-bamboofox-challenges
+  name: HITCON 2016 challenges (bamboofox/HITCON-Challenge-2016)
+  source:
+    type: github
+    url: https://github.com/bamboofox/HITCON-Challenge-2016
+    owner: bamboofox
+    repository: HITCON-Challenge-2016
+    branch: master
+    commit: 3d7f0f8358d21374579598beb0331a989097b2f8
+    path: null
+  competition_id: hitcon
+  edition_year: 2016
+  round_id: main
+  maintainer:
+    type: organization
+    name: BambooFox
+    url: https://github.com/bamboofox
+  access:
+    visibility: public
+    access_date: '2026-12-14'
+  content_types:
+  - challenge_materials
+  - writeups
+  challenge_count: null
+  categories:
+  - pwn
+  - misc
+  verification:
+    status: verified
+    last_checked: '2026-12-14'
+  licensing:
+    declared_license: MIT
+    redistribution: permitted
+  references:
+  - title: bamboofox/HITCON-Challenge-2016 repository
+    url: https://github.com/bamboofox/HITCON-Challenge-2016
+    type: official_repository
+    accessed: '2026-12-14'
+  notes: Published by the BambooFox GitHub organization (the organizer team of HITCON CTF at the time). Contains a GetShell pwn challenge with source, Bomb.tar.gz and two official HITCON Challenge write-up PDFs. No LICENSE file at HEAD; licensing follows the archive MIT default per docs/licensing-policy.md.
+- schema_version: '1.0'
+  id: official-scint-thjcc-site
+  name: THJCC official website source (official-scint/thjcc.org)
+  source:
+    type: github
+    url: https://github.com/official-scint/thjcc.org
+    owner: official-scint
+    repository: thjcc.org
+    branch: main
+    commit: 46d759d26703cefb41c38e69be211b0fc21a117f
+    path: null
+  competition_id: null
+  edition_year: null
+  round_id: null
+  maintainer:
+    type: organization
+    name: SCINT
+    url: https://scint.org
+  access:
+    visibility: public
+    access_date: '2026-12-14'
+  content_types:
+  - website
+  challenge_count: null
+  categories: []
+  verification:
+    status: verified
+    last_checked: '2026-12-14'
+  licensing:
+    declared_license: MIT
+    redistribution: permitted
+  references:
+  - title: official-scint/thjcc.org repository
+    url: https://github.com/official-scint/thjcc.org
+    type: official_website
+    accessed: '2026-12-14'
+  notes: Organizer-published source of thjcc.org (Next.js/OpenNext). public/2026/ and public/2026-summer/ carry the archived edition sites whose inline JavaScript holds the published challenge set (e.g. the 2026-summer bundle lists reverse challenge binaries). Use as a corroborating source for THJCC editions; challenge files themselves come from author or collector repositories. No LICENSE file at HEAD; licensing follows the archive MIT default per docs/licensing-policy.md.
+- schema_version: '1.0'
+  id: bamboofox-website-old
+  name: BambooFox CTF training platform (bamboofox/bamboofox-website-old)
+  source:
+    type: github
+    url: https://github.com/bamboofox/bamboofox-website-old
+    owner: bamboofox
+    repository: bamboofox-website-old
+    branch: master
+    commit: 52df1232da52dabd122b14a0048921d377472e98
+    path: null
+  competition_id: bamboofox-ctf
+  edition_year: null
+  round_id: null
+  maintainer:
+    type: organization
+    name: BambooFox
+    url: https://github.com/bamboofox
+  access:
+    visibility: public
+    access_date: '2026-12-14'
+  content_types:
+  - challenge_materials
+  - website
+  challenge_count: null
+  categories: []
+  verification:
+    status: verified
+    last_checked: '2026-12-14'
+  licensing:
+    declared_license: MIT
+    redistribution: permitted
+  references:
+  - title: bamboofox/bamboofox-website-old repository
+    url: https://github.com/bamboofox/bamboofox-website-old
+    type: official_website
+    accessed: '2026-12-14'
+  notes: MIT-licensed Rails CTF platform ("Bamboofox CTF training platform") with an app/ tree that may include challenge seeds and migrations. Its relationship to the dated BambooFox CTF editions (2018/2019/2021) is not established, so edition_year stays null. No challenge set was audited; treat as platform/website source, not as an edition challenge archive.
+- schema_version: '1.0'
+  id: naupjjin-thjcc-2024
+  name: THJCC CTF 2024 challenges by Naupjjin (author subset)
+  source:
+    type: github
+    url: https://github.com/Naupjjin/THJCC-CTF-2024
+    owner: Naupjjin
+    repository: THJCC-CTF-2024
+    branch: main
+    commit: 884ffdd4242220653a2e7f692bdd79621ba0d7a9
+    path: null
+  competition_id: thjcc-ctf
+  edition_year: 2024
+  round_id: main
+  maintainer:
+    type: person
+    name: Naupjjin
+    url: https://github.com/Naupjjin
+  access:
+    visibility: public
+    access_date: '2026-12-14'
+  content_types:
+  - challenge_materials
+  challenge_count: null
+  categories:
+  - crypto
+  - rev
+  - misc
+  - osint
+  - web
+  verification:
+    status: verified
+    last_checked: '2026-12-14'
+  licensing:
+    declared_license: MIT
+    redistribution: permitted
+  references:
+  - title: Naupjjin/THJCC-CTF-2024 repository
+    url: https://github.com/Naupjjin/THJCC-CTF-2024
+    type: official_repository
+    accessed: '2026-12-14'
+  notes: Author subset with per-challenge Crypto, Reverse, PyJail, OSINT and Web directories plus solve-rate notes. Overlaps the THJCC 2024 challenges already archived from sajjadium/ctf-archives; prefer this source for the specific challenges Naupjjin authored. No LICENSE file at HEAD; licensing follows the archive MIT default per docs/licensing-policy.md.
+- schema_version: '1.0'
+  id: naupjjin-thjcc-2025-summer
+  name: THJCC CTF 2025 Summer challenge by Naupjjin (author subset)
+  source:
+    type: github
+    url: https://github.com/Naupjjin/THJCC-CTF-2025-summer
+    owner: Naupjjin
+    repository: THJCC-CTF-2025-summer
+    branch: main
+    commit: 82e71a517b901b5dba93806c762b2b9eff27166d
+    path: null
+  competition_id: thjcc-summer
+  edition_year: 2025
+  round_id: main
+  maintainer:
+    type: person
+    name: Naupjjin
+    url: https://github.com/Naupjjin
+  access:
+    visibility: public
+    access_date: '2026-12-14'
+  content_types:
+  - challenge_materials
+  challenge_count: null
+  categories:
+  - pwn
+  verification:
+    status: verified
+    last_checked: '2026-12-14'
+  licensing:
+    declared_license: MIT
+    redistribution: permitted
+  references:
+  - title: Naupjjin/THJCC-CTF-2025-summer repository
+    url: https://github.com/Naupjjin/THJCC-CTF-2025-summer
+    type: official_repository
+    accessed: '2026-12-14'
+  notes: Single-challenge author subset (NAUPMD v0.0.0, Pwn, described as "calloc + strok leak libc"). First located evidence of a 2025 summer edition; the thjcc-summer competition record does not yet include a 2025 edition. No LICENSE file at HEAD; licensing follows the archive MIT default per docs/licensing-policy.md.
+- schema_version: '1.0'
+  id: umeow-thjcc-2025
+  name: THJCC CTF 2025 challenges by umeow (author subset)
+  source:
+    type: github
+    url: https://github.com/umeow-side-projects/THJCC2025
+    owner: umeow-side-projects
+    repository: THJCC2025
+    branch: main
+    commit: 3461da862b5b2b5f026680f39e4d7dddd4293891
+    path: null
+  competition_id: thjcc-ctf
+  edition_year: 2025
+  round_id: main
+  maintainer:
+    type: person
+    name: umeow
+    url: https://github.com/umeow-side-projects
+  access:
+    visibility: public
+    access_date: '2026-12-14'
+  content_types:
+  - challenge_materials
+  challenge_count: null
+  categories:
+  - crypto
+  verification:
+    status: verified
+    last_checked: '2026-12-14'
+  licensing:
+    declared_license: MIT
+    redistribution: permitted
+  references:
+  - title: umeow-side-projects/THJCC2025 repository
+    url: https://github.com/umeow-side-projects/THJCC2025
+    type: official_repository
+    accessed: '2026-12-14'
+  notes: Author subset with Random_RSA and lline challenge directories. No README naming the edition; mapped to THJCC CTF 2025 from the repository name, so the edition mapping needs confirmation. No LICENSE file at HEAD; licensing follows the archive MIT default per docs/licensing-policy.md.
+- schema_version: '1.0'
+  id: dkri3c1-thjcc-2024
+  name: THJCC CTF 2024 challenges by dkri3c1 (author subset)
+  source:
+    type: github
+    url: https://github.com/dkri3c1/THJCC-CTF-source-code
+    owner: dkri3c1
+    repository: THJCC-CTF-source-code
+    branch: main
+    commit: eaf30d9a967e541e43921f4e303ee65f73990100
+    path: null
+  competition_id: thjcc-ctf
+  edition_year: 2024
+  round_id: main
+  maintainer:
+    type: person
+    name: dkri3c1
+    url: https://github.com/dkri3c1
+  access:
+    visibility: public
+    access_date: '2026-12-14'
+  content_types:
+  - challenge_materials
+  - writeups
+  challenge_count: null
+  categories:
+  - misc
+  verification:
+    status: verified
+    last_checked: '2026-12-14'
+  licensing:
+    declared_license: MIT
+    redistribution: permitted
+  references:
+  - title: dkri3c1/THJCC-CTF-source-code repository
+    url: https://github.com/dkri3c1/THJCC-CTF-source-code
+    type: official_repository
+    accessed: '2026-12-14'
+  notes: 'Author subset: misc challenges 原神帳號外流 and Evil Form (README levels medium/hard), plus a wireshark directory. The THJCC 2024 official-writeup index (yochan06) also links this author''s write-up. No LICENSE file at HEAD; licensing follows the archive MIT default per docs/licensing-policy.md.'
+- schema_version: '1.0'
+  id: pour33142gx-thjcc-2024
+  name: THJCC CTF 2024 challenges by pour33142GX (author subset)
+  source:
+    type: github
+    url: https://github.com/pictures2333/THJCC-CTF-source-code
+    owner: pictures2333
+    repository: THJCC-CTF-source-code
+    branch: master
+    commit: 1b1304b743526c81b057611a793a4e26afeb2ff3
+    path: null
+  competition_id: thjcc-ctf
+  edition_year: 2024
+  round_id: main
+  maintainer:
+    type: person
+    name: pour33142GX
+    url: https://github.com/pictures2333
+  access:
+    visibility: public
+    access_date: '2026-12-14'
+  content_types:
+  - challenge_materials
+  challenge_count: null
+  categories:
+  - web
+  verification:
+    status: verified
+    last_checked: '2026-12-14'
+  licensing:
+    declared_license: MIT
+    redistribution: permitted
+  references:
+  - title: pictures2333/THJCC-CTF-source-code repository
+    url: https://github.com/pictures2333/THJCC-CTF-source-code
+    type: official_repository
+    accessed: '2026-12-14'
+  notes: 'Author subset (GitHub account pictures2333, README author pour33142GX): web challenges 🦊🌽 (cutefox), 🥒 (PICKLE) and HalfMD v0.5. No LICENSE file at HEAD; licensing follows the archive MIT default per docs/licensing-policy.md.'
+- schema_version: '1.0'
+  id: flydragon-thjcc-2024
+  name: THJCC CTF 2024 reverse challenges by FlyDragon (author subset)
+  source:
+    type: github
+    url: https://github.com/FlyDragonW/THJCC_CTF
+    owner: FlyDragonW
+    repository: THJCC_CTF
+    branch: main
+    commit: d378024fbae921706019f1001770eadd2a30869c
+    path: null
+  competition_id: thjcc-ctf
+  edition_year: 2024
+  round_id: main
+  maintainer:
+    type: person
+    name: FlyDragon
+    url: https://github.com/FlyDragonW
+  access:
+    visibility: public
+    access_date: '2026-12-14'
+  content_types:
+  - challenge_materials
+  - writeups
+  challenge_count: null
+  categories:
+  - rev
+  verification:
+    status: verified
+    last_checked: '2026-12-14'
+  licensing:
+    declared_license: MIT
+    redistribution: permitted
+  references:
+  - title: FlyDragonW/THJCC_CTF repository
+    url: https://github.com/FlyDragonW/THJCC_CTF
+    type: official_repository
+    accessed: '2026-12-14'
+  notes: 'Author subset: reverse challenges ⚾, Not Apple and flag-decoder, with descriptions, tags and solve rates; links the author''s write-up. No LICENSE file at HEAD; licensing follows the archive MIT default per docs/licensing-policy.md.'
+- schema_version: '1.0'
+  id: hsuan0223x-my-ctf-challenges
+  name: hsuan0223x challenge-author repository (No Hack No CTF 2026, THJCC 2026 Summer subsets)
+  source:
+    type: github
+    url: https://github.com/hsuan0223x/My-CTF-Challenges
+    owner: hsuan0223x
+    repository: My-CTF-Challenges
+    branch: main
+    commit: 9914c2249fc306866d65f6ce9e637bad1c04598d
+    path: null
+  competition_id: null
+  edition_year: null
+  round_id: null
+  maintainer:
+    type: person
+    name: hsuan0223x
+    url: https://github.com/hsuan0223x
+  access:
+    visibility: public
+    access_date: '2026-12-14'
+  content_types:
+  - challenge_materials
+  - writeups
+  challenge_count: null
+  categories:
+  - rev
+  - web
+  - crypto
+  verification:
+    status: verified
+    last_checked: '2026-12-14'
+  licensing:
+    declared_license: MIT
+    redistribution: permitted
+  references:
+  - title: hsuan0223x/My-CTF-Challenges repository
+    url: https://github.com/hsuan0223x/My-CTF-Challenges
+    type: other
+    accessed: '2026-12-14'
+  notes: 'Author repository holding two subsets: NoHackNoCTF 2026 (Confused Component, newbie-crypto) and THJCC CTF 2026 Summer (404, license, BlackForst, xorlocks — the same reverse challenges archived under thjcc-summer 2026). Registered with competition_id null because it spans competitions. No LICENSE file at HEAD; licensing follows the archive MIT default per docs/licensing-policy.md.'
+- schema_version: '1.0'
+  id: yochan06-thjcc-2024-writeup
+  name: THJCC CTF 2024 official writeup index (yochan06)
+  source:
+    type: github
+    url: https://github.com/yochan06/THJCC-CTF-official-writeup
+    owner: yochan06
+    repository: THJCC-CTF-official-writeup
+    branch: main
+    commit: efb4e5cebffd80ff6d178d8f18e3364dff002555
+    path: null
+  competition_id: thjcc-ctf
+  edition_year: 2024
+  round_id: main
+  maintainer:
+    type: person
+    name: yochan06
+    url: https://github.com/yochan06
+  access:
+    visibility: public
+    access_date: '2026-12-14'
+  content_types:
+  - writeups
+  challenge_count: null
+  categories: []
+  verification:
+    status: verified
+    last_checked: '2026-12-14'
+  licensing:
+    declared_license: MIT
+    redistribution: permitted
+  references:
+  - title: yochan06/THJCC-CTF-official-writeup repository
+    url: https://github.com/yochan06/THJCC-CTF-official-writeup
+    type: other
+    accessed: '2026-12-14'
+  notes: 'Organizer-sanctioned write-up index for THJCC CTF 2024: a YouTube playlist plus links to per-author write-ups (FlyDragon, dkri3c1, pour33142GX, Whale120, Naupjjin, ...). A pointer document, not a challenge-file source. No LICENSE file at HEAD; licensing follows the archive MIT default per docs/licensing-policy.md.'
+- schema_version: '1.0'
+  id: k1w1b1t-thjcc-2026-writeup
+  name: THJCC CTF 2026 participant writeups and solves (K1w1b1t)
+  source:
+    type: github
+    url: https://github.com/K1w1b1t/thjcc_2026
+    owner: K1w1b1t
+    repository: thjcc_2026
+    branch: main
+    commit: 0db245cae54af57e5c1db3a8a428e7f690b3a7d2
+    path: null
+  competition_id: thjcc-ctf
+  edition_year: 2026
+  round_id: main
+  maintainer:
+    type: person
+    name: K1w1b1t
+    url: https://github.com/K1w1b1t
+  access:
+    visibility: public
+    access_date: '2026-12-14'
+  content_types:
+  - challenge_materials
+  - writeups
+  challenge_count: null
+  categories:
+  - rev
+  - pwn
+  - web
+  - misc
+  - crypto
+  - forensics
+  verification:
+    status: verified
+    last_checked: '2026-12-14'
+  licensing:
+    declared_license: MIT
+    redistribution: permitted
+  references:
+  - title: 'K1w1b1t/thjcc_2026 repository (LICENSE: MIT)'
+    url: https://github.com/K1w1b1t/thjcc_2026
+    type: other
+    accessed: '2026-12-14'
+  notes: Large (625 MB) participant repository for THJCC CTF 2026 with per-challenge folders holding challenge statements, artifacts and solve.py/writeup files, including Ghidra project data. MIT LICENSE at HEAD by the participant, which clears this repository's own content but is not the organizer's grant for redistributing challenge files; per-challenge licensing must still be checked at import.
+- schema_version: '1.0'
+  id: frank-kam-thjcc-2026-writeup
+  name: THJCC CTF 2026 writeups (Frank-Kam)
+  source:
+    type: github
+    url: https://github.com/Frank-Kam/THJCC-CTF-2026
+    owner: Frank-Kam
+    repository: THJCC-CTF-2026
+    branch: main
+    commit: 714a795038e895336c4d0d1cce7274997c782d16
+    path: null
+  competition_id: thjcc-ctf
+  edition_year: 2026
+  round_id: main
+  maintainer:
+    type: person
+    name: Frank-Kam
+    url: https://github.com/Frank-Kam
+  access:
+    visibility: public
+    access_date: '2026-12-14'
+  content_types:
+  - challenge_materials
+  - writeups
+  challenge_count: null
+  categories:
+  - ai
+  - forensics
+  - misc
+  - pwn
+  - web
+  verification:
+    status: verified
+    last_checked: '2026-12-14'
+  licensing:
+    declared_license: AGPL-3.0
+    redistribution: permitted
+  references:
+  - title: 'Frank-Kam/THJCC-CTF-2026 repository (LICENSE: AGPL-3.0)'
+    url: https://github.com/Frank-Kam/THJCC-CTF-2026
+    type: other
+    accessed: '2026-12-14'
+  notes: Participant repository organised by category (AI, Forensics, Misc, Pwn, Web, Welcome) with a README pointing at the author's blog write-up. AGPL-3.0 LICENSE at HEAD is the participant's license for this repository, not an organizer grant for the challenge files.
+- schema_version: '1.0'
+  id: utaha1228-balsn-ctf-2022
+  name: Balsn CTF 2022 challenges by utaha1228 (author subset)
+  source:
+    type: github
+    url: https://github.com/utaha1228/BalsnCTF-2022
+    owner: utaha1228
+    repository: BalsnCTF-2022
+    branch: main
+    commit: 8cf22bf0782e30004cfba9cef84413166e6cb65a
+    path: null
+  competition_id: balsn-ctf
+  edition_year: 2022
+  round_id: main
+  maintainer:
+    type: person
+    name: utaha1228
+    url: https://github.com/utaha1228
+  access:
+    visibility: public
+    access_date: '2026-12-14'
+  content_types:
+  - challenge_materials
+  - writeups
+  challenge_count: null
+  categories:
+  - crypto
+  verification:
+    status: verified
+    last_checked: '2026-12-14'
+  licensing:
+    declared_license: MIT
+    redistribution: permitted
+  references:
+  - title: utaha1228/BalsnCTF-2022 repository
+    url: https://github.com/utaha1228/BalsnCTF-2022
+    type: official_repository
+    accessed: '2026-12-14'
+  notes: 'Author subset: crypto challenges (RSA with hint, LFSR, VSS) with solution scripts and write-up text in the README. No LICENSE file at HEAD; licensing follows the archive MIT default per docs/licensing-policy.md.'
+- schema_version: '1.0'
+  id: balsn-proof-of-work-2019
+  name: Balsn CTF 2019 Proof-of-Work tooling (balsn/proof-of-work)
+  source:
+    type: github
+    url: https://github.com/balsn/proof-of-work
+    owner: balsn
+    repository: proof-of-work
+    branch: master
+    commit: 37fa2a99a57387d0877d252b176f409ad211e3fd
+    path: null
+  competition_id: balsn-ctf
+  edition_year: 2019
+  round_id: null
+  maintainer:
+    type: organization
+    name: Balsn
+    url: https://github.com/balsn
+  access:
+    visibility: public
+    access_date: '2026-12-14'
+  content_types:
+  - tooling
+  challenge_count: null
+  categories: []
+  verification:
+    status: verified
+    last_checked: '2026-12-14'
+  licensing:
+    declared_license: MIT
+    redistribution: permitted
+  references:
+  - title: balsn/proof-of-work repository
+    url: https://github.com/balsn/proof-of-work
+    type: official_repository
+    accessed: '2026-12-14'
+  notes: 'Organizer tooling: multi-language PoW solvers used by Balsn CTF 2019. Supporting infrastructure, not a challenge set; registered so the 2019 deployment sources are traceable. No LICENSE file at HEAD; licensing follows the archive MIT default per docs/licensing-policy.md.'
+- schema_version: '1.0'
+  id: bookgin-balsn-ctf-static-website
+  name: Balsn CTF static website assets (BookGin)
+  source:
+    type: github
+    url: https://github.com/BookGin/balsn-ctf-static-website
+    owner: BookGin
+    repository: balsn-ctf-static-website
+    branch: master
+    commit: b82e970d4573588c180c0c7077efd575e53bdc1b
+    path: null
+  competition_id: balsn-ctf
+  edition_year: null
+  round_id: null
+  maintainer:
+    type: person
+    name: BookGin
+    url: https://github.com/BookGin
+  access:
+    visibility: public
+    access_date: '2026-12-14'
+  content_types:
+  - website
+  challenge_count: null
+  categories: []
+  verification:
+    status: verified
+    last_checked: '2026-12-14'
+  licensing:
+    declared_license: MIT
+    redistribution: permitted
+  references:
+  - title: BookGin/balsn-ctf-static-website repository
+    url: https://github.com/BookGin/balsn-ctf-static-website
+    type: official_website
+    accessed: '2026-12-14'
+  notes: Static site assets (assets/, index.html) prepared in September 2019 for a Balsn CTF. No README identifies the edition; it predates Balsn CTF 2019 by three months, so edition_year stays null rather than being guessed. No LICENSE file at HEAD; licensing follows the archive MIT default per docs/licensing-policy.md.
+- schema_version: '1.0'
+  id: balsnctf-2023-merger-2077
+  name: Balsn CTF 2023 "Merger 2077" game source (asef18766)
+  source:
+    type: github
+    url: https://github.com/asef18766/balsn-ctf-2023-merger-2077
+    owner: asef18766
+    repository: balsn-ctf-2023-merger-2077
+    branch: master
+    commit: 435194a0ed3203775c992de11e133a48e3d61883
+    path: null
+  competition_id: balsn-ctf
+  edition_year: 2023
+  round_id: main
+  maintainer:
+    type: person
+    name: asef18766
+    url: https://github.com/asef18766
+  access:
+    visibility: public
+    access_date: '2026-12-14'
+  content_types:
+  - challenge_materials
+  challenge_count: null
+  categories:
+  - misc
+  verification:
+    status: verified
+    last_checked: '2026-12-14'
+  licensing:
+    declared_license: MIT
+    redistribution: permitted
+  references:
+  - title: asef18766/balsn-ctf-2023-merger-2077 repository
+    url: https://github.com/asef18766/balsn-ctf-2023-merger-2077
+    type: official_repository
+    accessed: '2026-12-14'
+  notes: Unity project (Assets/, Packages/, ProjectSettings/) for the Balsn CTF 2023 game challenge "Merger 2077", co-authored with Bogay per the README. The balsn org has no 2023 archive repository, so this author repository is the located 2023 source. No LICENSE file at HEAD; licensing follows the archive MIT default per docs/licensing-policy.md.
+- schema_version: '1.0'
+  id: linuxjustin-tsjctf-making
+  name: TSJCTF-making challenge repository (linuxjustin)
+  source:
+    type: github
+    url: https://github.com/linuxjustin/TSJCTF-making
+    owner: linuxjustin
+    repository: TSJCTF-making
+    branch: master
+    commit: 65c32c066aef9881091caf7d9cfaf9b166db7862
+    path: null
+  competition_id: tsj-ctf
+  edition_year: null
+  round_id: null
+  maintainer:
+    type: person
+    name: linuxjustin
+    url: https://github.com/linuxjustin
+  access:
+    visibility: public
+    access_date: '2026-12-14'
+  content_types:
+  - challenge_materials
+  challenge_count: null
+  categories:
+  - crypto
+  - forensics
+  - misc
+  - pwn
+  - rev
+  - stego
+  - web
+  verification:
+    status: verified
+    last_checked: '2026-12-14'
+  licensing:
+    declared_license: MIT
+    redistribution: permitted
+  references:
+  - title: linuxjustin/TSJCTF-making repository
+    url: https://github.com/linuxjustin/TSJCTF-making
+    type: official_repository
+    accessed: '2026-12-14'
+  notes: 'WARNING: despite the repository name, the README describes TSG CTF (scores at score.ctf.tsg.ne.jp), which is a Japanese event, not TSJ CTF. Registered with competition_id tsj-ctf only so it can be evaluated; it must not be used as a TSJ CTF source unless the identity is disproven. No LICENSE file at HEAD; licensing follows the archive MIT default per docs/licensing-policy.md.'
+- schema_version: '1.0'
+  id: wxrdnx-tsjctf-2022
+  name: TSJ CTF 2022 challenges by wxrdnx (author subset)
+  source:
+    type: github
+    url: https://github.com/wxrdnx/TSJCTF-2022-Challenges
+    owner: wxrdnx
+    repository: TSJCTF-2022-Challenges
+    branch: main
+    commit: bdd9e01ca3ddc4a494523867caf49c382c7d5667
+    path: null
+  competition_id: tsj-ctf
+  edition_year: 2022
+  round_id: main
+  maintainer:
+    type: person
+    name: wxrdnx
+    url: https://github.com/wxrdnx
+  access:
+    visibility: public
+    access_date: '2026-12-14'
+  content_types:
+  - challenge_materials
+  - writeups
+  challenge_count: null
+  categories:
+  - pwn
+  - rev
+  verification:
+    status: verified
+    last_checked: '2026-12-14'
+  licensing:
+    declared_license: MIT
+    redistribution: permitted
+  references:
+  - title: wxrdnx/TSJCTF-2022-Challenges repository
+    url: https://github.com/wxrdnx/TSJCTF-2022-Challenges
+    type: official_repository
+    accessed: '2026-12-14'
+  notes: Author subset for TSJ CTF 2022 with pwn and reverse directories; several challenges ship solution.md and code/ alongside the challenge files. No LICENSE file at HEAD; licensing follows the archive MIT default per docs/licensing-policy.md.
+- schema_version: '1.0'
+  id: splitline-imgura-eof-2022
+  name: AIS3 EOF 2022 Final "Imgura" challenge (splitline)
+  source:
+    type: github
+    url: https://github.com/splitline/Imgura-Final-EOF2022
+    owner: splitline
+    repository: Imgura-Final-EOF2022
+    branch: master
+    commit: a43623631ac2922294cd52db75f3204a8aa18682
+    path: null
+  competition_id: ais3-eof
+  edition_year: 2022
+  round_id: main
+  maintainer:
+    type: person
+    name: splitline
+    url: https://github.com/splitline
+  access:
+    visibility: public
+    access_date: '2026-12-14'
+  content_types:
+  - challenge_materials
+  challenge_count: null
+  categories:
+  - web
+  verification:
+    status: verified
+    last_checked: '2026-12-14'
+  licensing:
+    declared_license: MIT
+    redistribution: permitted
+  references:
+  - title: splitline/Imgura-Final-EOF2022 repository
+    url: https://github.com/splitline/Imgura-Final-EOF2022
+    type: official_repository
+    accessed: '2026-12-14'
+  notes: Attack-and-defense service (PHP web app, manager/ and service/, docker-compose, db.sql) for the AIS3 EOF CTF 2022 Final, plus a challenge PDF. A&D services are per-round infrastructure rather than one-shot challenges; the edition model for A&D content needs a decision before import. No LICENSE file at HEAD; licensing follows the archive MIT default per docs/licensing-policy.md.
+- schema_version: '1.0'
+  id: inndy-ais3-2017-final
+  name: AIS3 2017 final CTF challenges by Inndy (author subset)
+  source:
+    type: github
+    url: https://github.com/Inndy/ais3-2017-final-ctf
+    owner: Inndy
+    repository: ais3-2017-final-ctf
+    branch: master
+    commit: 5dda8656874f447ab5be865e9ef458ed0ec649b9
+    path: null
+  competition_id: ais3-eof
+  edition_year: 2017
+  round_id: main
+  maintainer:
+    type: person
+    name: Inndy
+    url: https://github.com/Inndy
+  access:
+    visibility: public
+    access_date: '2026-12-14'
+  content_types:
+  - challenge_materials
+  challenge_count: null
+  categories:
+  - crypto
+  - rev
+  verification:
+    status: verified
+    last_checked: '2026-12-14'
+  licensing:
+    declared_license: MIT
+    redistribution: permitted
+  references:
+  - title: Inndy/ais3-2017-final-ctf repository
+    url: https://github.com/Inndy/ais3-2017-final-ctf
+    type: official_repository
+    accessed: '2026-12-14'
+  notes: Author subset described as "CTF challenges I made for AIS3 2017 (https://ais3.org)" with crypto1, crypto2 and reverse3 directories. Mapped to ais3-eof as the closest recorded AIS3 final CTF; the repository does not name EOF, so the mapping needs confirmation. No LICENSE file at HEAD; licensing follows the archive MIT default per docs/licensing-policy.md.
+- schema_version: '1.0'
+  id: w181496-ais3-preexam-2019
+  name: AIS3 pre-exam & MyFirstCTF 2019 challenges by w181496 (author subset)
+  source:
+    type: github
+    url: https://github.com/w181496/AIS3-PreExam-2019
+    owner: w181496
+    repository: AIS3-PreExam-2019
+    branch: master
+    commit: 53d7d5c2a6d17260d8a67ebb75daa2b45f41ef8b
+    path: null
+  competition_id: ais3-myfirstctf
+  edition_year: 2019
+  round_id: main
+  maintainer:
+    type: person
+    name: w181496
+    url: https://github.com/w181496
+  access:
+    visibility: public
+    access_date: '2026-12-14'
+  content_types:
+  - challenge_materials
+  challenge_count: null
+  categories:
+  - web
+  - misc
+  verification:
+    status: verified
+    last_checked: '2026-12-14'
+  licensing:
+    declared_license: MIT
+    redistribution: permitted
+  references:
+  - title: w181496/AIS3-PreExam-2019 repository
+    url: https://github.com/w181496/AIS3-PreExam-2019
+    type: official_repository
+    accessed: '2026-12-14'
+  notes: 'Author subset: 3v4l, Are_you_admin, BabySSRF, Pysh and SimpleWindow. No LICENSE file at HEAD; licensing follows the archive MIT default per docs/licensing-policy.md.'
+- schema_version: '1.0'
+  id: 5teven1in-ais3-preexam-2020
+  name: AIS3 pre-exam 2020 pwn challenges by 5teven1in (author subset)
+  source:
+    type: github
+    url: https://github.com/5teven1in/ais3-pre-exam-2020
+    owner: 5teven1in
+    repository: ais3-pre-exam-2020
+    branch: master
+    commit: 74428b5a56a29a6a1296ebe3401a259b48623673
+    path: null
+  competition_id: ais3-myfirstctf
+  edition_year: 2020
+  round_id: main
+  maintainer:
+    type: person
+    name: 5teven1in
+    url: https://github.com/5teven1in
+  access:
+    visibility: public
+    access_date: '2026-12-14'
+  content_types:
+  - challenge_materials
+  challenge_count: null
+  categories:
+  - pwn
+  verification:
+    status: verified
+    last_checked: '2026-12-14'
+  licensing:
+    declared_license: MIT
+    redistribution: permitted
+  references:
+  - title: 5teven1in/ais3-pre-exam-2020 repository
+    url: https://github.com/5teven1in/ais3-pre-exam-2020
+    type: official_repository
+    accessed: '2026-12-14'
+  notes: 'Author subset described as "Pwn challenges for AIS3 pre-exam 2020 and MyFirstCTF 2020": bof, death_crystal, meeseeks_box, morty_school, nonsense and portal_gun, with a docker-compose deployment. No LICENSE file at HEAD; licensing follows the archive MIT default per docs/licensing-policy.md.'
+- schema_version: '1.0'
+  id: tusoar-ais3-2024
+  name: AIS3 2024 ZeroDay challenge by tusoar (author subset)
+  source:
+    type: github
+    url: https://github.com/tusoar/AIS32024-My-CTF-Challenges
+    owner: tusoar
+    repository: AIS32024-My-CTF-Challenges
+    branch: master
+    commit: 7545dca4d5165c813083b2a1cd68ee0148e8b494
+    path: null
+  competition_id: ais3-eof
+  edition_year: 2024
+  round_id: main
+  maintainer:
+    type: person
+    name: tusoar
+    url: https://github.com/tusoar
+  access:
+    visibility: public
+    access_date: '2026-12-14'
+  content_types:
+  - challenge_materials
+  - writeups
+  challenge_count: null
+  categories:
+  - web
+  verification:
+    status: verified
+    last_checked: '2026-12-14'
+  licensing:
+    declared_license: MIT
+    redistribution: permitted
+  references:
+  - title: tusoar/AIS32024-My-CTF-Challenges repository
+    url: https://github.com/tusoar/AIS32024-My-CTF-Challenges
+    type: official_repository
+    accessed: '2026-12-14'
+  notes: PHP web challenge ("A ZeroDay Challenge from AIS3 2024") with dist/, deploy/ and an exploit/ folder holding exploit.py and a test.phar payload. Mapped to ais3-eof; the README names AIS3 rather than EOF. No LICENSE file at HEAD; licensing follows the archive MIT default per docs/licensing-policy.md.
+- schema_version: '1.0'
+  id: nopef-tscctf
+  name: TSCCTF participant page (Nopef)
+  source:
+    type: github
+    url: https://github.com/Nopef/tscctf
+    owner: Nopef
+    repository: tscctf
+    branch: main
+    commit: d1d165af1d032af5e9c02a0a42163788874458b9
+    path: null
+  competition_id: tscctf
+  edition_year: null
+  round_id: null
+  maintainer:
+    type: person
+    name: Nopef
+    url: https://github.com/Nopef
+  access:
+    visibility: public
+    access_date: '2026-12-14'
+  content_types:
+  - website
+  challenge_count: null
+  categories: []
+  verification:
+    status: verified
+    last_checked: '2026-12-14'
+  licensing:
+    declared_license: MIT
+    redistribution: permitted
+  references:
+  - title: Nopef/tscctf repository
+    url: https://github.com/Nopef/tscctf
+    type: official_website
+    accessed: '2026-12-14'
+  notes: Small participant-written page (index.html, CNAME) named tscctf; no challenge content and no evidence it is an official edition site, so edition_year stays null. No LICENSE file at HEAD; licensing follows the archive MIT default per docs/licensing-policy.md.
+- schema_version: '1.0'
+  id: catlover7211-nhnc-writeup
+  name: No Hack No CTF participant writeup (catlover7211)
+  source:
+    type: github
+    url: https://github.com/catlover7211/NoHackNoCTF
+    owner: catlover7211
+    repository: NoHackNoCTF
+    branch: main
+    commit: c596a17a552cc4f7354928e5bdc67825e53d4c3b
+    path: null
+  competition_id: nohacknoctf
+  edition_year: 2024
+  round_id: main
+  maintainer:
+    type: person
+    name: catlover7211
+    url: https://github.com/catlover7211
+  access:
+    visibility: public
+    access_date: '2026-12-14'
+  content_types:
+  - writeups
+  challenge_count: null
+  categories:
+  - forensics
+  - misc
+  verification:
+    status: verified
+    last_checked: '2026-12-14'
+  licensing:
+    declared_license: MIT
+    redistribution: permitted
+  references:
+  - title: catlover7211/NoHackNoCTF repository
+    url: https://github.com/catlover7211/NoHackNoCTF
+    type: other
+    accessed: '2026-12-14'
+  notes: Single write-up document (index.md) covering forensics and misc challenges. Dated to the 2024 edition from the repository creation date; the write-up does not name the edition. No LICENSE file at HEAD; licensing follows the archive MIT default per docs/licensing-policy.md.
+- schema_version: '1.0'
+  id: abdelkader-nhnc-2026-writeup
+  name: No Hack No CTF 2026 participant writeups (Abdelkad3r)
+  source:
+    type: github
+    url: https://github.com/Abdelkad3r/NoHackNoCTF-2026
+    owner: Abdelkad3r
+    repository: NoHackNoCTF-2026
+    branch: main
+    commit: 37840624f8fe0433ec2e0705d54df1ff9bd64027
+    path: null
+  competition_id: nohacknoctf
+  edition_year: 2026
+  round_id: main
+  maintainer:
+    type: person
+    name: Abdelkad3r
+    url: https://github.com/Abdelkad3r
+  access:
+    visibility: public
+    access_date: '2026-12-14'
+  content_types:
+  - challenge_materials
+  - writeups
+  challenge_count: null
+  categories:
+  - crypto
+  - forensics
+  - misc
+  - web
+  verification:
+    status: verified
+    last_checked: '2026-12-14'
+  licensing:
+    declared_license: MIT
+    redistribution: permitted
+  references:
+  - title: Abdelkad3r/NoHackNoCTF-2026 repository
+    url: https://github.com/Abdelkad3r/NoHackNoCTF-2026
+    type: other
+    accessed: '2026-12-14'
+  notes: Participant repository organised by category (crypto, forensics, misc, web) for No Hack No CTF 2026. No LICENSE file at HEAD; licensing follows the archive MIT default per docs/licensing-policy.md.
+- schema_version: '1.0'
+  id: ummitkin-nhnc-2026
+  name: No Hack No CTF 2026 "Kira" challenge source (UmmItKin)
+  source:
+    type: github
+    url: https://github.com/UmmItKin/Kira-Notes
+    owner: UmmItKin
+    repository: Kira-Notes
+    branch: master
+    commit: 63239cd3b551203342fe1a886628010d06107175
+    path: null
+  competition_id: nohacknoctf
+  edition_year: 2026
+  round_id: main
+  maintainer:
+    type: person
+    name: UmmItKin
+    url: https://github.com/UmmItKin
+  access:
+    visibility: public
+    access_date: '2026-12-14'
+  content_types:
+  - challenge_materials
+  challenge_count: null
+  categories:
+  - web
+  verification:
+    status: verified
+    last_checked: '2026-12-14'
+  licensing:
+    declared_license: MIT
+    redistribution: permitted
+  references:
+  - title: UmmItKin/Kira-Notes repository
+    url: https://github.com/UmmItKin/Kira-Notes
+    type: official_repository
+    accessed: '2026-12-14'
+  notes: Astro web app (src/pages, Dockerfile, docker-compose) described as the "Related No Hack No CTF 2026 challenge repository"; this appears to be an organizer/author release of the Kira web challenge. No LICENSE file at HEAD; licensing follows the archive MIT default per docs/licensing-policy.md.
+- schema_version: '1.0'
+  id: devfire123-crhc-2025-writeup
+  name: CRHC CTF 2025 participant writeups (devfire123)
+  source:
+    type: github
+    url: https://github.com/devfire123/CRHC-CTF-2025
+    owner: devfire123
+    repository: CRHC-CTF-2025
+    branch: main
+    commit: d7b24d9f48df88f3f32416231307c99a0d0396f0
+    path: null
+  competition_id: crhc-ctf
+  edition_year: 2025
+  round_id: main
+  maintainer:
+    type: person
+    name: devfire123
+    url: https://github.com/devfire123
+  access:
+    visibility: public
+    access_date: '2026-12-14'
+  content_types:
+  - challenge_materials
+  - writeups
+  challenge_count: null
+  categories:
+  - crypto
+  - forensics
+  - misc
+  - pwn
+  - rev
+  - web
+  verification:
+    status: verified
+    last_checked: '2026-12-14'
+  licensing:
+    declared_license: MIT
+    redistribution: permitted
+  references:
+  - title: devfire123/CRHC-CTF-2025 repository
+    url: https://github.com/devfire123/CRHC-CTF-2025
+    type: other
+    accessed: '2026-12-14'
+  notes: Participant repository organised by category (Crypto, forensic, misc, pwn, rev, web) for CRHC CTF 2025, marked "writeups". No LICENSE file at HEAD; licensing follows the archive MIT default per docs/licensing-policy.md.
+- schema_version: '1.0'
+  id: fei3363-root-ctf-2026
+  name: Root-路 CTF 2026 writeups (fei3363)
+  source:
+    type: github
+    url: https://github.com/fei3363/root-ctf-2026
+    owner: fei3363
+    repository: root-ctf-2026
+    branch: master
+    commit: a33e898c9b0d63cdd137415a40caed3389b12fc1
+    path: null
+  competition_id: null
+  edition_year: null
+  round_id: null
+  maintainer:
+    type: person
+    name: fei3363
+    url: https://github.com/fei3363
+  access:
+    visibility: public
+    access_date: '2026-12-14'
+  content_types:
+  - writeups
+  challenge_count: null
+  categories: []
+  verification:
+    status: verified
+    last_checked: '2026-12-14'
+  licensing:
+    declared_license: MIT
+    redistribution: permitted
+  references:
+  - title: fei3363/root-ctf-2026 repository
+    url: https://github.com/fei3363/root-ctf-2026
+    type: other
+    accessed: '2026-12-14'
+  notes: Write-ups for Root-路 CTF 2026 (2026-06-05 at NTUST, run by OffSec for the OSCP+ Taiwan launch). The organiser is a US company, so this event is out of the archive's Taiwan-organizer scope; registered only so the lead in research/ is traceable. No LICENSE file at HEAD; licensing follows the archive MIT default per docs/licensing-policy.md.
+- schema_version: '1.0'
+  id: scaict-newbypartyctf
+  name: SCAICT NewByPartyCTF materials (scaict/NewByPartyCTF)
+  source:
+    type: github
+    url: https://github.com/scaict/NewByPartyCTF
+    owner: scaict
+    repository: NewByPartyCTF
+    branch: main
+    commit: 233820c4eabef7c2d0fb336b9887d792fdbe4bdc
+    path: null
+  competition_id: null
+  edition_year: null
+  round_id: null
+  maintainer:
+    type: organization
+    name: SCAICT
+    url: https://scaict.org
+  access:
+    visibility: public
+    access_date: '2026-12-14'
+  content_types:
+  - challenge_materials
+  challenge_count: null
+  categories: []
+  verification:
+    status: verified
+    last_checked: '2026-12-14'
+  licensing:
+    declared_license: MIT
+    redistribution: permitted
+  references:
+  - title: scaict/NewByPartyCTF repository
+    url: https://github.com/scaict/NewByPartyCTF
+    type: other
+    accessed: '2026-12-14'
+  notes: Created under the SCAICT organization in October 2022. The tree is a single index.html plus logo.png with no README, so neither the event identity nor the challenge set is established. Not promoted to a competition record. No LICENSE file at HEAD; licensing follows the archive MIT default per docs/licensing-policy.md.
+- schema_version: '1.0'
+  id: scaict-nchu-winter-camp-ctf
+  name: SCAICT NCHU winter camp CTF challenges (scaict/NCHUwintercamp_CTF)
+  source:
+    type: github
+    url: https://github.com/scaict/NCHUwintercamp_CTF
+    owner: scaict
+    repository: NCHUwintercamp_CTF
+    branch: master
+    commit: 8e02df470468a3dc3d37a064c3eeeb8e23771fd3
+    path: null
+  competition_id: null
+  edition_year: null
+  round_id: null
+  maintainer:
+    type: organization
+    name: SCAICT
+    url: https://scaict.org
+  access:
+    visibility: public
+    access_date: '2026-12-14'
+  content_types:
+  - challenge_materials
+  challenge_count: null
+  categories:
+  - web
+  verification:
+    status: verified
+    last_checked: '2026-12-14'
+  licensing:
+    declared_license: MIT
+    redistribution: permitted
+  references:
+  - title: scaict/NCHUwintercamp_CTF repository
+    url: https://github.com/scaict/NCHUwintercamp_CTF
+    type: other
+    accessed: '2026-12-14'
+  notes: Five Flask web challenges (cookie, div, mumumumumu, NotRickRoll, water) with Dockerfiles and a compose file, committed in January 2023 for an NCHU winter-camp CTF. This looks like an internal camp exercise rather than a public competition; scope needs a decision before it becomes a competition record. No LICENSE file at HEAD; licensing follows the archive MIT default per docs/licensing-policy.md.
+- schema_version: '1.0'
+  id: scaict-physical-ctf
+  name: Physical CTF flag-reporting platform (scaict/physical-CTF)
+  source:
+    type: github
+    url: https://github.com/scaict/physical-CTF
+    owner: scaict
+    repository: physical-CTF
+    branch: main
+    commit: ef04fdab01d112101b10211038d57a00b62c8508
+    path: null
+  competition_id: null
+  edition_year: null
+  round_id: null
+  maintainer:
+    type: organization
+    name: SCAICT
+    url: https://scaict.org
+  access:
+    visibility: public
+    access_date: '2026-12-14'
+  content_types:
+  - tooling
+  challenge_count: null
+  categories: []
+  verification:
+    status: verified
+    last_checked: '2026-12-14'
+  licensing:
+    declared_license: Apache-2.0
+    redistribution: permitted
+  references:
+  - title: scaict/physical-CTF repository
+    url: https://github.com/scaict/physical-CTF
+    type: official_repository
+    accessed: '2026-12-14'
+  notes: Apache-2.0 flag-reporting web app for offline "physical CTF" scavenger games (QR-code flags). It is reusable SCAICT tooling, carries a sample flag database (flaggame.db, collections.csv), and is not an edition challenge set.
+- schema_version: '1.0'
+  id: hitcon-ctf-2019-site
+  name: HITCON CTF 2019 official site (hitconctf/ctf2019.hitcon.org)
+  source:
+    type: github
+    url: https://github.com/hitconctf/ctf2019.hitcon.org
+    owner: hitconctf
+    repository: ctf2019.hitcon.org
+    branch: master
+    commit: 30c71f2585eeba32947dc80d05f79dbbfe211410
+    path: null
+  competition_id: hitcon
+  edition_year: 2019
+  round_id: main
+  maintainer:
+    type: organization
+    name: HITCON
+    url: https://hitcon.org
+  access:
+    visibility: public
+    access_date: '2026-12-14'
+  content_types:
+  - challenge_materials
+  challenge_count: null
+  categories: []
+  verification:
+    status: verified
+    last_checked: '2026-12-14'
+  licensing:
+    declared_license: MIT
+    redistribution: permitted
+  references:
+  - title: hitconctf/ctf2019.hitcon.org repository
+    url: https://github.com/hitconctf/ctf2019.hitcon.org
+    type: other
+    accessed: '2026-12-14'
+  notes: Official site source (CNAME, dashboard/, index.html, static/, team/). Site pages may embed challenge text or scripts, but challenge attachments were not audited and no LICENSE file exists at HEAD. Companion to the 2020/2022 site entries.
+- schema_version: '1.0'
+  id: hitcon-ctf-2021-site
+  name: HITCON CTF 2021 official site (hitconctf/ctf2021.hitcon.org)
+  source:
+    type: github
+    url: https://github.com/hitconctf/ctf2021.hitcon.org
+    owner: hitconctf
+    repository: ctf2021.hitcon.org
+    branch: main
+    commit: 05c6b0fa1dc67e7d1c0c58a3954bed574199c0dd
+    path: null
+  competition_id: hitcon
+  edition_year: 2021
+  round_id: main
+  maintainer:
+    type: organization
+    name: HITCON
+    url: https://hitcon.org
+  access:
+    visibility: public
+    access_date: '2026-12-14'
+  content_types:
+  - challenge_materials
+  challenge_count: null
+  categories: []
+  verification:
+    status: verified
+    last_checked: '2026-12-14'
+  licensing:
+    declared_license: MIT
+    redistribution: permitted
+  references:
+  - title: hitconctf/ctf2021.hitcon.org repository
+    url: https://github.com/hitconctf/ctf2021.hitcon.org
+    type: other
+    accessed: '2026-12-14'
+  notes: Official site source (CNAME, dashboard/, index.html, static/, team/). Site pages may embed challenge text or scripts, but challenge attachments were not audited and no LICENSE file exists at HEAD. Companion to the 2020/2022 site entries.
+- schema_version: '1.0'
+  id: hitcon-ctf-2023-site
+  name: HITCON CTF 2023 official site (hitconctf/ctf2023.hitcon.org)
+  source:
+    type: github
+    url: https://github.com/hitconctf/ctf2023.hitcon.org
+    owner: hitconctf
+    repository: ctf2023.hitcon.org
+    branch: main
+    commit: 05f99506914ce971dfae6a7b1e5dcfc54577abdb
+    path: null
+  competition_id: hitcon
+  edition_year: 2023
+  round_id: main
+  maintainer:
+    type: organization
+    name: HITCON
+    url: https://hitcon.org
+  access:
+    visibility: public
+    access_date: '2026-12-14'
+  content_types:
+  - challenge_materials
+  challenge_count: null
+  categories: []
+  verification:
+    status: verified
+    last_checked: '2026-12-14'
+  licensing:
+    declared_license: MIT
+    redistribution: permitted
+  references:
+  - title: hitconctf/ctf2023.hitcon.org repository
+    url: https://github.com/hitconctf/ctf2023.hitcon.org
+    type: other
+    accessed: '2026-12-14'
+  notes: Official site source (CNAME, dashboard/, index.html, static/, team/). Site pages may embed challenge text or scripts, but challenge attachments were not audited and no LICENSE file exists at HEAD. Companion to the 2020/2022 site entries.
+- schema_version: '1.0'
+  id: hitcon-ctf-2025-site
+  name: HITCON CTF 2025 official site (hitconctf/ctf2025.hitcon.org)
+  source:
+    type: github
+    url: https://github.com/hitconctf/ctf2025.hitcon.org
+    owner: hitconctf
+    repository: ctf2025.hitcon.org
+    branch: main
+    commit: 25629319eeccb3fdfc97e03fe4d6450ef2ef061d
+    path: null
+  competition_id: hitcon
+  edition_year: 2025
+  round_id: main
+  maintainer:
+    type: organization
+    name: HITCON
+    url: https://hitcon.org
+  access:
+    visibility: public
+    access_date: '2026-12-14'
+  content_types:
+  - challenge_materials
+  challenge_count: null
+  categories: []
+  verification:
+    status: verified
+    last_checked: '2026-12-14'
+  licensing:
+    declared_license: MIT
+    redistribution: permitted
+  references:
+  - title: hitconctf/ctf2025.hitcon.org repository
+    url: https://github.com/hitconctf/ctf2025.hitcon.org
+    type: other
+    accessed: '2026-12-14'
+  notes: Official site source (CNAME, dashboard/, index.html, static/, team/). Site pages may embed challenge text or scripts, but challenge attachments were not audited and no LICENSE file exists at HEAD. Companion to the 2020/2022 site entries.

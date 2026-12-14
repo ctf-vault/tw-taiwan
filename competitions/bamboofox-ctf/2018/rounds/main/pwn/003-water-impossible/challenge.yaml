@@ -1,0 +1,70 @@
+schema_version: '1.0'
+id: bamboofox-ctf-2018-main-pwn-003
+name: water-impossible
+slug: 003-water-impossible
+original_name: water-impossible
+competition_id: bamboofox-ctf
+edition_year: 2018
+division_id: null
+round_id: main
+category: pwn
+original_category: PWN
+description: null
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors:
+- name: OAlienO
+  team: BambooFox
+organization: BambooFox
+provenance:
+  archive_id: bamboofox-ctf-playstation
+  source_type: git
+  repository: https://github.com/bamboofox/CTF-PlayStation
+  commit: 8e2a2100d9c0109732bb3eb32533e9f2a01c1bc6
+  original_path: BAMBOOFOX-CTF-2018/water-impossible
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: true
+  checksums:
+  - path: docker-compose.yml
+    algorithm: sha256
+    value: 9cd7b450f456d557df590bd8a34e6d07356a83646ba70478603fd28fda50ab72
+  - path: share/ctf
+    algorithm: sha256
+    value: e880712d55d9f2511f191b1fed2d5477450f738817da291343fd59c485f8dda4
+  - path: share/flag
+    algorithm: sha256
+    value: db70d2589b6401bfe5d9fb760e12bbac19bd3418d7c04687021ef6905bacc478
+  - path: share/water-impossible
+    algorithm: sha256
+    value: 2c269e07669a1263bc09872f0a5112c6e4528ac7f3dfbbc839de244d33ed2f6a
+  - path: xinetd
+    algorithm: sha256
+    value: d7c2ec5297d015973cda8ea864dbf3ca03ad5f156d0860b3a091b1ff12957017
+licensing:
+  declared_license: null
+  copyright_holder: null
+  redistribution: permitted
+  attribution_required: true
+  attribution: null
+  permission_reference: MIT default per docs/licensing-policy.md (no upstream LICENSE in CTF-PlayStation; live flags ship inside the challenge files and stay archived under the MIT default)
+environment:
+  type: nc
+  services:
+  - tcp/5566
+  requirements:
+  - image bamboofox/pwn:base
+  - x86-64 binary
+references:
+- title: https://github.com/bamboofox/CTF-PlayStation/tree/8e2a2100d9c0109732bb3eb32533e9f2a01c1bc6/BAMBOOFOX-CTF-2018/water-impossible
+  url: https://github.com/bamboofox/CTF-PlayStation/tree/8e2a2100d9c0109732bb3eb32533e9f2a01c1bc6/BAMBOOFOX-CTF-2018/water-impossible
+  type: official_repository
+  accessed: '2026-12-14'
+verification: unverified
+notes: No solver script ships with the source repository.

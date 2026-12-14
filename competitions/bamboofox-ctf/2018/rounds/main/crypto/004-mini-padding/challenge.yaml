@@ -1,0 +1,73 @@
+schema_version: '1.0'
+id: bamboofox-ctf-2018-main-crypto-004
+name: mini-padding
+slug: 004-mini-padding
+original_name: mini-padding
+competition_id: bamboofox-ctf
+edition_year: 2018
+division_id: null
+round_id: main
+category: crypto
+original_category: CRYPTO
+description: null
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors:
+- name: OAlienO
+  team: BambooFox
+organization: BambooFox
+provenance:
+  archive_id: bamboofox-ctf-playstation
+  source_type: git
+  repository: https://github.com/bamboofox/CTF-PlayStation
+  commit: 8e2a2100d9c0109732bb3eb32533e9f2a01c1bc6
+  original_path: BAMBOOFOX-CTF-2018/mini-padding
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: true
+  checksums:
+  - path: docker-compose.yml
+    algorithm: sha256
+    value: 01ed8512ee4a6bb4b1d3332f2214d141576de25740d366d0b0a34feb66b2770a
+  - path: share/ctf
+    algorithm: sha256
+    value: 9e54c41536cef846898ce6e2e4165ea01b6faca9a1a4dc4a853b7a29d5f43c4e
+  - path: share/flag
+    algorithm: sha256
+    value: 8013c4945bcf563a492463dd9cc6a82e547d3818493781456644dff4e96dc3d1
+  - path: share/key
+    algorithm: sha256
+    value: 4b9bcab624047ec68d3c649e4a48674c944fcedc1e100c194584c9a461868545
+  - path: share/server.py
+    algorithm: sha256
+    value: 603a99a95d5a35878740f5168697633e7874a8baff807469a3f3f8a6847b4555
+  - path: xinetd
+    algorithm: sha256
+    value: d7c2ec5297d015973cda8ea864dbf3ca03ad5f156d0860b3a091b1ff12957017
+licensing:
+  declared_license: null
+  copyright_holder: null
+  redistribution: permitted
+  attribution_required: true
+  attribution: null
+  permission_reference: MIT default per docs/licensing-policy.md (no upstream LICENSE in CTF-PlayStation; live flags ship inside the challenge files and stay archived under the MIT default)
+environment:
+  type: nc
+  services:
+  - tcp/5566
+  requirements:
+  - image bamboofox/crypto:base
+  - python3
+references:
+- title: https://github.com/bamboofox/CTF-PlayStation/tree/8e2a2100d9c0109732bb3eb32533e9f2a01c1bc6/BAMBOOFOX-CTF-2018/mini-padding
+  url: https://github.com/bamboofox/CTF-PlayStation/tree/8e2a2100d9c0109732bb3eb32533e9f2a01c1bc6/BAMBOOFOX-CTF-2018/mini-padding
+  type: official_repository
+  accessed: '2026-12-14'
+verification: unverified
+notes: Classic padding oracle; expected to be solved by scripting the oracle. No solver script ships with the source repository, so the challenge has no solvers/ directory.

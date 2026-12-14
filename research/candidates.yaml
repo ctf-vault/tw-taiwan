@@ -94,3 +94,59 @@ candidates:
     url: https://tcat2023.twisc.ncku.edu.tw/rule
     type: official_website
     accessed: '2026-12-13'
+- name: Root-路 CTF
+  possible_id: root-ctf
+  status: excluded_pending_evidence
+  reason: A 4-stage offensive-security CTF held 2026-06-05 at NTUST for the OSCP+ Taiwan launch, run by OffSec (a US company). Taiwanese venue alone is not enough under the organizer scope rule, so the participant write-up repository is recorded but the event is not promoted.
+  next_steps:
+  - Reconsider only if a Taiwan-organized body runs a Root-路 CTF edition; venue alone is insufficient.
+  references:
+  - title: Root-路 CTF 2026 writeups (fei3363; date, venue, organiser and mission list)
+    url: https://github.com/fei3363/root-ctf-2026
+    type: writeup
+    accessed: '2026-12-14'
+- name: SCAICT NewByPartyCTF
+  possible_id: scaict-newbypartyctf
+  status: needs_scope_review
+  reason: A repository created in October 2022 under the SCAICT (中部高中電資社團聯合會議) GitHub organization, which is a Taiwanese organizer. The tree contains only index.html and logo.png with no README, so the event format, date and challenge set are unknown. A repository named party/game is also not automatically a CTF.
+  next_steps:
+  - Open the archived index.html and check with SCAICT whether NewByPartyCTF was a CTF event and, if so, gather its dates and challenge list.
+  references:
+  - title: scaict/NewByPartyCTF repository (SCAICT organization)
+    url: https://github.com/scaict/NewByPartyCTF
+    type: official_repository
+    accessed: '2026-12-14'
+- name: SCAICT NCHU winter camp CTF
+  possible_id: scaict-nchu-winter-camp-ctf
+  status: needs_scope_review
+  reason: A January 2023 SCAICT repository holding five Flask-based web challenges built for an NCHU (國立中興大學) winter-camp group exercise. Organizer (SCAICT) is Taiwanese and the challenges are real, but this appears to be internal training rather than a public competition, and the camp itself is not evidenced as a CTF event.
+  next_steps:
+  - Decide whether internal camp exercises are in scope for this archive.
+  - If in scope, ask SCAICT to confirm the camp dates, participant group and challenge authors.
+  references:
+  - title: scaict/NCHUwintercamp_CTF repository (cookie, div, mumumumumu, NotRickRoll, water)
+    url: https://github.com/scaict/NCHUwintercamp_CTF
+    type: official_repository
+    accessed: '2026-12-14'
+- name: TSG CTF (misnamed TSJCTF-making repository)
+  possible_id: tsg-ctf
+  status: excluded_pending_evidence
+  reason: The repository linuxjustin/TSJCTF-making is named for TSJ CTF but its README describes TSG CTF (scores at score.ctf.tsg.ne.jp) with authors @kcz146, @hakatashi and others, which is a Japanese event. Neither event is Taiwanese, so this repository must not become a TSJ CTF source.
+  next_steps:
+  - Confirm with the author or the TSG CTF organizers which event the challenges belong to.
+  references:
+  - title: linuxjustin/TSJCTF-making README (describes TSG CTF)
+    url: https://github.com/linuxjustin/TSJCTF-making
+    type: official_repository
+    accessed: '2026-12-14'
+- name: AIS3 2024 "ZeroDay" challenge author release (CTF association)
+  possible_id: ais3-zeroday-challenge
+  status: needs_scope_review
+  reason: tusoar/AIS32024-My-CTF-Challenges publishes a PHP web challenge described as "A ZeroDay Challenge from AIS3 2024" with dist, deploy and exploit folders. It is unclear whether it was served at AIS3 pre-exam, MyFirstCTF or EOF; the registry maps it to ais3-eof provisionally.
+  next_steps:
+  - Ask the author which AIS3 2024 event the challenge ran in, then correct the registry competition_id before any import.
+  references:
+  - title: tusoar/AIS32024-My-CTF-Challenges repository (README describes AIS3 2024 ZeroDay)
+    url: https://github.com/tusoar/AIS32024-My-CTF-Challenges
+    type: official_repository
+    accessed: '2026-12-14'

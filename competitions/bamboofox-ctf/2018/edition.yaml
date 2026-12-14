@@ -1,0 +1,28 @@
+schema_version: '1.0'
+id: bamboofox-ctf-2018
+competition_id: bamboofox-ctf
+year: 2018
+name: BambooFox CTF 2018
+status: completed
+verification: needs_scope_review
+dates:
+  start: null
+  end: null
+statistics:
+  participant_count: null
+  challenge_count: null
+references:
+- title: bamboofox/CTF-PlayStation BAMBOOFOX-CTF-2018 (organizer GitHub org; challenge service sources and bundled flags)
+  url: https://github.com/bamboofox/CTF-PlayStation/tree/8e2a2100d9c0109732bb3eb32533e9f2a01c1bc6/BAMBOOFOX-CTF-2018
+  type: official_repository
+  accessed: '2026-12-14'
+- title: oalieno/MYCTF-Challenge README (author notes for the 2018 baby-lea and toddler-notakto challenges)
+  url: https://github.com/oalieno/MYCTF-Challenge
+  type: other
+  accessed: '2026-12-14'
+- title: CTFtime debug-level probe of events 440-700 found no separately listed 2018 BambooFox event
+  url: https://ctftime.org/ctf/394
+  type: third_party_archive
+  accessed: '2026-12-14'
+challenge_materials_imported: true
+notes: 'Edition identity is not yet corroborated. The organizer repository BAMBOOFOX-CTF-2018 (last commit 2018-01-15) holds the deployed service sources, per-challenge docker-compose files and live flag files for 17 challenges labelled CRYPTO/PWN/PPC/WEB/MISC. No exact date range or CTFtime listing was located: the series page https://ctftime.org/ctf/394 lists only the 2021 and 2019-2020 events, the API window search and a probe of events 440-700 found no 2018 BambooFox event, and the official blog hosts no 2018 edition write-up. An unreachable CTFtime listing /event/528/ was misread as BambooFox during research and must not be cited. Dates stay null and verification stays needs_scope_review until a primary source confirms the 2018 event dates and that these challenges were served at it. Flags are preserved only inside the original/ files (the organizer repository ships live flag files); none are copied into metadata. Generic service scaffolding (binary/Dockerfile, binary/README.md, binary/changeport.sh) and the shared docker-compose/xinetd template symlinks are documented as omissions rather than duplicated into every challenge.'

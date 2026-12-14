@@ -1,0 +1,70 @@
+schema_version: '1.0'
+id: bamboofox-ctf-2018-main-web-001
+name: suck-browser
+slug: 001-suck-browser
+original_name: suck-browser
+competition_id: bamboofox-ctf
+edition_year: 2018
+division_id: null
+round_id: main
+category: web
+original_category: WEB
+description: null
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors:
+- name: OAlienO
+  team: BambooFox
+organization: BambooFox
+provenance:
+  archive_id: bamboofox-ctf-playstation
+  source_type: git
+  repository: https://github.com/bamboofox/CTF-PlayStation
+  commit: 8e2a2100d9c0109732bb3eb32533e9f2a01c1bc6
+  original_path: BAMBOOFOX-CTF-2018/suck-browser
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: true
+  checksums:
+  - path: Dockerfile
+    algorithm: sha256
+    value: aef4f8dba4b4ae1fdb7e323e6c20fd32e1fa1b557b04a42916b22ee5caeae1f7
+  - path: docker-compose.yml
+    algorithm: sha256
+    value: 2879ad0b4e8e9f149abc4c8425e3715ce720e8be23aa19fedcbb84447a39031e
+  - path: suck-browser/flag
+    algorithm: sha256
+    value: 3b85ab99f00733af3a49717570612ac93a0a2fc9b7d054eaf622e2ac5f2ccc64
+  - path: suck-browser/package.json
+    algorithm: sha256
+    value: 73e2fe0607773015136048ecd4c12f42ade471dc61a04c840161357ffa881df6
+  - path: suck-browser/server.js
+    algorithm: sha256
+    value: 8aea27fb5a5b9832fe54d3342bc84b8ceca238be81f5d8a9680d9fcfce5194e6
+licensing:
+  declared_license: null
+  copyright_holder: null
+  redistribution: permitted
+  attribution_required: true
+  attribution: null
+  permission_reference: MIT default per docs/licensing-policy.md (no upstream LICENSE in CTF-PlayStation; live flags ship inside the challenge files and stay archived under the MIT default)
+environment:
+  type: web
+  services:
+  - http/tcp-7777
+  requirements:
+  - Node.js
+  - Dockerfile build
+references:
+- title: https://github.com/bamboofox/CTF-PlayStation/tree/8e2a2100d9c0109732bb3eb32533e9f2a01c1bc6/BAMBOOFOX-CTF-2018/suck-browser
+  url: https://github.com/bamboofox/CTF-PlayStation/tree/8e2a2100d9c0109732bb3eb32533e9f2a01c1bc6/BAMBOOFOX-CTF-2018/suck-browser
+  type: official_repository
+  accessed: '2026-12-14'
+verification: unverified
+notes: Node.js web service; the challenge name and category indicate a client-side/browser attack. Neither a challenge description nor a solver script ships with the source repository.

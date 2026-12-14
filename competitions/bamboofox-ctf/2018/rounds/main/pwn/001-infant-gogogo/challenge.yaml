@@ -1,0 +1,71 @@
+schema_version: '1.0'
+id: bamboofox-ctf-2018-main-pwn-001
+name: infant-gogogo
+slug: 001-infant-gogogo
+original_name: infant-gogogo
+competition_id: bamboofox-ctf
+edition_year: 2018
+division_id: null
+round_id: main
+category: pwn
+original_category: PWN
+description: null
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors:
+- name: OAlienO
+  team: BambooFox
+organization: BambooFox
+provenance:
+  archive_id: bamboofox-ctf-playstation
+  source_type: git
+  repository: https://github.com/bamboofox/CTF-PlayStation
+  commit: 8e2a2100d9c0109732bb3eb32533e9f2a01c1bc6
+  original_path: BAMBOOFOX-CTF-2018/infant-gogogo
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: true
+  checksums:
+  - path: docker-compose.yml
+    algorithm: sha256
+    value: a76de1da341b246be1f9479a3f9280329e0b940623cb8f0b1df6a3a6f6368d65
+  - path: share/ctf
+    algorithm: sha256
+    value: 2b48fae7046f2e33733a81611488bbaaea16bf96e75c9238934bb9e16bb3016d
+  - path: share/flag
+    algorithm: sha256
+    value: 19edd184a74d6385166b5a655a7bd25187dc07fed1d886d21142ad8384331409
+  - path: share/infant-gogogo
+    algorithm: sha256
+    value: eb770757adb00a776deaf4de624d619d320557a79cac9da90f293cb4d8609a96
+  - path: xinetd
+    algorithm: sha256
+    value: d7c2ec5297d015973cda8ea864dbf3ca03ad5f156d0860b3a091b1ff12957017
+licensing:
+  declared_license: null
+  copyright_holder: null
+  redistribution: permitted
+  attribution_required: true
+  attribution: null
+  permission_reference: MIT default per docs/licensing-policy.md (no upstream LICENSE in CTF-PlayStation; live flags ship inside the challenge files and stay archived under the MIT default)
+environment:
+  type: nc
+  services:
+  - tcp/5566
+  requirements:
+  - image bamboofox/pwn:base
+  - Go x86-64 static binary
+  - pwntools
+references:
+- title: https://github.com/bamboofox/CTF-PlayStation/tree/8e2a2100d9c0109732bb3eb32533e9f2a01c1bc6/BAMBOOFOX-CTF-2018/infant-gogogo
+  url: https://github.com/bamboofox/CTF-PlayStation/tree/8e2a2100d9c0109732bb3eb32533e9f2a01c1bc6/BAMBOOFOX-CTF-2018/infant-gogogo
+  type: official_repository
+  accessed: '2026-12-14'
+verification: unverified
+notes: Go PIE binary; unbounded name input overflows the stack. No solver script ships with the source repository.

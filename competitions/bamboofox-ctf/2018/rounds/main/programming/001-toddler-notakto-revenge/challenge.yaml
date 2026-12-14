@@ -1,0 +1,92 @@
+schema_version: '1.0'
+id: bamboofox-ctf-2018-main-programming-001
+name: toddler-notakto-revenge
+slug: 001-toddler-notakto-revenge
+original_name: toddler-notakto-revenge
+competition_id: bamboofox-ctf
+edition_year: 2018
+division_id: null
+round_id: main
+category: programming
+original_category: PPC
+description: null
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors:
+- name: OAlienO
+  team: BambooFox
+organization: BambooFox
+provenance:
+  archive_id: bamboofox-ctf-playstation
+  source_type: git
+  repository: https://github.com/bamboofox/CTF-PlayStation
+  commit: 8e2a2100d9c0109732bb3eb32533e9f2a01c1bc6
+  original_path: BAMBOOFOX-CTF-2018/toddler-notakto-revenge
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: true
+  checksums:
+  - path: docker-compose.yml
+    algorithm: sha256
+    value: 66d8f04b6f6aa5b8b7527c262e9eae07a798aced3db2ca895dc0c456def33495
+  - path: share/Notakto/Monoid.py
+    algorithm: sha256
+    value: f35592de4b1bb276cedfb9c813efc16cfb6a04705ca5bd7f47e02c3e50574087
+  - path: share/Notakto/Notakto.py
+    algorithm: sha256
+    value: 6d4ef26e7e441983c333cc24544358b9e1955b855db4bf32fac712f3d133de31
+  - path: share/Notakto/Result.py
+    algorithm: sha256
+    value: c8d6697cd51986c63a4dbef9a87cd07048f315f9a0746fac78661d14c94359a9
+  - path: share/Notakto/__init__.py
+    algorithm: sha256
+    value: 20cbc3285aaa4e90ffcf8c5739683d9f9b5bb54913210589b49428282c97c1a2
+  - path: share/Notakto/constants.py
+    algorithm: sha256
+    value: a548d46df0e7d3310603303a8063301635a665b12882d015a6ffe8361fce0e21
+  - path: share/Notakto/exceptions.py
+    algorithm: sha256
+    value: d1ed7714abff2de36a8f52242c5920bf26ea136b14ea892b955d7bc8f411e14a
+  - path: share/Notakto/pattern.py
+    algorithm: sha256
+    value: 48335f942e10c9517cdf0e947b84190af1e8b886956726e078c5ef3d7a80cb79
+  - path: share/Notakto/utils.py
+    algorithm: sha256
+    value: ecad5a43c9d3d6f515921e226d6f22da6eaeb5bda86556e423500fddbd2f8d40
+  - path: share/ctf
+    algorithm: sha256
+    value: ec143056561fc262ef6124de0e6f8897dff6f57856aa99f3c19e6562f5575714
+  - path: share/server.py
+    algorithm: sha256
+    value: 9197885ad8056965d03b1f544fb5c6179318ae5a581431484138ae9c2c0af415
+  - path: xinetd
+    algorithm: sha256
+    value: d7c2ec5297d015973cda8ea864dbf3ca03ad5f156d0860b3a091b1ff12957017
+licensing:
+  declared_license: null
+  copyright_holder: null
+  redistribution: permitted
+  attribution_required: true
+  attribution: null
+  permission_reference: MIT default per docs/licensing-policy.md (no upstream LICENSE in CTF-PlayStation; live flags ship inside the challenge files and stay archived under the MIT default)
+environment:
+  type: nc
+  services:
+  - tcp/5566
+  requirements:
+  - image bamboofox/python:base
+  - python3
+  - bundled Notakto library
+references:
+- title: https://github.com/bamboofox/CTF-PlayStation/tree/8e2a2100d9c0109732bb3eb32533e9f2a01c1bc6/BAMBOOFOX-CTF-2018/toddler-notakto-revenge
+  url: https://github.com/bamboofox/CTF-PlayStation/tree/8e2a2100d9c0109732bb3eb32533e9f2a01c1bc6/BAMBOOFOX-CTF-2018/toddler-notakto-revenge
+  type: official_repository
+  accessed: '2026-12-14'
+verification: unverified
+notes: Beat the bot at 50 rounds of Notakto; the bundled server ships the author's Notakto (MIT) game engine, which an optimal player can defeat.

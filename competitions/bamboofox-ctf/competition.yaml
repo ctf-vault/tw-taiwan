@@ -8,8 +8,8 @@ organizer:
 website: https://ctf.bamboofox.tw/
 description: Jeopardy CTF organized by BambooFox, the cybersecurity team/club of National Yang Ming Chiao Tung University (NYCU) in Taiwan.
 metadata:
-  established_year: null
-  recurring: null
+  established_year: 2018
+  recurring: true
   formats:
   - jeopardy
 status: unknown
@@ -23,4 +23,4 @@ references:
   url: https://github.com/bamboofox
   type: official_repository
   accessed: '2026-12-13'
-notes: Only the 2019 and 2021 editions were located in this research; no edition after 2021 was found, so established_year/recurring/lifecycle stay unknown instead of inferred.
+notes: The 2018, 2019 and 2021 editions are recorded. An edition after 2021 was not found in this research, so lifecycle status stays unknown. The 2018 edition rests on the organizer repository BAMBOOFOX-CTF-2018 and keeps verification needs_scope_review because no dated event listing was located; established_year 2018 is the first edition with organizer evidence rather than a confirmed founding date.

@@ -1,0 +1,72 @@
+schema_version: '1.0'
+id: bamboofox-ctf-2018-main-web-002
+name: suck-login
+slug: 002-suck-login
+original_name: suck-login
+competition_id: bamboofox-ctf
+edition_year: 2018
+division_id: null
+round_id: main
+category: web
+original_category: WEB
+description: null
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors:
+- name: OAlienO
+  team: BambooFox
+organization: BambooFox
+provenance:
+  archive_id: bamboofox-ctf-playstation
+  source_type: git
+  repository: https://github.com/bamboofox/CTF-PlayStation
+  commit: 8e2a2100d9c0109732bb3eb32533e9f2a01c1bc6
+  original_path: BAMBOOFOX-CTF-2018/suck-login
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: true
+  checksums:
+  - path: Dockerfile
+    algorithm: sha256
+    value: dd188c6fc4e008c8e9031bc117aa99e034b4f037c4ca31b18bfd6d886e04f8c3
+  - path: ctf.conf
+    algorithm: sha256
+    value: 9a27b1978ac2863d78146b0ab9427614de3dda134b85c9276472e5448be62bab
+  - path: docker-compose.yml
+    algorithm: sha256
+    value: 7c345319c503d8c4c07a0530aa7e4ffe176d54bfcb70e908f8fc60d62ae91bcf
+  - path: share/flag
+    algorithm: sha256
+    value: dfff38a86af78ba1cc2f716b68a4b88cd87cf998f45a1d4e061d2214fa0eb0d1
+  - path: share/suck-login.php
+    algorithm: sha256
+    value: 33bd31d5f3009c24c794a664875642f788f07f957fefd2e08f24e7d66c43678b
+  - path: start.sh
+    algorithm: sha256
+    value: 16c1d02b62d18879d30decce077dfdf34d46a41a1e547178b2c4abb8880f4034
+licensing:
+  declared_license: null
+  copyright_holder: null
+  redistribution: permitted
+  attribution_required: true
+  attribution: null
+  permission_reference: MIT default per docs/licensing-policy.md (no upstream LICENSE in CTF-PlayStation; live flags ship inside the challenge files and stay archived under the MIT default)
+environment:
+  type: web
+  services:
+  - http/tcp-80
+  requirements:
+  - Dockerfile build (Apache + PHP)
+references:
+- title: https://github.com/bamboofox/CTF-PlayStation/tree/8e2a2100d9c0109732bb3eb32533e9f2a01c1bc6/BAMBOOFOX-CTF-2018/suck-login
+  url: https://github.com/bamboofox/CTF-PlayStation/tree/8e2a2100d9c0109732bb3eb32533e9f2a01c1bc6/BAMBOOFOX-CTF-2018/suck-login
+  type: official_repository
+  accessed: '2026-12-14'
+verification: unverified
+notes: PHP login page that compares md5(password) with a 0e-prefixed hash string using loose == comparison; PHP magic-hash bypass. No solver script ships with the source repository.

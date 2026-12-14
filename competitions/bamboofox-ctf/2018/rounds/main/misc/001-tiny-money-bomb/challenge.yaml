@@ -1,0 +1,73 @@
+schema_version: '1.0'
+id: bamboofox-ctf-2018-main-misc-001
+name: tiny-money-bomb
+slug: 001-tiny-money-bomb
+original_name: tiny-money-bomb
+competition_id: bamboofox-ctf
+edition_year: 2018
+division_id: null
+round_id: main
+category: misc
+original_category: MISC
+description: null
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors:
+- name: OAlienO
+  team: BambooFox
+organization: BambooFox
+provenance:
+  archive_id: bamboofox-ctf-playstation
+  source_type: git
+  repository: https://github.com/bamboofox/CTF-PlayStation
+  commit: 8e2a2100d9c0109732bb3eb32533e9f2a01c1bc6
+  original_path: BAMBOOFOX-CTF-2018/tiny-money-bomb
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: true
+  checksums:
+  - path: Dockerfile
+    algorithm: sha256
+    value: b646a63c0a90a5145c2d3efcce1ff30dcc7726e786d53d9fa857cd075e751a51
+  - path: b58check.py
+    algorithm: sha256
+    value: 0870aa083f3233bc3a4485259a9c8cb405755a06e8fb39817d1dc52c5da1a532
+  - path: docker-compose.yml
+    algorithm: sha256
+    value: f99414661fe7fc44601948108972918ee4e129a3f0c1d77233e2c89ceac1bbb2
+  - path: share/ctf
+    algorithm: sha256
+    value: 06c5ee95d6f4d2a632ef3355b878842617e8e12e6932254748a0cc6914c609c6
+  - path: share/flag
+    algorithm: sha256
+    value: 85172b6f55703965cf84fb9187a0e1abc43eadf3c94bbff4f79fd185a010d3cd
+  - path: xinetd
+    algorithm: sha256
+    value: d7c2ec5297d015973cda8ea864dbf3ca03ad5f156d0860b3a091b1ff12957017
+licensing:
+  declared_license: null
+  copyright_holder: null
+  redistribution: permitted
+  attribution_required: true
+  attribution: null
+  permission_reference: MIT default per docs/licensing-policy.md (no upstream LICENSE in CTF-PlayStation; live flags ship inside the challenge files and stay archived under the MIT default)
+environment:
+  type: nc
+  services:
+  - tcp/5566
+  requirements:
+  - Dockerfile build
+  - python3
+references:
+- title: https://github.com/bamboofox/CTF-PlayStation/tree/8e2a2100d9c0109732bb3eb32533e9f2a01c1bc6/BAMBOOFOX-CTF-2018/tiny-money-bomb
+  url: https://github.com/bamboofox/CTF-PlayStation/tree/8e2a2100d9c0109732bb3eb32533e9f2a01c1bc6/BAMBOOFOX-CTF-2018/tiny-money-bomb
+  type: official_repository
+  accessed: '2026-12-14'
+verification: unverified
+notes: Bitcoin-related challenge (bundled b58check.py scripts base58check encoding). No solver script ships with the source repository.

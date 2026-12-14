@@ -655,6 +655,141 @@
       "editions": [
         {
           "divisions": [],
+          "name": "BambooFox CTF 2018",
+          "path": "competitions/bamboofox-ctf/2018",
+          "rounds": [
+            {
+              "challenges": [
+                {
+                  "category": "crypto",
+                  "id": "bamboofox-ctf-2018-main-crypto-001",
+                  "name": "baby-lea",
+                  "path": "competitions/bamboofox-ctf/2018/rounds/main/crypto/001-baby-lea",
+                  "slug": "001-baby-lea"
+                },
+                {
+                  "category": "crypto",
+                  "id": "bamboofox-ctf-2018-main-crypto-002",
+                  "name": "baby-lea-revenge",
+                  "path": "competitions/bamboofox-ctf/2018/rounds/main/crypto/002-baby-lea-revenge",
+                  "slug": "002-baby-lea-revenge"
+                },
+                {
+                  "category": "crypto",
+                  "id": "bamboofox-ctf-2018-main-crypto-003",
+                  "name": "baby-lea-impossible",
+                  "path": "competitions/bamboofox-ctf/2018/rounds/main/crypto/003-baby-lea-impossible",
+                  "slug": "003-baby-lea-impossible"
+                },
+                {
+                  "category": "crypto",
+                  "id": "bamboofox-ctf-2018-main-crypto-004",
+                  "name": "mini-padding",
+                  "path": "competitions/bamboofox-ctf/2018/rounds/main/crypto/004-mini-padding",
+                  "slug": "004-mini-padding"
+                },
+                {
+                  "category": "crypto",
+                  "id": "bamboofox-ctf-2018-main-crypto-005",
+                  "name": "MagicBook",
+                  "path": "competitions/bamboofox-ctf/2018/rounds/main/crypto/005-magicbook",
+                  "slug": "005-magicbook"
+                },
+                {
+                  "category": "misc",
+                  "id": "bamboofox-ctf-2018-main-misc-001",
+                  "name": "tiny-money-bomb",
+                  "path": "competitions/bamboofox-ctf/2018/rounds/main/misc/001-tiny-money-bomb",
+                  "slug": "001-tiny-money-bomb"
+                },
+                {
+                  "category": "programming",
+                  "id": "bamboofox-ctf-2018-main-programming-001",
+                  "name": "toddler-notakto-revenge",
+                  "path": "competitions/bamboofox-ctf/2018/rounds/main/programming/001-toddler-notakto-revenge",
+                  "slug": "001-toddler-notakto-revenge"
+                },
+                {
+                  "category": "programming",
+                  "id": "bamboofox-ctf-2018-main-programming-002",
+                  "name": "toddler-notakto-impossible",
+                  "path": "competitions/bamboofox-ctf/2018/rounds/main/programming/002-toddler-notakto-impossible",
+                  "slug": "002-toddler-notakto-impossible"
+                },
+                {
+                  "category": "pwn",
+                  "id": "bamboofox-ctf-2018-main-pwn-001",
+                  "name": "infant-gogogo",
+                  "path": "competitions/bamboofox-ctf/2018/rounds/main/pwn/001-infant-gogogo",
+                  "slug": "001-infant-gogogo"
+                },
+                {
+                  "category": "pwn",
+                  "id": "bamboofox-ctf-2018-main-pwn-002",
+                  "name": "infant-gotoheaven",
+                  "path": "competitions/bamboofox-ctf/2018/rounds/main/pwn/002-infant-gotoheaven",
+                  "slug": "002-infant-gotoheaven"
+                },
+                {
+                  "category": "pwn",
+                  "id": "bamboofox-ctf-2018-main-pwn-003",
+                  "name": "water-impossible",
+                  "path": "competitions/bamboofox-ctf/2018/rounds/main/pwn/003-water-impossible",
+                  "slug": "003-water-impossible"
+                },
+                {
+                  "category": "pwn",
+                  "id": "bamboofox-ctf-2018-main-pwn-004",
+                  "name": "toddler-notakto",
+                  "path": "competitions/bamboofox-ctf/2018/rounds/main/pwn/004-toddler-notakto",
+                  "slug": "004-toddler-notakto"
+                },
+                {
+                  "category": "web",
+                  "id": "bamboofox-ctf-2018-main-web-001",
+                  "name": "suck-browser",
+                  "path": "competitions/bamboofox-ctf/2018/rounds/main/web/001-suck-browser",
+                  "slug": "001-suck-browser"
+                },
+                {
+                  "category": "web",
+                  "id": "bamboofox-ctf-2018-main-web-002",
+                  "name": "suck-login",
+                  "path": "competitions/bamboofox-ctf/2018/rounds/main/web/002-suck-login",
+                  "slug": "002-suck-login"
+                },
+                {
+                  "category": "web",
+                  "id": "bamboofox-ctf-2018-main-web-003",
+                  "name": "suck-apple",
+                  "path": "competitions/bamboofox-ctf/2018/rounds/main/web/003-suck-apple",
+                  "slug": "003-suck-apple"
+                },
+                {
+                  "category": "web",
+                  "id": "bamboofox-ctf-2018-main-web-004",
+                  "name": "tiny-git",
+                  "path": "competitions/bamboofox-ctf/2018/rounds/main/web/004-tiny-git",
+                  "slug": "004-tiny-git"
+                },
+                {
+                  "category": "web",
+                  "id": "bamboofox-ctf-2018-main-web-005",
+                  "name": "tiny-docker-ssrf",
+                  "path": "competitions/bamboofox-ctf/2018/rounds/main/web/005-tiny-docker-ssrf",
+                  "slug": "005-tiny-docker-ssrf"
+                }
+              ],
+              "division_id": null,
+              "id": "main",
+              "name": "Main",
+              "path": "competitions/bamboofox-ctf/2018/rounds/main"
+            }
+          ],
+          "year": 2018
+        },
+        {
+          "divisions": [],
           "name": "BambooFox CTF 2019",
           "path": "competitions/bamboofox-ctf/2019",
           "rounds": [

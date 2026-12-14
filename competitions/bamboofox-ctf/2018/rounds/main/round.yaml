@@ -1,0 +1,23 @@
+schema_version: '1.0'
+id: main
+competition_id: bamboofox-ctf
+edition_year: 2018
+division_id: null
+name: Main
+original_name: null
+type: other
+delivery: online
+description: null
+dates:
+  start: null
+  end: null
+statistics:
+  challenge_count: null
+  participant_count: null
+references:
+- title: bamboofox/CTF-PlayStation BAMBOOFOX-CTF-2018 (challenge service sources)
+  url: https://github.com/bamboofox/CTF-PlayStation/tree/8e2a2100d9c0109732bb3eb32533e9f2a01c1bc6/BAMBOOFOX-CTF-2018
+  type: official_repository
+  accessed: '2026-12-14'
+verification: needs_scope_review
+notes: Single-stage jeopardy event assumed from the per-service docker-compose/xinetd deployment layout; delivery is recorded as online because every challenge is packaged as a network service. Neither the round structure nor the delivery was confirmed by a dated event announcement, so both follow the edition's needs_scope_review status.

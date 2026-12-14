@@ -1,0 +1,74 @@
+schema_version: '1.0'
+id: bamboofox-ctf-2018-main-web-004
+name: tiny-git
+slug: 004-tiny-git
+original_name: tiny-git
+competition_id: bamboofox-ctf
+edition_year: 2018
+division_id: null
+round_id: main
+category: web
+original_category: WEB
+description: null
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors:
+- name: OAlienO
+  team: BambooFox
+organization: BambooFox
+provenance:
+  archive_id: bamboofox-ctf-playstation
+  source_type: git
+  repository: https://github.com/bamboofox/CTF-PlayStation
+  commit: 8e2a2100d9c0109732bb3eb32533e9f2a01c1bc6
+  original_path: BAMBOOFOX-CTF-2018/tiny-git
+preservation:
+  path: original/
+  original_structure: false
+  modified: false
+  modifications: []
+  omissions:
+  - path: share
+    reason: The source tree contains no `share/` directory; in the repository layout the flag normally lives at share/flag. The Dockerfile, ctf.conf, docker-compose.yml and start.sh are preserved unchanged and still reference it.
+  - path: docker-compose.yml
+    reason: Shared from the repository's top-level binary/docker-compose.yml template via a symlink; its target lies outside the edition tree and is copied once per edition to competitions/bamboofox-ctf/2018/rounds/main/original-template/docker-compose.yml.
+  - path: xinetd
+    reason: Shared from the repository's top-level binary/xinetd template via a symlink; its target lies outside the edition tree and is copied once per edition to competitions/bamboofox-ctf/2018/rounds/main/original-template/xinetd.
+  - path: web
+    reason: Uninitialised Git submodule; do not expand into challenge material.
+  checksum_verified: true
+  checksums:
+  - path: Dockerfile
+    algorithm: sha256
+    value: dd188c6fc4e008c8e9031bc117aa99e034b4f037c4ca31b18bfd6d886e04f8c3
+  - path: ctf.conf
+    algorithm: sha256
+    value: 9a27b1978ac2863d78146b0ab9427614de3dda134b85c9276472e5448be62bab
+  - path: docker-compose.yml
+    algorithm: sha256
+    value: c01cd95b9994f8b39db1577ad14a8c2015595e092b7da3725f226604fb5fa36a
+  - path: start.sh
+    algorithm: sha256
+    value: faeef1b7ee230d756526873c4d404a5f68c8c6edc566b744e0e682585a660c4b
+licensing:
+  declared_license: null
+  copyright_holder: null
+  redistribution: permitted
+  attribution_required: true
+  attribution: null
+  permission_reference: MIT default per docs/licensing-policy.md (no upstream LICENSE in CTF-PlayStation; live flags ship inside the challenge files and stay archived under the MIT default)
+environment:
+  type: web
+  services:
+  - http/tcp-80
+  requirements:
+  - Dockerfile build (Apache + PHP)
+references:
+- title: https://github.com/bamboofox/CTF-PlayStation/tree/8e2a2100d9c0109732bb3eb32533e9f2a01c1bc6/BAMBOOFOX-CTF-2018/tiny-git
+  url: https://github.com/bamboofox/CTF-PlayStation/tree/8e2a2100d9c0109732bb3eb32533e9f2a01c1bc6/BAMBOOFOX-CTF-2018/tiny-git
+  type: official_repository
+  accessed: '2026-12-14'
+verification: unverified
+notes: Nothing is mounted into the web root by the shipped compose file and no web root exists in the source tree. Exposed .git handling; needs human review of the intended setup.

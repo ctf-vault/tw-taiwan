@@ -1,0 +1,74 @@
+schema_version: '1.0'
+id: bamboofox-ctf-2018-main-pwn-004
+name: toddler-notakto
+slug: 004-toddler-notakto
+original_name: toddler-notakto
+competition_id: bamboofox-ctf
+edition_year: 2018
+division_id: null
+round_id: main
+category: pwn
+original_category: PWN
+description: null
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors:
+- name: OAlienO
+  team: BambooFox
+organization: BambooFox
+provenance:
+  archive_id: bamboofox-ctf-playstation
+  source_type: git
+  repository: https://github.com/bamboofox/CTF-PlayStation
+  commit: 8e2a2100d9c0109732bb3eb32533e9f2a01c1bc6
+  original_path: BAMBOOFOX-CTF-2018/toddler-notakto
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: true
+  checksums:
+  - path: docker-compose.yml
+    algorithm: sha256
+    value: 0d968f778d9801f37ebe964c3bdcc16fbad3a97af7ebbfd35e7850af83b43eca
+  - path: share/ctf
+    algorithm: sha256
+    value: 24992bff46b2acf1e8f7ff8b8cdabe2e6e133c4afd1a61060e050d81a61bfea0
+  - path: share/flag
+    algorithm: sha256
+    value: 9acad176dabb346b4de5ceb9a24b1cd99bac72073b5fa6844fd667f4f633e14d
+  - path: share/libc-2.23.so
+    algorithm: sha256
+    value: 4cd1a422a9aafcdcb1931ac8c47336384554727f57a02c59806053a4693f1c71
+  - path: share/toddler-notakto
+    algorithm: sha256
+    value: 82dc38f36368f001f9f6e18757a40d685e8d4139b39ba8c0e15cfb1bacabe7b9
+  - path: xinetd
+    algorithm: sha256
+    value: d7c2ec5297d015973cda8ea864dbf3ca03ad5f156d0860b3a091b1ff12957017
+licensing:
+  declared_license: null
+  copyright_holder: null
+  redistribution: permitted
+  attribution_required: true
+  attribution: null
+  permission_reference: MIT default per docs/licensing-policy.md (no upstream LICENSE in CTF-PlayStation; live flags ship inside the challenge files and stay archived under the MIT default)
+environment:
+  type: nc
+  services:
+  - tcp/5566
+  requirements:
+  - image bamboofox/python:base
+  - bundled libc-2.23.so
+  - pwntools
+references:
+- title: https://github.com/bamboofox/CTF-PlayStation/tree/8e2a2100d9c0109732bb3eb32533e9f2a01c1bc6/BAMBOOFOX-CTF-2018/toddler-notakto
+  url: https://github.com/bamboofox/CTF-PlayStation/tree/8e2a2100d9c0109732bb3eb32533e9f2a01c1bc6/BAMBOOFOX-CTF-2018/toddler-notakto
+  type: official_repository
+  accessed: '2026-12-14'
+verification: unverified
+notes: Single-null-byte overflow over _IO_buf_base, partial RELRO GOT overwrite to a one_gadget (author writeup). Bundled libc-2.23.so pins the target libc.

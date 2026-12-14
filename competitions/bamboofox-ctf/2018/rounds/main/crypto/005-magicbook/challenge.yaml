@@ -1,0 +1,73 @@
+schema_version: '1.0'
+id: bamboofox-ctf-2018-main-crypto-005
+name: MagicBook
+slug: 005-magicbook
+original_name: MagicBook
+competition_id: bamboofox-ctf
+edition_year: 2018
+division_id: null
+round_id: main
+category: crypto
+original_category: CRYPTO
+description: null
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors:
+- name: OAlienO
+  team: BambooFox
+organization: BambooFox
+provenance:
+  archive_id: bamboofox-ctf-playstation
+  source_type: git
+  repository: https://github.com/bamboofox/CTF-PlayStation
+  commit: 8e2a2100d9c0109732bb3eb32533e9f2a01c1bc6
+  original_path: BAMBOOFOX-CTF-2018/MagicBook
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: true
+  checksums:
+  - path: docker-compose.yml
+    algorithm: sha256
+    value: 493a042f17817a1992cfc290dacfb6fa41177ac41f818df526a44777c2cbb015
+  - path: share/MagicBook
+    algorithm: sha256
+    value: 4f166a9b4d4d44a88d14ba284cfde083b66be9a9d88c0455da1fb335f5e8a041
+  - path: share/ctf
+    algorithm: sha256
+    value: bb50cf89d978a556acdf430099c63020d14a6c5941e0a730db35d34ea831e9eb
+  - path: share/flag
+    algorithm: sha256
+    value: d7f450860836ba31a53e44b38060ad76604ca448206266ee5c40d85950ec2717
+  - path: share/libc.so.6
+    algorithm: sha256
+    value: 4cd1a422a9aafcdcb1931ac8c47336384554727f57a02c59806053a4693f1c71
+  - path: xinetd
+    algorithm: sha256
+    value: d7c2ec5297d015973cda8ea864dbf3ca03ad5f156d0860b3a091b1ff12957017
+licensing:
+  declared_license: null
+  copyright_holder: null
+  redistribution: permitted
+  attribution_required: true
+  attribution: null
+  permission_reference: MIT default per docs/licensing-policy.md (no upstream LICENSE in CTF-PlayStation; live flags ship inside the challenge files and stay archived under the MIT default)
+environment:
+  type: nc
+  services:
+  - tcp/5566
+  requirements:
+  - image bamboofox/crypto:base
+  - libc.so.6 matching the bundled copy (x86-64)
+references:
+- title: https://github.com/bamboofox/CTF-PlayStation/tree/8e2a2100d9c0109732bb3eb32533e9f2a01c1bc6/BAMBOOFOX-CTF-2018/MagicBook
+  url: https://github.com/bamboofox/CTF-PlayStation/tree/8e2a2100d9c0109732bb3eb32533e9f2a01c1bc6/BAMBOOFOX-CTF-2018/MagicBook
+  type: official_repository
+  accessed: '2026-12-14'
+verification: unverified
+notes: Bundled libc.so.6 identifies the service libc; flag file warns to set NX after freeing (miscalculated freed-page permissions). No solver script ships with the source repository.

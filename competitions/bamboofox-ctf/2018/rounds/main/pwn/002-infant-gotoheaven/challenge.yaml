@@ -1,0 +1,70 @@
+schema_version: '1.0'
+id: bamboofox-ctf-2018-main-pwn-002
+name: infant-gotoheaven
+slug: 002-infant-gotoheaven
+original_name: infant-gotoheaven
+competition_id: bamboofox-ctf
+edition_year: 2018
+division_id: null
+round_id: main
+category: pwn
+original_category: PWN
+description: null
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors:
+- name: OAlienO
+  team: BambooFox
+organization: BambooFox
+provenance:
+  archive_id: bamboofox-ctf-playstation
+  source_type: git
+  repository: https://github.com/bamboofox/CTF-PlayStation
+  commit: 8e2a2100d9c0109732bb3eb32533e9f2a01c1bc6
+  original_path: BAMBOOFOX-CTF-2018/infant-gotoheaven
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: true
+  checksums:
+  - path: docker-compose.yml
+    algorithm: sha256
+    value: e86c2217a8fdde89031495cf1492ee4b6452c7f16595c0800798acbd8769917b
+  - path: share/ctf
+    algorithm: sha256
+    value: 19e1535c96fbb0451165c97eaa9aa2def5ec46fb0b2cab52bb82746d135fe149
+  - path: share/flag
+    algorithm: sha256
+    value: dbd07061d4be13311e8cba356e56687a27506b3f93eff5f2f3e7d0b585431359
+  - path: share/infant-gotoheaven
+    algorithm: sha256
+    value: 9b785bb484b407349d92aab02a2bef7bf692b3e826b43707e39c1df1b21e0174
+  - path: xinetd
+    algorithm: sha256
+    value: d7c2ec5297d015973cda8ea864dbf3ca03ad5f156d0860b3a091b1ff12957017
+licensing:
+  declared_license: null
+  copyright_holder: null
+  redistribution: permitted
+  attribution_required: true
+  attribution: null
+  permission_reference: MIT default per docs/licensing-policy.md (no upstream LICENSE in CTF-PlayStation; live flags ship inside the challenge files and stay archived under the MIT default)
+environment:
+  type: nc
+  services:
+  - tcp/5566
+  requirements:
+  - image bamboofox/pwn:base
+  - Go x86-64 static binary
+references:
+- title: https://github.com/bamboofox/CTF-PlayStation/tree/8e2a2100d9c0109732bb3eb32533e9f2a01c1bc6/BAMBOOFOX-CTF-2018/infant-gotoheaven
+  url: https://github.com/bamboofox/CTF-PlayStation/tree/8e2a2100d9c0109732bb3eb32533e9f2a01c1bc6/BAMBOOFOX-CTF-2018/infant-gotoheaven
+  type: official_repository
+  accessed: '2026-12-14'
+verification: unverified
+notes: Sequel to infant-gogogo. No solver script ships with the source repository.

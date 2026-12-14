@@ -1,0 +1,69 @@
+schema_version: '1.0'
+id: bamboofox-ctf-2018-main-web-003
+name: suck-apple
+slug: 003-suck-apple
+original_name: suck-apple
+competition_id: bamboofox-ctf
+edition_year: 2018
+division_id: null
+round_id: main
+category: web
+original_category: WEB
+description: null
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors:
+- name: OAlienO
+  team: BambooFox
+organization: BambooFox
+provenance:
+  archive_id: bamboofox-ctf-playstation
+  source_type: git
+  repository: https://github.com/bamboofox/CTF-PlayStation
+  commit: 8e2a2100d9c0109732bb3eb32533e9f2a01c1bc6
+  original_path: BAMBOOFOX-CTF-2018/suck-apple
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: true
+  checksums:
+  - path: docker-compose.yml
+    algorithm: sha256
+    value: 66f9ee94dfb6149b3023f9adc41feba1a71e858e507170aa42ed5d6207da2133
+  - path: share/desktop.png
+    algorithm: sha256
+    value: a36a37e6f0d7ea1d59a10d0fa19b4399d7e68282bde0ad2a170b1e2423f570f3
+  - path: share/index.html
+    algorithm: sha256
+    value: 7961bd9d72e57db6e53098b7eeb6808b4f9837dedfcd08f86252e8244b6692aa
+  - path: share/login.php
+    algorithm: sha256
+    value: 389b7b8e4fa935adbfe2e54f5f399c5b08543b3d9ed1519397372fb3d54e196d
+  - path: share/style.css
+    algorithm: sha256
+    value: 4a93c8f7f5cbd86d626e810e254be1d9e269f8843384f45ca8d45307a4d910cb
+licensing:
+  declared_license: null
+  copyright_holder: null
+  redistribution: permitted
+  attribution_required: true
+  attribution: null
+  permission_reference: MIT default per docs/licensing-policy.md (no upstream LICENSE in CTF-PlayStation; live flags ship inside the challenge files and stay archived under the MIT default)
+environment:
+  type: web
+  services:
+  - http/tcp-80
+  requirements:
+  - image php:7.0-apache
+references:
+- title: https://github.com/bamboofox/CTF-PlayStation/tree/8e2a2100d9c0109732bb3eb32533e9f2a01c1bc6/BAMBOOFOX-CTF-2018/suck-apple
+  url: https://github.com/bamboofox/CTF-PlayStation/tree/8e2a2100d9c0109732bb3eb32533e9f2a01c1bc6/BAMBOOFOX-CTF-2018/suck-apple
+  type: official_repository
+  accessed: '2026-12-14'
+verification: unverified
+notes: 'PHP login with strict comparison: password input is JSON-decoded, so a JSON number matches the PHP string "0" only through PHP 7.0-era loose semantics; flag is printed on success. No solver script ships with the source repository.'

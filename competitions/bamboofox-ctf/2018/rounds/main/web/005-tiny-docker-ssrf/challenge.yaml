@@ -1,0 +1,78 @@
+schema_version: '1.0'
+id: bamboofox-ctf-2018-main-web-005
+name: tiny-docker-ssrf
+slug: 005-tiny-docker-ssrf
+original_name: tiny-docker-ssrf
+competition_id: bamboofox-ctf
+edition_year: 2018
+division_id: null
+round_id: main
+category: web
+original_category: WEB
+description: null
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors:
+- name: OAlienO
+  team: BambooFox
+organization: BambooFox
+provenance:
+  archive_id: bamboofox-ctf-playstation
+  source_type: git
+  repository: https://github.com/bamboofox/CTF-PlayStation
+  commit: 8e2a2100d9c0109732bb3eb32533e9f2a01c1bc6
+  original_path: BAMBOOFOX-CTF-2018/tiny-docker-ssrf
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions:
+  - path: share
+    reason: All flags live in the internal `slave` container; the repository's `share/` web root is empty, so the source tree ships only src/ (master) and an empty share/ directory, and git cannot carry the empty directory; the compose file still mounts it.
+  - path: docker-compose.yml
+    reason: Shared from the repository's top-level binary/docker-compose.yml template via a symlink; its target lies outside the edition tree and is copied once per edition to competitions/bamboofox-ctf/2018/rounds/main/original-template/docker-compose.yml.
+  - path: xinetd
+    reason: Shared from the repository's top-level binary/xinetd template via a symlink; its target lies outside the edition tree and is copied once per edition to competitions/bamboofox-ctf/2018/rounds/main/original-template/xinetd.
+  - path: web
+    reason: Uninitialised Git submodule; do not expand into challenge material.
+  checksum_verified: true
+  checksums:
+  - path: docker-compose.yml
+    algorithm: sha256
+    value: d0e398a94aeea9bc2f5d7baffd12d911e34a4f5da9a70de14f94cbcfda355a92
+  - path: share/index.html
+    algorithm: sha256
+    value: 6247ffd68e9f40f8d5032cae8d984976762c6ea22761a3920861fd9b29c2b0d4
+  - path: src/index.html
+    algorithm: sha256
+    value: e74443d84696f25d9b8a435162c1b72b7ba8978ada581e6606ad400b4a0b997a
+  - path: src/redirect.php
+    algorithm: sha256
+    value: fe63d7367b6c95e05a85a6417184b3201d4aa253275de7e66bc2e20424d08a13
+  - path: src/style.css
+    algorithm: sha256
+    value: d7f455bbabaf8354a9b4792428b7e7ba9175fcca98695051a006510fc4a624d3
+licensing:
+  declared_license: null
+  copyright_holder: null
+  redistribution: permitted
+  attribution_required: true
+  attribution: null
+  permission_reference: MIT default per docs/licensing-policy.md (no upstream LICENSE in CTF-PlayStation; live flags ship inside the challenge files and stay archived under the MIT default)
+environment:
+  type: web
+  services:
+  - http/tcp-80 (master)
+  - internal http/tcp-80 (slave)
+  requirements:
+  - image php:7.0-apache
+references:
+- title: https://github.com/bamboofox/CTF-PlayStation/tree/8e2a2100d9c0109732bb3eb32533e9f2a01c1bc6/BAMBOOFOX-CTF-2018/tiny-docker-ssrf
+  url: https://github.com/bamboofox/CTF-PlayStation/tree/8e2a2100d9c0109732bb3eb32533e9f2a01c1bc6/BAMBOOFOX-CTF-2018/tiny-docker-ssrf
+  type: official_repository
+  accessed: '2026-12-14'
+verification: unverified
+notes: 'Two-service SSRF: the master redirector takes a user-supplied URL, and the internal slave holds the flag.'
