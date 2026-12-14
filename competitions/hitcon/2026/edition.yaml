@@ -20,5 +20,5 @@ references:
   url: https://ctftime.org/event/3340/
   type: third_party_archive
   accessed: '2026-12-13'
-challenge_materials_imported: false
+challenge_materials_imported: true
 notes: Official 2026 site describes a single 48-hour online jeopardy round organized by HIT and ITRI with challenges by the HITCON CTF Team.

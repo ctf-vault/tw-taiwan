@@ -1,0 +1,26 @@
+schema_version: '1.0'
+id: crhc-ctf
+name: CRHC CTF
+country: TW
+organizer:
+  name: 高雄市新莊高中電腦研究社
+  website: https://www.crhc.club/
+website: https://ctfd.crhc.club/
+description: Online jeopardy CTF run by a high-school computer research club in Kaohsiung, Taiwan (the competition platform is a subdomain of the club's crhc.club domain).
+metadata:
+  established_year: null
+  recurring: null
+  formats:
+  - jeopardy
+status: unknown
+verification: corroborated
+references:
+- title: CRHC club official site (高雄市新莊高中電腦研究社)
+  url: https://www.crhc.club/
+  type: official_website
+  accessed: '2026-12-13'
+- title: CTFtime CRHC CTF 2025 event 2873 (organizer CRHC-CTF)
+  url: https://ctftime.org/event/2873/
+  type: third_party_archive
+  accessed: '2026-12-13'
+notes: Only the 2025 edition was located; recurrence/lifecycle left unknown. No organizer/author challenge repository was located (third-party fallback only).

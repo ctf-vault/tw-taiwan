@@ -1,0 +1,46 @@
+schema_version: '1.0'
+id: thjcc-ctf-2024-main-misc-009
+name: PELL
+slug: 009-pell
+original_name: PELL
+competition_id: thjcc-ctf
+edition_year: 2024
+division_id: null
+round_id: main
+category: misc
+original_category: insane
+description: null
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors: []
+organization: null
+provenance:
+  archive_id: null
+  source_type: git
+  repository: https://github.com/sajjadium/ctf-archives
+  commit: 5bc289a4df1304c05effa7dfe63635511b2f5afb
+  original_path: ctfs/THJCC/2024/insane/PELL
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: false
+  checksums: []
+licensing:
+  declared_license: MIT
+  copyright_holder: null
+  redistribution: permitted
+  attribution_required: true
+  attribution: null
+  permission_reference: MIT default per docs/licensing-policy.md
+environment:
+  type: null
+  services: []
+  requirements: []
+references: []
+verification: unverified
+notes: null

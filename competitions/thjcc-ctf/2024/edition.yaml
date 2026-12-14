@@ -1,0 +1,20 @@
+schema_version: '1.0'
+id: thjcc-ctf-2024
+competition_id: thjcc-ctf
+year: 2024
+name: THJCC CTF 2024
+status: completed
+verification: corroborated
+dates:
+  start: '2024-04-23'
+  end: null
+statistics:
+  participant_count: null
+  challenge_count: null
+references:
+- title: CTFtime THJCC CTF event 2361 (official URL ctf-hobby.scint.org)
+  url: https://ctftime.org/event/2361/
+  type: third_party_archive
+  accessed: '2026-12-13'
+challenge_materials_imported: true
+notes: CTFtime listing gives 2024-04-23 with a corrupt identical end timestamp; end date left null. Online jeopardy format.

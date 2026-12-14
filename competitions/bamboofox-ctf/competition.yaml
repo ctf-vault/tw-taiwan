@@ -1,0 +1,26 @@
+schema_version: '1.0'
+id: bamboofox-ctf
+name: BambooFox CTF
+country: TW
+organizer:
+  name: BambooFox (交大網路安全策進會, NYCU Cyber Security Club)
+  website: https://bamboofox.org/
+website: https://ctf.bamboofox.tw/
+description: Jeopardy CTF organized by BambooFox, the cybersecurity team/club of National Yang Ming Chiao Tung University (NYCU) in Taiwan.
+metadata:
+  established_year: null
+  recurring: null
+  formats:
+  - jeopardy
+status: unknown
+verification: verified
+references:
+- title: BambooFox official site (NYCU Cyber Security Club; team founded 2014 at National Chiao Tung University)
+  url: https://bamboofox.org/
+  type: official_website
+  accessed: '2026-12-13'
+- title: Bamboofox GitHub organization (location Taiwan)
+  url: https://github.com/bamboofox
+  type: official_repository
+  accessed: '2026-12-13'
+notes: Only the 2019 and 2021 editions were located in this research; no edition after 2021 was found, so established_year/recurring/lifecycle stay unknown instead of inferred.

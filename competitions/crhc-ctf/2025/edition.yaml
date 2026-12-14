@@ -1,0 +1,24 @@
+schema_version: '1.0'
+id: crhc-ctf-2025
+competition_id: crhc-ctf
+year: 2025
+name: CRHC CTF 2025
+status: completed
+verification: corroborated
+dates:
+  start: '2025-08-16'
+  end: '2025-08-18'
+statistics:
+  participant_count: null
+  challenge_count: null
+references:
+- title: CTFtime CRHC CTF 2025 event 2873
+  url: https://ctftime.org/event/2873/
+  type: third_party_archive
+  accessed: '2026-12-13'
+- title: CRHC club official site
+  url: https://www.crhc.club/
+  type: official_website
+  accessed: '2026-12-13'
+challenge_materials_imported: true
+notes: null

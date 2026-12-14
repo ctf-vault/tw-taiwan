@@ -1,0 +1,24 @@
+schema_version: '1.0'
+id: balsn-ctf-2019
+competition_id: balsn-ctf
+year: 2019
+name: Balsn CTF 2019
+status: completed
+verification: corroborated
+dates:
+  start: '2019-10-05'
+  end: '2019-10-07'
+statistics:
+  participant_count: null
+  challenge_count: null
+references:
+- title: Balsn CTF 2019 organizer archive README (dates and format)
+  url: https://github.com/balsn/balsn-ctf-2019
+  type: official_repository
+  accessed: '2026-12-13'
+- title: CTFtime Balsn CTF event 811
+  url: https://ctftime.org/event/811/
+  type: third_party_archive
+  accessed: '2026-12-13'
+challenge_materials_imported: true
+notes: 48-hour online jeopardy round (organizer README/official announcement).

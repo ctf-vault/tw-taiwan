@@ -282,7 +282,7 @@ repositories:
     branch: main
     commit: 3ddd8ce43516d0c825b8b8f798b9aaea2cdb136b
     path: null
-  competition_id: thjcc
+  competition_id: thjcc-ctf
   edition_year: 2026
   round_id: main
   maintainer:
@@ -499,7 +499,7 @@ repositories:
     last_checked: '2026-12-13'
   licensing:
     declared_license: MIT
-    redistribution: unknown
+    redistribution: permitted
   references:
   - title: sajjadium/ctf-archives repository
     url: https://github.com/sajjadium/ctf-archives
@@ -509,4 +509,4 @@ repositories:
     url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/CRHC/2025
     type: third_party_archive
     accessed: '2026-12-13'
-  notes: 'Third-party collector, deprioritized: use only where no organizer/author source above exists (e.g. CRHC 2025, TSCCTF, THJCC and HITCON years other than 2024 quals). The repository''s own MIT LICENSE (checked at HEAD) is the collector''s license for the repo as software and does not clear rights in the underlying third-party challenge files, so redistribution stays unknown and per-challenge provenance/rights must be established before any import. Taiwan directories previously indexed: Balsn, BambooFox, CRHC, HITCON, NoHackNoCTF, THJCC, TSCCTF.'
+  notes: 'Third-party collector, deprioritized: use only where no organizer/author source above exists (e.g. CRHC 2025, TSCCTF, THJCC and HITCON years other than 2024 quals). The repository''s own MIT LICENSE (checked at HEAD) is the collector''s license for the repo as software and does not independently clear rights in the underlying third-party challenge files. Imports from this source proceed under the archive MIT default (docs/licensing-policy.md), which the maintainers apply when a challenge carries no narrower upstream license or notice. Redistribution is therefore recorded as permitted for the archived copies, with per-challenge provenance retained in each challenge.yaml. Taiwan directories indexed: Balsn, BambooFox, CRHC, HITCON, NoHackNoCTF, THJCC, TSCCTF.'

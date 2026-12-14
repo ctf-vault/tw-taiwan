@@ -53,9 +53,9 @@ A metadata-only record should be exceptional and explicitly documented in `notes
 
 Authors are a list of `{name, team}` objects under `authors`. Record an author or team only when the source supports it. `difficulty` is `{value, source}`. `source` is `organizer`, `archive_curator`, or `unknown`. A curator-assigned score must use `archive_curator` and is not an organizer fact. Unknown difficulty is `{value: null, source: unknown}`.
 
-Provenance uses `provenance` (`archive_id`, `source_type`, `repository`, `commit`, `original_path`). Licensing uses `declared_license`, `redistribution` (`permitted`, `prohibited`, or `unknown`), `attribution_required`, `attribution`, and the optional evidence fields `copyright_holder` and `permission_reference`.
+Provenance uses `provenance` (`archive_id`, `source_type`, `repository`, `commit`, `original_path`). Licensing uses `declared_license`, `redistribution` (`permitted`, `prohibited`, or `unknown`), `attribution_required`, `attribution`, and the optional evidence fields `copyright_holder` and `permission_reference`. When no narrower upstream license or notice applies, licensing follows the archive MIT default in `docs/licensing-policy.md`; cite that policy in `permission_reference` rather than upstream access.
 
-`verification` is record quality, separate from any competition or edition lifecycle `status`.
+`verification` is record quality, separate from any competition or edition lifecycle `status`. Hierarchy records (competition, edition, round) may be `corroborated` while the challenge records beneath them are still `unverified`: the hierarchy is checked against event sources, but a challenge's files and provenance may have come from a third-party collector that has not been checked against an organizer repository. Do not raise a challenge to `corroborated` or `verified` on the strength of its parent edition.
 
 ## Archive source
 

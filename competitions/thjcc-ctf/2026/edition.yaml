@@ -1,0 +1,24 @@
+schema_version: '1.0'
+id: thjcc-ctf-2026
+competition_id: thjcc-ctf
+year: 2026
+name: THJCC CTF 2026 (3rd edition)
+status: completed
+verification: corroborated
+dates:
+  start: '2026-02-21'
+  end: '2026-02-22'
+statistics:
+  participant_count: null
+  challenge_count: null
+references:
+- title: THJCC CTF 2026 official site
+  url: https://ctf2026.thjcc.org/
+  type: official_website
+  accessed: '2026-12-13'
+- title: CTFtime THJCC CTF 2026 event 3088
+  url: https://ctftime.org/event/3088/
+  type: third_party_archive
+  accessed: '2026-12-13'
+challenge_materials_imported: true
+notes: null

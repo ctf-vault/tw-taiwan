@@ -1,10 +1,30 @@
 # Licensing and attribution policy
 
-## No blanket content license
+## MIT as the default
 
-Challenge materials are created by many different authors and organizations. The repository's own documentation, metadata, and tooling may have a project license in the future, but that license does not automatically apply to archived challenge materials.
+Archived challenge materials are distributed under the MIT license (see the root `LICENSE` file) unless a narrower, explicitly recorded statement says otherwise.
 
-No root-level license should be interpreted as licensing all challenge content.
+This is a deliberate policy decision by the archive maintainers, not an assertion that upstream authors granted MIT. When a challenge carries no upstream license or notice, record the archive default rather than `unknown`:
+
+```yaml
+licensing:
+  declared_license: MIT
+  redistribution: permitted
+  attribution_required: true
+  permission_reference: MIT default per docs/licensing-policy.md
+```
+
+The scope of that decision is recorded once in `LICENSE`; it is not repeated per challenge.
+
+## Precedence
+
+A per-challenge finding overrides the default in this order:
+
+1. A license in the challenge directory, or a license known to cover it;
+2. A notice or explicit permission from the rights holder;
+3. The archive MIT default.
+
+If an applicable license forbids redistribution, record `prohibited` and do not archive the files, even though MIT is the default. A grant of a different license is recorded as written; do not overwrite it with MIT.
 
 ## Per-challenge assessment
 
@@ -15,9 +35,9 @@ For each challenge, record:
 - `attribution_required`: whether attribution is required or explicitly requested, where known;
 - `attribution`: the attribution text or details, where available;
 - `copyright_holder`: the named rights holder, when the source states one;
-- `permission_reference`: the license file, notice, or message that supports `redistribution`, when known.
+- `permission_reference`: the license file, notice, or applied policy that supports `redistribution`, when known.
 
-A missing license or unclear notice means `unknown`. Public access to a GitHub repository, website, or downloadable file is not itself permission to redistribute.
+A missing upstream license is not a blocker: it takes the archive MIT default described above. Public access to a GitHub repository, website, or downloadable file is still not itself permission to redistribute, so do not cite access as the `permission_reference`; cite the applied policy instead.
 
 ## Evidence
 
@@ -30,9 +50,11 @@ Use the narrowest applicable evidence:
 
 A repository-wide license may not cover third-party challenge content included in that repository. Do not assume it does.
 
-## When redistribution is unknown
+## When the files are archived
 
-Do not copy the challenge files into this repository. Record the source in `archives/repositories.yaml` where useful and document the unresolved status. Ask for permission or further evidence.
+Archive the files when the only problem is *absence* of an upstream license — the MIT default covers that case.
+
+Do not copy the challenge files when the evidence actually points the other way: an applicable license or notice prohibits redistribution, or the rights holder has refused permission. Record the source in `archives/repositories.yaml` where useful, set `redistribution: prohibited`, and document the reason. Ask for further evidence when the status genuinely cannot be determined.
 
 ## Attribution
 

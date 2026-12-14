@@ -1,0 +1,20 @@
+schema_version: '1.0'
+id: hitcon-2020
+competition_id: hitcon
+year: 2020
+name: HITCON CTF 2020
+status: completed
+verification: corroborated
+dates:
+  start: '2020-11-28'
+  end: '2020-11-29'
+statistics:
+  participant_count: 154
+  challenge_count: null
+references:
+- title: CTFtime HITCON CTF event 1136
+  url: https://ctftime.org/event/1136/
+  type: third_party_archive
+  accessed: '2026-12-13'
+challenge_materials_imported: true
+notes: Online jeopardy round recorded (CTFtime event 1136).

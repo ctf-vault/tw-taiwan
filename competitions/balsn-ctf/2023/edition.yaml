@@ -1,0 +1,24 @@
+schema_version: '1.0'
+id: balsn-ctf-2023
+competition_id: balsn-ctf
+year: 2023
+name: Balsn CTF 2023
+status: completed
+verification: corroborated
+dates:
+  start: '2023-10-07'
+  end: '2023-10-09'
+statistics:
+  participant_count: null
+  challenge_count: null
+references:
+- title: Balsn CTF 2023 announcement on official site
+  url: https://balsn.tw/
+  type: official_website
+  accessed: '2026-12-13'
+- title: CTFtime Balsn CTF event 2056
+  url: https://ctftime.org/event/2056/
+  type: third_party_archive
+  accessed: '2026-12-13'
+challenge_materials_imported: true
+notes: 48-hour online jeopardy round (organizer README/official announcement).

@@ -20,5 +20,5 @@ references:
   url: https://ctftime.org/event/2345/
   type: third_party_archive
   accessed: '2026-12-13'
-challenge_materials_imported: false
+challenge_materials_imported: true
 notes: Online qualification round recorded; a final stage followed in 2024 (its dates are not recorded here). Qualification attachments were published by the organizers in the GitHub release of the official-site repository (see archives/repositories.yaml).

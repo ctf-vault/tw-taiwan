@@ -20,5 +20,5 @@ references:
   url: https://ctftime.org/event/1772/
   type: third_party_archive
   accessed: '2026-12-13'
-challenge_materials_imported: false
+challenge_materials_imported: true
 notes: Single online jeopardy round recorded (CTFtime event 1772).

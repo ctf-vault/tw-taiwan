@@ -1,0 +1,34 @@
+schema_version: '1.0'
+id: thjcc-summer
+name: THJCC Summer
+country: TW
+organizer:
+  name: SCINT 北臺灣學生資訊社群, SCIST 南臺灣學生資訊社群, SCAICT 中部高中電資社團聯合會議
+  website: https://scint.org/
+website: https://thjcc.org/
+description: Summer-edition jeopardy CTF by the THJCC (Taiwan High-school Joint Cybersecurity Competition) organizing bodies for Taiwan high-school/vocational students. Modeled as its own competition series because a summer edition recurs in the same calendar year as the main THJCC edition, so one year directory cannot hold both.
+metadata:
+  established_year: 2024
+  recurring: true
+  formats:
+  - jeopardy
+status: active
+verification: corroborated
+references:
+- title: THJCC official site (organizers SCINT/SCAICT/SCIST; site archive lists a separate 2026 Summer edition site)
+  url: https://thjcc.org/
+  type: official_website
+  accessed: '2026-12-13'
+- title: THJCC CTF 2026 Summer Edition official site (第三屆夏季臺灣高中職聯合資安競賽 THJCC CTF 3rd Summer Edition)
+  url: https://thjcc.org/2026-summer/
+  type: official_website
+  accessed: '2026-12-13'
+- title: CTFtime THJCC CTF 2026 summer event 3343
+  url: https://ctftime.org/event/3343/
+  type: third_party_archive
+  accessed: '2026-12-13'
+- title: CTFtime THJCC CTF series listing (summer editions listed as separate events)
+  url: https://ctftime.org/ctf/1115
+  type: third_party_archive
+  accessed: '2026-12-13'
+notes: 'Summer editions share the THJCC umbrella, organizers, branding and challenge platform with the main competition (see thjcc-ctf), but are recorded as a separate series here because the summer run recurs within the same calendar year as the main edition. The 2026 Summer edition was originally stored as the variant directory thjcc-ctf/2026-summer and was moved into this competition on maintainer instruction. The 2024 winter edition (CTFtime 2581) is not a summer edition and is not part of this series. Earlier summer editions are evidenced by CTFtime and by challenge-author repositories but are not yet recorded.'

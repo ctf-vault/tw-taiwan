@@ -1,0 +1,46 @@
+schema_version: '1.0'
+id: nohacknoctf-2025-main-pwn-004
+name: Simple_Notebook_v2.0_b1
+slug: 004-simple-notebook-v2-0-b1
+original_name: Simple_Notebook_v2.0_b1
+competition_id: nohacknoctf
+edition_year: 2025
+division_id: null
+round_id: main
+category: pwn
+original_category: pwn
+description: null
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors: []
+organization: null
+provenance:
+  archive_id: null
+  source_type: git
+  repository: https://github.com/sajjadium/ctf-archives
+  commit: 5bc289a4df1304c05effa7dfe63635511b2f5afb
+  original_path: ctfs/NoHackNoCTF/2025/pwn/Simple_Notebook_v2.0_b1
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: false
+  checksums: []
+licensing:
+  declared_license: MIT
+  copyright_holder: null
+  redistribution: permitted
+  attribution_required: true
+  attribution: null
+  permission_reference: MIT default per docs/licensing-policy.md
+environment:
+  type: null
+  services: []
+  requirements: []
+references: []
+verification: unverified
+notes: null
