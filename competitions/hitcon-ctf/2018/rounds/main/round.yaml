@@ -1,0 +1,24 @@
+schema_version: '1.0'
+id: main
+competition_id: hitcon-ctf
+edition_year: 2018
+division_id: null
+name: Main
+original_name: '2018'
+sequence: 1
+type: other
+delivery: online
+description: null
+dates:
+  start: '2018-10-20'
+  end: '2018-10-22'
+statistics:
+  challenge_count: null
+  participant_count: null
+references:
+- title: CTFtime HITCON CTF event 669
+  url: https://ctftime.org/event/669/
+  type: third_party_archive
+  accessed: '2026-12-13'
+verification: corroborated
+notes: Single online jeopardy round recorded.

@@ -1,0 +1,24 @@
+schema_version: '1.0'
+id: hitcon-ctf-2022
+competition_id: hitcon-ctf
+year: 2022
+name: HITCON CTF 2022
+status: completed
+verification: corroborated
+dates:
+  start: '2022-11-25'
+  end: '2022-11-27'
+statistics:
+  participant_count: null
+  challenge_count: null
+references:
+- title: HITCON CTF 2022 official site
+  url: https://ctf2022.hitcon.org/
+  type: official_website
+  accessed: '2026-12-13'
+- title: CTFtime HITCON CTF event 1772
+  url: https://ctftime.org/event/1772/
+  type: third_party_archive
+  accessed: '2026-12-13'
+challenge_materials_imported: true
+notes: Single online jeopardy round recorded (CTFtime event 1772).

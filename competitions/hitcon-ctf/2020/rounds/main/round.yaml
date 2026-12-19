@@ -1,0 +1,24 @@
+schema_version: '1.0'
+id: main
+competition_id: hitcon-ctf
+edition_year: 2020
+division_id: null
+name: Main
+original_name: '2020'
+sequence: 1
+type: other
+delivery: online
+description: null
+dates:
+  start: '2020-11-28'
+  end: '2020-11-29'
+statistics:
+  challenge_count: null
+  participant_count: null
+references:
+- title: CTFtime HITCON CTF event 1136
+  url: https://ctftime.org/event/1136/
+  type: third_party_archive
+  accessed: '2026-12-13'
+verification: corroborated
+notes: Single online jeopardy round recorded.

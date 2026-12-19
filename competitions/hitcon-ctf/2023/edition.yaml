@@ -1,0 +1,24 @@
+schema_version: '1.0'
+id: hitcon-ctf-2023
+competition_id: hitcon-ctf
+year: 2023
+name: HITCON CTF 2023
+status: completed
+verification: corroborated
+dates:
+  start: '2023-09-08'
+  end: '2023-09-10'
+statistics:
+  participant_count: null
+  challenge_count: null
+references:
+- title: HITCON CTF 2023 official site
+  url: https://ctf2023.hitcon.org/
+  type: official_website
+  accessed: '2026-12-13'
+- title: CTFtime HITCON CTF event 2019
+  url: https://ctftime.org/event/2019/
+  type: third_party_archive
+  accessed: '2026-12-13'
+challenge_materials_imported: true
+notes: Online qualification round recorded; a final stage followed in 2023 (its dates are not recorded here).

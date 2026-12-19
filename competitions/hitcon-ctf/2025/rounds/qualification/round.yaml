@@ -1,0 +1,27 @@
+schema_version: '1.0'
+id: qualification
+competition_id: hitcon-ctf
+edition_year: 2025
+division_id: null
+name: Qualification
+original_name: null
+type: qualification
+delivery: online
+description: null
+dates:
+  start: '2025-08-22'
+  end: '2025-08-24'
+statistics:
+  challenge_count: null
+  participant_count: null
+references:
+- title: HITCON CTF 2025 official site
+  url: https://ctf2025.hitcon.org/
+  type: official_website
+  accessed: '2026-12-13'
+- title: CTFtime HITCON CTF event 2783
+  url: https://ctftime.org/event/2783/
+  type: third_party_archive
+  accessed: '2026-12-13'
+verification: corroborated
+notes: Online qualification round recorded; an onsite exhibition/final stage followed in Oct 2025 (its dates are not recorded here).

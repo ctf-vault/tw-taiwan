@@ -1,0 +1,24 @@
+schema_version: '1.0'
+id: qualification
+competition_id: hitcon-ctf
+edition_year: 2017
+division_id: null
+name: Qualification
+original_name: '2017 Quals'
+sequence: 1
+type: qualification
+delivery: online
+description: null
+dates:
+  start: '2017-11-04'
+  end: '2017-11-06'
+statistics:
+  challenge_count: null
+  participant_count: null
+references:
+- title: CTFtime HITCON CTF event 485
+  url: https://ctftime.org/event/485/
+  type: third_party_archive
+  accessed: '2026-12-13'
+verification: corroborated
+notes: Online qualification round; a separate final stage is not archived here.

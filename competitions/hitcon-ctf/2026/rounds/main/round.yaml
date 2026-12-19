@@ -1,0 +1,27 @@
+schema_version: '1.0'
+id: main
+competition_id: hitcon-ctf
+edition_year: 2026
+division_id: null
+name: Main
+original_name: null
+type: other
+delivery: online
+description: null
+dates:
+  start: '2026-10-23'
+  end: '2026-10-25'
+statistics:
+  challenge_count: null
+  participant_count: null
+references:
+- title: HITCON CTF 2026 official site
+  url: https://ctf2026.hitcon.org/
+  type: official_website
+  accessed: '2026-12-13'
+- title: CTFtime HITCON CTF event 3340
+  url: https://ctftime.org/event/3340/
+  type: third_party_archive
+  accessed: '2026-12-13'
+verification: corroborated
+notes: Official 2026 site describes a single 48-hour online jeopardy round organized by HIT and ITRI with challenges by the HITCON CTF Team.

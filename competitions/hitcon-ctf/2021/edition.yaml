@@ -1,0 +1,20 @@
+schema_version: '1.0'
+id: hitcon-ctf-2021
+competition_id: hitcon-ctf
+year: 2021
+name: HITCON CTF 2021
+status: completed
+verification: corroborated
+dates:
+  start: '2021-12-04'
+  end: '2021-12-05'
+statistics:
+  participant_count: 42
+  challenge_count: null
+references:
+- title: CTFtime HITCON CTF event 1460
+  url: https://ctftime.org/event/1460/
+  type: third_party_archive
+  accessed: '2026-12-13'
+challenge_materials_imported: true
+notes: Online jeopardy round recorded (CTFtime event 1460).

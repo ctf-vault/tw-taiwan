@@ -1,0 +1,20 @@
+schema_version: '1.0'
+id: hitcon-ctf-2017
+competition_id: hitcon-ctf
+year: 2017
+name: HITCON CTF 2017
+status: completed
+verification: corroborated
+dates:
+  start: '2017-11-04'
+  end: '2017-11-06'
+statistics:
+  participant_count: 168
+  challenge_count: null
+references:
+- title: CTFtime HITCON CTF event 485
+  url: https://ctftime.org/event/485/
+  type: third_party_archive
+  accessed: '2026-12-13'
+challenge_materials_imported: true
+notes: Online qualification round recorded (CTFtime event 485).
