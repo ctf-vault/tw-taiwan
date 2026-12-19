@@ -1,6 +1,6 @@
 schema_version: '1.0'
 id: final
-competition_id: golden-shield
+competition_id: golden-shield-ctf
 edition_year: 2026
 division_id: college
 name: Final

@@ -1,8 +1,8 @@
 schema_version: '1.0'
 id: preliminary
-competition_id: golden-shield
+competition_id: golden-shield-ctf
 edition_year: 2026
-division_id: high-school
+division_id: college
 name: Preliminary
 original_name: null
 sequence: 1

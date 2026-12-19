@@ -1,17 +1,17 @@
 schema_version: '1.0'
-id: final
-competition_id: golden-shield
+id: preliminary
+competition_id: golden-shield-ctf
 edition_year: 2026
 division_id: high-school
-name: Final
+name: Preliminary
 original_name: null
-sequence: 2
-type: final
+sequence: 1
+type: preliminary
 delivery: onsite
-description: 5-hour onsite jeopardy-mode final (Reverse/Web/Pwn/Crypto/Misc/Forensics and scenario tasks).
+description: Multiple-choice knowledge examination held simultaneously at north/central/south venues; not a challenge CTF round.
 dates:
-  start: '2026-11-27'
-  end: '2026-11-27'
+  start: '2026-10-17'
+  end: '2026-10-17'
 statistics:
   challenge_count: null
   participant_count: null
