@@ -1,6 +1,6 @@
 schema_version: '1.0'
-id: ais3-eof-2023
-competition_id: ais3-eof
+id: ais3-eof-ctf-2023
+competition_id: ais3-eof-ctf
 year: 2023
 name: AIS3 EOF CTF 2023
 status: completed

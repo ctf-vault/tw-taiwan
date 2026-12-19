@@ -1,17 +1,17 @@
 schema_version: '1.0'
-id: final
-competition_id: ais3-eof
+id: qualification
+competition_id: ais3-eof-ctf
 edition_year: 2026
 division_id: null
-name: Final
+name: Qualification
 original_name: null
-sequence: 2
-type: final
-delivery: onsite
-description: Onsite final (Taichung venue per official schedule).
+sequence: 1
+type: qualification
+delivery: online
+description: Online jeopardy qualification round.
 dates:
-  start: '2026-01-31'
-  end: '2026-02-01'
+  start: '2025-12-20'
+  end: '2025-12-22'
 statistics:
   challenge_count: null
   participant_count: null

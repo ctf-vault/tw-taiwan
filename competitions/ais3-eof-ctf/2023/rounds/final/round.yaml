@@ -1,6 +1,6 @@
 schema_version: '1.0'
 id: final
-competition_id: ais3-eof
+competition_id: ais3-eof-ctf
 edition_year: 2023
 division_id: null
 name: Final
